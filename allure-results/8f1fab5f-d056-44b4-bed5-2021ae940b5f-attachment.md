@@ -1,0 +1,901 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]:
+          - generic [ref=e12] [cursor=pointer]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19] [cursor=pointer]:
+              - img
+          - generic [ref=e20]: PK
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e26] [cursor=pointer]: Skip navigation
+      - generic [ref=e30]:
+        - search [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - combobox "Search" [expanded] [ref=e35]: Cypress by Testers Talk
+              - button "Clear search query" [ref=e37] [cursor=pointer]:
+                - generic [ref=e40] [cursor=pointer]:
+                  - img
+            - button "Search" [ref=e44] [cursor=pointer]:
+              - generic [ref=e47] [cursor=pointer]:
+                - img
+        - generic [ref=e49]:
+          - button "Search with your voice" [ref=e51] [cursor=pointer]:
+            - generic [ref=e55] [cursor=pointer]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e60]:
+        - button "Settings" [ref=e65] [cursor=pointer]:
+          - generic [ref=e68] [cursor=pointer]:
+            - img
+        - link "Sign in" [ref=e71] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DCypress%252Bby%252BTesters%252BTalk&hl=en&ec=65620
+          - generic [ref=e75] [cursor=pointer]:
+            - img
+          - generic [ref=e77] [cursor=pointer]: Sign in
+  - navigation [ref=e81]:
+    - generic [ref=e82]:
+      - link "Home" [ref=e84] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e87] [cursor=pointer]:
+          - img
+        - generic [ref=e88] [cursor=pointer]: Home
+      - link "Shorts" [ref=e90] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e93] [cursor=pointer]:
+          - img
+        - generic [ref=e94] [cursor=pointer]: Shorts
+      - link "Subscriptions" [ref=e96] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e99] [cursor=pointer]:
+          - img
+        - generic [ref=e100] [cursor=pointer]: Subscriptions
+      - link "You" [ref=e102] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e105] [cursor=pointer]:
+          - img
+        - generic [ref=e106] [cursor=pointer]: You
+  - generic [ref=e107]:
+    - text: •
+    - main [ref=e108]:
+      - generic [ref=e109]:
+        - generic [ref=e111]:
+          - tablist [ref=e116]:
+            - tab "All" [selected] [ref=e120] [cursor=pointer]:
+              - generic [ref=e122] [cursor=pointer]: All
+            - tab "Shorts" [ref=e129] [cursor=pointer]:
+              - generic [ref=e131] [cursor=pointer]: Shorts
+            - tab "Unwatched" [ref=e138] [cursor=pointer]:
+              - generic [ref=e140] [cursor=pointer]: Unwatched
+            - tab "Watched" [ref=e147] [cursor=pointer]:
+              - generic [ref=e149] [cursor=pointer]: Watched
+            - tab "Videos" [ref=e156] [cursor=pointer]:
+              - generic [ref=e158] [cursor=pointer]: Videos
+            - tab "Recently uploaded" [ref=e165] [cursor=pointer]:
+              - generic [ref=e167] [cursor=pointer]: Recently uploaded
+            - tab "Live" [ref=e174] [cursor=pointer]:
+              - generic [ref=e176] [cursor=pointer]: Live
+          - generic [ref=e181]:
+            - button "Search filters" [ref=e183] [cursor=pointer]:
+              - generic [ref=e185] [cursor=pointer]: Filters
+              - generic [ref=e189] [cursor=pointer]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e198]:
+          - generic [ref=e200] [cursor=pointer]:
+            - link [ref=e201] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THEbdE2jWyBBxkWqjk4JmHHq
+              - generic [ref=e211] [cursor=pointer]:
+                - generic [ref=e214] [cursor=pointer]:
+                  - img
+                - generic [ref=e215] [cursor=pointer]: 41 videos
+            - generic [ref=e218] [cursor=pointer]:
+              - heading "Cypress by Testers Talk☑️" [level=3] [ref=e219] [cursor=pointer]:
+                - link "Cypress by Testers Talk☑️" [ref=e220] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THEbdE2jWyBBxkWqjk4JmHHq
+                  - generic [ref=e221] [cursor=pointer]: Cypress by Testers Talk☑️
+              - generic [ref=e223] [cursor=pointer]:
+                - group [ref=e224] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e227] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e228] [cursor=pointer]: •
+                  - link "Playlist" [ref=e231] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e232] [cursor=pointer]
+                - group [ref=e233] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e235] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THEbdE2jWyBBxkWqjk4JmHHq
+                - group [ref=e236] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e238] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THEbdE2jWyBBxkWqjk4JmHHq
+                - group [ref=e239] [cursor=pointer]
+                - group [ref=e240] [cursor=pointer]:
+                  - link "View full playlist" [ref=e243] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEbdE2jWyBBxkWqjk4JmHHq
+          - generic [ref=e245]:
+            - link [ref=e247] [cursor=pointer]:
+              - /url: /@testerstalk
+            - generic [ref=e250]:
+              - link "Testers Talk @testerstalk•29.7K subscribers Hi Friends Welcome to Testers Talk channel, Myself Bakkappa N. I have been working as QA SDET Automation Test Lead over a ..." [ref=e251] [cursor=pointer]:
+                - /url: /@testerstalk
+                - generic [ref=e252] [cursor=pointer]:
+                  - generic [ref=e256] [cursor=pointer]: Testers Talk
+                  - generic [ref=e257] [cursor=pointer]:
+                    - generic [ref=e258] [cursor=pointer]: "@testerstalk"
+                    - generic [ref=e259] [cursor=pointer]: •
+                    - generic [ref=e260] [cursor=pointer]: 29.7K subscribers
+                  - generic [ref=e261] [cursor=pointer]:
+                    - generic [ref=e262] [cursor=pointer]: Hi Friends Welcome to
+                    - generic [ref=e263] [cursor=pointer]: Testers Talk
+                    - generic [ref=e264] [cursor=pointer]: channel, Myself Bakkappa N. I have been working as QA SDET Automation Test Lead over a ...
+              - link "Subscribe" [ref=e269] [cursor=pointer]:
+                - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DCypress%252Bby%252BTesters%252BTalk%26continue_action%3DQUFFLUhqbFgtWWFSR1gtZlVvckZ3enVtQjJwVnhrVDI3Z3xBQ3Jtc0tsR2NiS1c0a0lVc1pQNTdWYm9wQUNwZzdYdWFxR2l2RlRBTDVsZFFFZFRvaDhEYlFIREswYUR5bnJ0N1hHOXlXWHF4X2I5RFBPUHM2RlpzX1lXYXNhakgxV0lOWWtIMF9uMHBFVTZ4SW5zN3Q5SUhQVHQ1M0JySE1MWTQ0dElGYk16U0hKODJ6bExiVXZLa2trOEVLQkhGUnBWUGx1SC13UXYyTTF4NUNUOUN4VlNsT3RxWjAyWUVmNzltRnhkd3pKRzIxNGE&hl=en
+                - generic [ref=e271] [cursor=pointer]: Subscribe
+          - generic [ref=e276] [cursor=pointer]:
+            - link [ref=e277] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THH_fGwBiFk79BCktNLVKzHm
+              - generic [ref=e287] [cursor=pointer]:
+                - generic [ref=e290] [cursor=pointer]:
+                  - img
+                - generic [ref=e291] [cursor=pointer]: 41 videos
+            - generic [ref=e294] [cursor=pointer]:
+              - heading "Learn Cypress in 3 Hours | Full Cypress Tutorial | Cypress Automation" [level=3] [ref=e295] [cursor=pointer]:
+                - link "Learn Cypress in 3 Hours | Full Cypress Tutorial | Cypress Automation" [ref=e296] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THH_fGwBiFk79BCktNLVKzHm
+                  - generic [ref=e297] [cursor=pointer]: Learn Cypress in 3 Hours | Full Cypress Tutorial | Cypress Automation
+              - generic [ref=e299] [cursor=pointer]:
+                - group [ref=e300] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e303] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e304] [cursor=pointer]: •
+                  - link "Playlist" [ref=e307] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e308] [cursor=pointer]
+                - group [ref=e309] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e311] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THH_fGwBiFk79BCktNLVKzHm
+                - group [ref=e312] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e314] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THH_fGwBiFk79BCktNLVKzHm
+                - group [ref=e315] [cursor=pointer]
+                - group [ref=e316] [cursor=pointer]:
+                  - link "View full playlist" [ref=e319] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THH_fGwBiFk79BCktNLVKzHm
+          - generic [ref=e321] [cursor=pointer]:
+            - link [ref=e322] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THHoJafIFHhaZZkoy4x2jsPM
+              - generic [ref=e332] [cursor=pointer]:
+                - generic [ref=e335] [cursor=pointer]:
+                  - img
+                - generic [ref=e336] [cursor=pointer]: 41 videos
+            - generic [ref=e339] [cursor=pointer]:
+              - heading "Cypress - JavaScript End to End Testing(2023 Series)" [level=3] [ref=e340] [cursor=pointer]:
+                - link "Cypress - JavaScript End to End Testing(2023 Series)" [ref=e341] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THHoJafIFHhaZZkoy4x2jsPM
+                  - generic [ref=e342] [cursor=pointer]: Cypress - JavaScript End to End Testing(2023 Series)
+              - generic [ref=e344] [cursor=pointer]:
+                - group [ref=e345] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e348] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e349] [cursor=pointer]: •
+                  - link "Playlist" [ref=e352] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e353] [cursor=pointer]
+                - group [ref=e354] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e356] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THHoJafIFHhaZZkoy4x2jsPM
+                - group [ref=e357] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e359] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THHoJafIFHhaZZkoy4x2jsPM
+                - group [ref=e360] [cursor=pointer]
+                - group [ref=e361] [cursor=pointer]:
+                  - link "View full playlist" [ref=e364] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THHoJafIFHhaZZkoy4x2jsPM
+          - generic [ref=e366]:
+            - link [ref=e368] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&pp=ygUXQ3lwcmVzcyBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e370] [cursor=pointer]:
+              - generic [ref=e371] [cursor=pointer]:
+                - generic [ref=e372] [cursor=pointer]:
+                  - heading "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs 5 hours, 4 minutes" [level=3] [ref=e373] [cursor=pointer]:
+                    - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs 5 hours, 4 minutes" [ref=e374] [cursor=pointer]:
+                      - /url: /watch?v=oJV5whmzfZI&pp=ygUXQ3lwcmVzcyBieSBUZXN0ZXJzIFRhbGs%3D
+                      - generic "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs 5 hours, 4 minutes" [ref=e375] [cursor=pointer]: Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs
+                  - button "Action menu" [ref=e379] [cursor=pointer]:
+                    - generic [ref=e382] [cursor=pointer]:
+                      - img
+                - generic [ref=e385] [cursor=pointer]:
+                  - generic [ref=e386] [cursor=pointer]: 78K views
+                  - generic [ref=e387] [cursor=pointer]: •2 years ago
+              - generic [ref=e388] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e389] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e394] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e395] [cursor=pointer]:
+                - generic [ref=e396] [cursor=pointer]:
+                  - generic [ref=e397] [cursor=pointer]: Cypress
+                  - generic [ref=e398] [cursor=pointer]: Tutorial Full Course 2023 | Learn
+                  - generic [ref=e399] [cursor=pointer]: Cypress
+                  - generic [ref=e400] [cursor=pointer]: "in 5 Hrs | #"
+                  - generic [ref=e401] [cursor=pointer]: cypress
+                  - generic [ref=e402] [cursor=pointer]: "#cypresstutorial #tutorial"
+                  - generic [ref=e403] [cursor=pointer]: Cypress
+                  - generic [ref=e404] [cursor=pointer]: Automation
+                  - generic [ref=e405] [cursor=pointer]: Testing
+                  - generic [ref=e406] [cursor=pointer]: End ...
+                - tooltip "tooltip"
+              - generic [ref=e409] [cursor=pointer]:
+                - generic [ref=e410] [cursor=pointer]:
+                  - generic [ref=e414] [cursor=pointer]:
+                    - generic [ref=e415] [cursor=pointer]: "38"
+                    - generic [ref=e416] [cursor=pointer]: chapters
+                  - button [ref=e417] [cursor=pointer]:
+                    - generic [ref=e418] [cursor=pointer]: Cypress Tutorial Full Course | Cypress Getting Started Chapter01 | What is cypress advantages and limitations | Cypress vs Selenium WebDriver | Install nodejs and visual studio code | How to install cypress | open Cypress Test Runner | Cypress Scaffold examples | Cypress folder structure | Cypress Studio Record and Play Test | How to Write First Cypress Automation Test | How create logs in cypress | How to run test on chrome edge firefox | How to run test in headless mode | How to disable auto rerun test in cypress | Cypress tutorial Chapter02 | Disable FETCH and XHR logs in cypress | Intellisense auto code completion in cypress | Assertions in Cypress | Selectors in Cypress | Xpath in Cypress | Run cypress test from VS code | Handle dropdwon in cypress | Work with iframes in cypress | How to scroll down up in cypress | Cypress tutorial Chapter03 | Implement hooks in cypress | How to skip a test in cypress | Repeat test in cypress | Retry Rerun test in cypress | Generate HTML report in cypress | Run multiple spec files in cypress | Group test and execute test in cypress | Cypress tutorial Chapter04 | Data Driven testing in cypress | Cypress Data driven testing using json file | page object mode in cypress | Test execution recording as video in cypress
+                - button "More" [ref=e423] [cursor=pointer]:
+                  - generic [ref=e427] [cursor=pointer]:
+                    - img
+          - generic [ref=e432] [cursor=pointer]:
+            - link [ref=e433] [cursor=pointer]:
+              - /url: /watch?v=kZbuYLalk9U&list=PLUeDIlio4THFdc_Iqw4wyJUX43LUBzd2f
+              - generic [ref=e443] [cursor=pointer]:
+                - generic [ref=e446] [cursor=pointer]:
+                  - img
+                - generic [ref=e447] [cursor=pointer]: 38 videos
+            - generic [ref=e450] [cursor=pointer]:
+              - heading "Cypress by Testers" [level=3] [ref=e451] [cursor=pointer]:
+                - link "Cypress by Testers" [ref=e452] [cursor=pointer]:
+                  - /url: /watch?v=kZbuYLalk9U&list=PLUeDIlio4THFdc_Iqw4wyJUX43LUBzd2f
+                  - generic [ref=e453] [cursor=pointer]: Cypress by Testers
+              - generic [ref=e455] [cursor=pointer]:
+                - group [ref=e456] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e459] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e460] [cursor=pointer]: •
+                  - link "Playlist" [ref=e463] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e464] [cursor=pointer]
+                - group [ref=e465] [cursor=pointer]:
+                  - link "Cypress Automation Testing Part01 | Cypress Tutorial | Cypress Testing with JavaScript · 1:18:11" [ref=e467] [cursor=pointer]:
+                    - /url: /watch?v=kZbuYLalk9U&list=PLUeDIlio4THFdc_Iqw4wyJUX43LUBzd2f
+                - group [ref=e468] [cursor=pointer]:
+                  - link "Cypress Automation Testing Part02 | Cypress Tutorial | Cypress Testing with JavaScript · 1:51:20" [ref=e470] [cursor=pointer]:
+                    - /url: /watch?v=qa2zygrqV40&list=PLUeDIlio4THFdc_Iqw4wyJUX43LUBzd2f
+                - group [ref=e471] [cursor=pointer]
+                - group [ref=e472] [cursor=pointer]:
+                  - link "View full playlist" [ref=e475] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THFdc_Iqw4wyJUX43LUBzd2f
+          - generic [ref=e477] [cursor=pointer]:
+            - link [ref=e478] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+              - generic [ref=e488] [cursor=pointer]:
+                - generic [ref=e491] [cursor=pointer]:
+                  - img
+                - generic [ref=e492] [cursor=pointer]: 82 videos
+            - generic [ref=e495] [cursor=pointer]:
+              - heading "Playwright by Testers Talk ✅" [level=3] [ref=e496] [cursor=pointer]:
+                - link "Playwright by Testers Talk ✅" [ref=e497] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                  - generic [ref=e498] [cursor=pointer]: Playwright by Testers Talk ✅
+              - generic [ref=e500] [cursor=pointer]:
+                - group [ref=e501] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e504] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e505] [cursor=pointer]: •
+                  - link "Playlist" [ref=e508] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e509] [cursor=pointer]
+                - group [ref=e510] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e512] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                - group [ref=e513] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e515] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                - group [ref=e516] [cursor=pointer]
+                - group [ref=e517] [cursor=pointer]:
+                  - link "View full playlist" [ref=e520] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+          - generic [ref=e522] [cursor=pointer]:
+            - link [ref=e523] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+              - generic [ref=e533] [cursor=pointer]:
+                - generic [ref=e536] [cursor=pointer]:
+                  - img
+                - generic [ref=e537] [cursor=pointer]: 82 videos
+            - generic [ref=e540] [cursor=pointer]:
+              - heading "Playwright with JavaScript by Testers Talk ✅" [level=3] [ref=e541] [cursor=pointer]:
+                - link "Playwright with JavaScript by Testers Talk ✅" [ref=e542] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+                  - generic [ref=e543] [cursor=pointer]: Playwright with JavaScript by Testers Talk ✅
+              - generic [ref=e545] [cursor=pointer]:
+                - group [ref=e546] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e549] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e550] [cursor=pointer]: •
+                  - link "Playlist" [ref=e553] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e554] [cursor=pointer]
+                - group [ref=e555] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e557] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+                - group [ref=e558] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e560] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+                - group [ref=e561] [cursor=pointer]
+                - group [ref=e562] [cursor=pointer]:
+                  - link "View full playlist" [ref=e565] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+          - generic [ref=e566]:
+            - generic [ref=e569]:
+              - img [ref=e571]:
+                - generic [ref=e573]:
+                  - img
+              - heading "Shorts" [level=2] [ref=e576]:
+                - generic [ref=e577]: Shorts
+            - generic [ref=e579]:
+              - generic [ref=e582]:
+                - link [ref=e583] [cursor=pointer]:
+                  - /url: /shorts/AboZUuexKcc
+                - generic [ref=e587] [cursor=pointer]:
+                  - 'link "#7 Playwright Vs Cypress Automation | Playwright Testing #playwright #testing #e2e" [ref=e588] [cursor=pointer]':
+                    - /url: /shorts/AboZUuexKcc
+                    - generic [ref=e589] [cursor=pointer]: "#7 Playwright Vs Cypress Automation | Playwright Testing #playwright #testing #e2e"
+                  - generic [ref=e591] [cursor=pointer]: 6.3K views
+                - button "More actions" [ref=e593] [cursor=pointer]:
+                  - generic [ref=e597] [cursor=pointer]:
+                    - img
+              - generic [ref=e603]:
+                - link [ref=e604] [cursor=pointer]:
+                  - /url: /shorts/bDBTBIdtP3I
+                - generic [ref=e608] [cursor=pointer]:
+                  - 'link "#8 Cypress Vs Playwright Automation | Playwright Testing Tutorial #playwright #testing #e2e" [ref=e609] [cursor=pointer]':
+                    - /url: /shorts/bDBTBIdtP3I
+                    - generic [ref=e610] [cursor=pointer]: "#8 Cypress Vs Playwright Automation | Playwright Testing Tutorial #playwright #testing #e2e"
+                  - generic [ref=e612] [cursor=pointer]: 1.4K views
+                - button "More actions" [ref=e614] [cursor=pointer]:
+                  - generic [ref=e618] [cursor=pointer]:
+                    - img
+              - generic [ref=e624]:
+                - link [ref=e625] [cursor=pointer]:
+                  - /url: /shorts/wnFxpww6OrI
+                - generic [ref=e629] [cursor=pointer]:
+                  - link "Selenium vs Cypress vs Playwright in 2025 – Which Automation Tool Is Winning? | STAD Solution" [ref=e630] [cursor=pointer]:
+                    - /url: /shorts/wnFxpww6OrI
+                    - generic [ref=e631] [cursor=pointer]: Selenium vs Cypress vs Playwright in 2025 – Which Automation Tool Is Winning? | STAD Solution
+                  - generic [ref=e633] [cursor=pointer]: 5.4K views
+                - button "More actions" [ref=e635] [cursor=pointer]:
+                  - generic [ref=e639] [cursor=pointer]:
+                    - img
+              - generic [ref=e645]:
+                - link [ref=e646] [cursor=pointer]:
+                  - /url: /shorts/ciKyR7FZF5o
+                - generic [ref=e650] [cursor=pointer]:
+                  - link "Cypress better than Selenium?" [ref=e651] [cursor=pointer]:
+                    - /url: /shorts/ciKyR7FZF5o
+                    - generic [ref=e652] [cursor=pointer]: Cypress better than Selenium?
+                  - generic [ref=e654] [cursor=pointer]: 26K views
+                - button "More actions" [ref=e656] [cursor=pointer]:
+                  - generic [ref=e660] [cursor=pointer]:
+                    - img
+              - generic [ref=e666]:
+                - link [ref=e667] [cursor=pointer]:
+                  - /url: /shorts/GKwqLRwQzJM
+                - generic [ref=e671] [cursor=pointer]:
+                  - 'link "Selenium vs Cypress | #AskRaghav" [ref=e672] [cursor=pointer]':
+                    - /url: /shorts/GKwqLRwQzJM
+                    - generic [ref=e673] [cursor=pointer]: "Selenium vs Cypress | #AskRaghav"
+                  - generic [ref=e675] [cursor=pointer]: 136K views
+                - button "More actions" [ref=e677] [cursor=pointer]:
+                  - generic [ref=e681] [cursor=pointer]:
+                    - img
+          - generic [ref=e686] [cursor=pointer]:
+            - link [ref=e687] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFMDThO2rrMxRqFytoIVIFm
+              - generic [ref=e697] [cursor=pointer]:
+                - generic [ref=e700] [cursor=pointer]:
+                  - img
+                - generic [ref=e701] [cursor=pointer]: 41 videos
+            - generic [ref=e704] [cursor=pointer]:
+              - heading "Cypress Crash Course" [level=3] [ref=e705] [cursor=pointer]:
+                - link "Cypress Crash Course" [ref=e706] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFMDThO2rrMxRqFytoIVIFm
+                  - generic [ref=e707] [cursor=pointer]: Cypress Crash Course
+              - generic [ref=e709] [cursor=pointer]:
+                - group [ref=e710] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e713] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e714] [cursor=pointer]: •
+                  - link "Playlist" [ref=e717] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e718] [cursor=pointer]
+                - group [ref=e719] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e721] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFMDThO2rrMxRqFytoIVIFm
+                - group [ref=e722] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e724] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THFMDThO2rrMxRqFytoIVIFm
+                - group [ref=e725] [cursor=pointer]
+                - group [ref=e726] [cursor=pointer]:
+                  - link "View full playlist" [ref=e729] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THFMDThO2rrMxRqFytoIVIFm
+          - generic [ref=e731] [cursor=pointer]:
+            - link [ref=e732] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFUYVQEWObi6Qi_5xvCa4ID
+              - generic [ref=e742] [cursor=pointer]:
+                - generic [ref=e745] [cursor=pointer]:
+                  - img
+                - generic [ref=e746] [cursor=pointer]: 41 videos
+            - generic [ref=e749] [cursor=pointer]:
+              - heading "Cypress Tutorial Advanced" [level=3] [ref=e750] [cursor=pointer]:
+                - link "Cypress Tutorial Advanced" [ref=e751] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFUYVQEWObi6Qi_5xvCa4ID
+                  - generic [ref=e752] [cursor=pointer]: Cypress Tutorial Advanced
+              - generic [ref=e754] [cursor=pointer]:
+                - group [ref=e755] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e758] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e759] [cursor=pointer]: •
+                  - link "Playlist" [ref=e762] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e763] [cursor=pointer]
+                - group [ref=e764] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e766] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFUYVQEWObi6Qi_5xvCa4ID
+                - group [ref=e767] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e769] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THFUYVQEWObi6Qi_5xvCa4ID
+                - group [ref=e770] [cursor=pointer]
+                - group [ref=e771] [cursor=pointer]:
+                  - link "View full playlist" [ref=e774] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THFUYVQEWObi6Qi_5xvCa4ID
+          - generic [ref=e776] [cursor=pointer]:
+            - link [ref=e777] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THH9Gq49GTMIhtPfiIlRf0TW
+              - generic [ref=e787] [cursor=pointer]:
+                - generic [ref=e790] [cursor=pointer]:
+                  - img
+                - generic [ref=e791] [cursor=pointer]: 41 videos
+            - generic [ref=e794] [cursor=pointer]:
+              - heading "Cypress Complete Beginners Masterclass 1 | Step by Step" [level=3] [ref=e795] [cursor=pointer]:
+                - link "Cypress Complete Beginners Masterclass 1 | Step by Step" [ref=e796] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THH9Gq49GTMIhtPfiIlRf0TW
+                  - generic [ref=e797] [cursor=pointer]: Cypress Complete Beginners Masterclass 1 | Step by Step
+              - generic [ref=e799] [cursor=pointer]:
+                - group [ref=e800] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e803] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e804] [cursor=pointer]: •
+                  - link "Playlist" [ref=e807] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e808] [cursor=pointer]
+                - group [ref=e809] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e811] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THH9Gq49GTMIhtPfiIlRf0TW
+                - group [ref=e812] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e814] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THH9Gq49GTMIhtPfiIlRf0TW
+                - group [ref=e815] [cursor=pointer]
+                - group [ref=e816] [cursor=pointer]:
+                  - link "View full playlist" [ref=e819] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THH9Gq49GTMIhtPfiIlRf0TW
+          - generic [ref=e820]:
+            - generic [ref=e823]:
+              - img [ref=e825]:
+                - generic [ref=e827]:
+                  - img
+              - heading "Shorts" [level=2] [ref=e830]:
+                - generic [ref=e831]: Shorts
+            - generic [ref=e832]:
+              - generic [ref=e833]:
+                - generic [ref=e836]:
+                  - link [ref=e837] [cursor=pointer]:
+                    - /url: /shorts/jhLziG8XQEs
+                  - generic [ref=e841] [cursor=pointer]:
+                    - link "Top Automation Testing Tools in 2025 | Selenium vs Cypress vs Playwright & More" [ref=e842] [cursor=pointer]:
+                      - /url: /shorts/jhLziG8XQEs
+                      - generic [ref=e843] [cursor=pointer]: Top Automation Testing Tools in 2025 | Selenium vs Cypress vs Playwright & More
+                    - generic [ref=e845] [cursor=pointer]: 38K views
+                  - button "More actions" [ref=e847] [cursor=pointer]:
+                    - generic [ref=e851] [cursor=pointer]:
+                      - img
+                - generic [ref=e857]:
+                  - link [ref=e858] [cursor=pointer]:
+                    - /url: /shorts/tZt-0AvM30s
+                  - generic [ref=e862] [cursor=pointer]:
+                    - link "What Is Cypress? The Ultimate Tool for Web Testing" [ref=e863] [cursor=pointer]:
+                      - /url: /shorts/tZt-0AvM30s
+                      - generic [ref=e864] [cursor=pointer]: What Is Cypress? The Ultimate Tool for Web Testing
+                    - generic [ref=e866] [cursor=pointer]: 6.5K views
+                  - button "More actions" [ref=e868] [cursor=pointer]:
+                    - generic [ref=e872] [cursor=pointer]:
+                      - img
+                - generic [ref=e878]:
+                  - link [ref=e879] [cursor=pointer]:
+                    - /url: /shorts/neB9MI_HH2k
+                  - generic [ref=e883] [cursor=pointer]:
+                    - link "Testing a Real-time Chat Web Application using Cypress" [ref=e884] [cursor=pointer]:
+                      - /url: /shorts/neB9MI_HH2k
+                      - generic [ref=e885] [cursor=pointer]: Testing a Real-time Chat Web Application using Cypress
+                    - generic [ref=e887] [cursor=pointer]: 861 views
+                  - button "More actions" [ref=e889] [cursor=pointer]:
+                    - generic [ref=e893] [cursor=pointer]:
+                      - img
+                - generic [ref=e899]:
+                  - link [ref=e900] [cursor=pointer]:
+                    - /url: /shorts/0LKpcArklXk
+                  - generic [ref=e904] [cursor=pointer]:
+                    - link "Selenium VS Playwright VS Cypress" [ref=e905] [cursor=pointer]:
+                      - /url: /shorts/0LKpcArklXk
+                      - generic [ref=e906] [cursor=pointer]: Selenium VS Playwright VS Cypress
+                    - generic [ref=e908] [cursor=pointer]: 31K views
+                  - button "More actions" [ref=e910] [cursor=pointer]:
+                    - generic [ref=e914] [cursor=pointer]:
+                      - img
+                - generic [ref=e920]:
+                  - link [ref=e921] [cursor=pointer]:
+                    - /url: /shorts/TWiKKjeGaLc
+                  - generic [ref=e925] [cursor=pointer]:
+                    - 'link "🚀 Elevate Your API Testing Game: Playwright vs. Cypress!" [ref=e926] [cursor=pointer]':
+                      - /url: /shorts/TWiKKjeGaLc
+                      - generic [ref=e927] [cursor=pointer]: "🚀 Elevate Your API Testing Game: Playwright vs. Cypress!"
+                    - generic [ref=e929] [cursor=pointer]: 6.4K views
+                  - button "More actions" [ref=e931] [cursor=pointer]:
+                    - generic [ref=e935] [cursor=pointer]:
+                      - img
+              - generic [ref=e939]:
+                - generic [ref=e942]:
+                  - link [ref=e943] [cursor=pointer]:
+                    - /url: /shorts/HDd5W2Zw_jo
+                  - generic [ref=e947] [cursor=pointer]:
+                    - link "How to write an E2E test in Cypress" [ref=e948] [cursor=pointer]:
+                      - /url: /shorts/HDd5W2Zw_jo
+                      - generic [ref=e949] [cursor=pointer]: How to write an E2E test in Cypress
+                    - generic [ref=e951] [cursor=pointer]: 6.5K views
+                  - button "More actions" [ref=e953] [cursor=pointer]:
+                    - generic [ref=e957] [cursor=pointer]:
+                      - img
+                - generic [ref=e963]:
+                  - link [ref=e964] [cursor=pointer]:
+                    - /url: /shorts/oNmcq1ZSPbs
+                  - generic [ref=e968] [cursor=pointer]:
+                    - 'link "What Is Cypress In Automation Testing & Its Benefits? #automationtesting #testing #testautomation" [ref=e969] [cursor=pointer]':
+                      - /url: /shorts/oNmcq1ZSPbs
+                      - generic [ref=e970] [cursor=pointer]: "What Is Cypress In Automation Testing & Its Benefits? #automationtesting #testing #testautomation"
+                    - generic [ref=e972] [cursor=pointer]: 8.2K views
+                  - button "More actions" [ref=e974] [cursor=pointer]:
+                    - generic [ref=e978] [cursor=pointer]:
+                      - img
+                - generic [ref=e984]:
+                  - link [ref=e985] [cursor=pointer]:
+                    - /url: /shorts/OjxbCs2lNHA
+                  - generic [ref=e989] [cursor=pointer]:
+                    - link "5 Cypress Key Features You Need to Know! 🤔" [ref=e990] [cursor=pointer]:
+                      - /url: /shorts/OjxbCs2lNHA
+                      - generic [ref=e991] [cursor=pointer]: 5 Cypress Key Features You Need to Know! 🤔
+                    - generic [ref=e993] [cursor=pointer]: 25K views
+                  - button "More actions" [ref=e995] [cursor=pointer]:
+                    - generic [ref=e999] [cursor=pointer]:
+                      - img
+                - generic [ref=e1005]:
+                  - link [ref=e1006] [cursor=pointer]:
+                    - /url: /shorts/W8xsbjMVRb8
+                  - generic [ref=e1010] [cursor=pointer]:
+                    - 'link "cypress writing first test | #cypress | automation testing" [ref=e1011] [cursor=pointer]':
+                      - /url: /shorts/W8xsbjMVRb8
+                      - generic [ref=e1012] [cursor=pointer]: "cypress writing first test | #cypress | automation testing"
+                    - generic [ref=e1014] [cursor=pointer]: 7.8K views
+                  - button "More actions" [ref=e1016] [cursor=pointer]:
+                    - generic [ref=e1020] [cursor=pointer]:
+                      - img
+                - generic [ref=e1026]:
+                  - link [ref=e1027] [cursor=pointer]:
+                    - /url: /shorts/DM4Mb-JEf1c
+                  - generic [ref=e1031] [cursor=pointer]:
+                    - 'link "What is Cypress?|Cypress Automation Testing #cypresstesting#cypress#automationtesting" [ref=e1032] [cursor=pointer]':
+                      - /url: /shorts/DM4Mb-JEf1c
+                      - generic [ref=e1033] [cursor=pointer]: "What is Cypress?|Cypress Automation Testing #cypresstesting#cypress#automationtesting"
+                    - generic [ref=e1035] [cursor=pointer]: 933 views
+                  - button "More actions" [ref=e1037] [cursor=pointer]:
+                    - generic [ref=e1041] [cursor=pointer]:
+                      - img
+            - button "Show more" [ref=e1048] [cursor=pointer]:
+              - generic [ref=e1049] [cursor=pointer]: Show more
+              - generic [ref=e1053] [cursor=pointer]:
+                - img
+          - generic [ref=e1058] [cursor=pointer]:
+            - link [ref=e1059] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFf4ivHGHKdcfs0X5pnPExD
+              - generic [ref=e1069] [cursor=pointer]:
+                - generic [ref=e1072] [cursor=pointer]:
+                  - img
+                - generic [ref=e1073] [cursor=pointer]: 41 videos
+            - generic [ref=e1076] [cursor=pointer]:
+              - heading "Testing JavaScript with Cypress – Full Course" [level=3] [ref=e1077] [cursor=pointer]:
+                - link "Testing JavaScript with Cypress – Full Course" [ref=e1078] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFf4ivHGHKdcfs0X5pnPExD
+                  - generic [ref=e1079] [cursor=pointer]: Testing JavaScript with Cypress – Full Course
+              - generic [ref=e1081] [cursor=pointer]:
+                - group [ref=e1082] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1085] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e1086] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1089] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1090] [cursor=pointer]
+                - group [ref=e1091] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e1093] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFf4ivHGHKdcfs0X5pnPExD
+                - group [ref=e1094] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e1096] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THFf4ivHGHKdcfs0X5pnPExD&pp=0gcJCRoBOCosWNin
+                - group [ref=e1097] [cursor=pointer]
+                - group [ref=e1098] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1101] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THFf4ivHGHKdcfs0X5pnPExD
+          - generic [ref=e1103] [cursor=pointer]:
+            - link [ref=e1104] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THEBZVcY8fawAB_nSFBl0XC7
+              - generic [ref=e1114] [cursor=pointer]:
+                - generic [ref=e1117] [cursor=pointer]:
+                  - img
+                - generic [ref=e1118] [cursor=pointer]: 42 videos
+            - generic [ref=e1121] [cursor=pointer]:
+              - heading "Cypress End-to-End Testing" [level=3] [ref=e1122] [cursor=pointer]:
+                - link "Cypress End-to-End Testing" [ref=e1123] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THEBZVcY8fawAB_nSFBl0XC7
+                  - generic [ref=e1124] [cursor=pointer]: Cypress End-to-End Testing
+              - generic [ref=e1126] [cursor=pointer]:
+                - group [ref=e1127] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1130] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e1131] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1134] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1135] [cursor=pointer]
+                - group [ref=e1136] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e1138] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THEBZVcY8fawAB_nSFBl0XC7
+                - group [ref=e1139] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e1141] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THEBZVcY8fawAB_nSFBl0XC7
+                - group [ref=e1142] [cursor=pointer]
+                - group [ref=e1143] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1146] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEBZVcY8fawAB_nSFBl0XC7
+          - generic [ref=e1148]:
+            - link [ref=e1150] [cursor=pointer]:
+              - /url: /watch?v=kZbuYLalk9U&pp=ygUXQ3lwcmVzcyBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e1152] [cursor=pointer]:
+              - generic [ref=e1153] [cursor=pointer]:
+                - generic [ref=e1154] [cursor=pointer]:
+                  - heading "Cypress Automation Testing Part01 | Cypress Tutorial | Cypress Testing with JavaScript 1 hour, 18 minutes" [level=3] [ref=e1155] [cursor=pointer]:
+                    - link "Cypress Automation Testing Part01 | Cypress Tutorial | Cypress Testing with JavaScript 1 hour, 18 minutes" [ref=e1156] [cursor=pointer]:
+                      - /url: /watch?v=kZbuYLalk9U&pp=ygUXQ3lwcmVzcyBieSBUZXN0ZXJzIFRhbGs%3D
+                      - generic "Cypress Automation Testing Part01 | Cypress Tutorial | Cypress Testing with JavaScript 1 hour, 18 minutes" [ref=e1157] [cursor=pointer]: Cypress Automation Testing Part01 | Cypress Tutorial | Cypress Testing with JavaScript
+                  - button "Action menu" [ref=e1161] [cursor=pointer]:
+                    - generic [ref=e1164] [cursor=pointer]:
+                      - img
+                - generic [ref=e1167] [cursor=pointer]:
+                  - generic [ref=e1168] [cursor=pointer]: 3K views
+                  - generic [ref=e1169] [cursor=pointer]: •2 years ago
+              - generic [ref=e1170] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e1171] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e1176] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e1177] [cursor=pointer]:
+                - generic [ref=e1178] [cursor=pointer]:
+                  - generic [ref=e1179] [cursor=pointer]: Cypress
+                  - generic [ref=e1180] [cursor=pointer]: Tutorial |
+                  - generic [ref=e1181] [cursor=pointer]: Cypress
+                  - generic [ref=e1182] [cursor=pointer]: "Automation | #"
+                  - generic [ref=e1183] [cursor=pointer]: cypress
+                  - generic [ref=e1184] [cursor=pointer]: "#cypresstutorial #tutorial"
+                  - generic [ref=e1185] [cursor=pointer]: Cypress
+                  - generic [ref=e1186] [cursor=pointer]: Automation
+                  - generic [ref=e1187] [cursor=pointer]: Testing
+                  - generic [ref=e1188] [cursor=pointer]: End to End Web ...
+                - tooltip "tooltip"
+              - generic [ref=e1191] [cursor=pointer]:
+                - generic [ref=e1192] [cursor=pointer]:
+                  - generic [ref=e1196] [cursor=pointer]:
+                    - generic [ref=e1197] [cursor=pointer]: "15"
+                    - generic [ref=e1198] [cursor=pointer]: chapters
+                  - button "Cypress Tutorial Full Course | Cypress Getting Started Chapter01 | What is cypress advantages and limitations | Cypress vs Selenium WebDriver | Install nodejs and visual studio code | How to install cypress | open Cypress Test Runner | Cypress Scaffold examples | Cypress folder structure | Cypress Studio Record and Play Test | How to Write First Cypress Automation Test | How create logs in cypress | How to run test on chrome edge firefox | How to run test in headless mode | How to disable auto rerun test in cypress" [ref=e1199] [cursor=pointer]:
+                    - generic [ref=e1200] [cursor=pointer]: Cypress Tutorial Full Course | Cypress Getting Started Chapter01 | What is cypress advantages and limitations | Cypress vs Selenium WebDriver | Install nodejs and visual studio code | How to install cypress | open Cypress Test Runner | Cypress Scaffold examples | Cypress folder structure | Cypress Studio Record and Play Test | How to Write First Cypress Automation Test | How create logs in cypress | How to run test on chrome edge firefox | How to run test in headless mode | How to disable auto rerun test in cypress
+                - button "More" [ref=e1205] [cursor=pointer]:
+                  - generic [ref=e1209] [cursor=pointer]:
+                    - img
+          - generic [ref=e1214] [cursor=pointer]:
+            - link [ref=e1215] [cursor=pointer]:
+              - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+              - generic [ref=e1225] [cursor=pointer]:
+                - generic [ref=e1228] [cursor=pointer]:
+                  - img
+                - generic [ref=e1229] [cursor=pointer]: 24 videos
+            - generic [ref=e1232] [cursor=pointer]:
+              - heading "Playwright API Testing by Testers Talk☑️" [level=3] [ref=e1233] [cursor=pointer]:
+                - link "Playwright API Testing by Testers Talk☑️" [ref=e1234] [cursor=pointer]:
+                  - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+                  - generic [ref=e1235] [cursor=pointer]: Playwright API Testing by Testers Talk☑️
+              - generic [ref=e1237] [cursor=pointer]:
+                - group [ref=e1238] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1241] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e1242] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1245] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1246] [cursor=pointer]
+                - group [ref=e1247] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e1249] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+                - group [ref=e1250] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e1252] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+                - group [ref=e1253] [cursor=pointer]
+                - group [ref=e1254] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1257] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+          - generic [ref=e1259]:
+            - link [ref=e1261] [cursor=pointer]:
+              - /url: /watch?v=ktapPLK2DCI&pp=ygUXQ3lwcmVzcyBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e1263] [cursor=pointer]:
+              - generic [ref=e1264] [cursor=pointer]:
+                - generic [ref=e1265] [cursor=pointer]:
+                  - heading "Cypress Chapter01 Overview End-to-End Testing 1 minute, 53 seconds" [level=3] [ref=e1266] [cursor=pointer]:
+                    - link "Cypress Chapter01 Overview End-to-End Testing 1 minute, 53 seconds" [ref=e1267] [cursor=pointer]:
+                      - /url: /watch?v=ktapPLK2DCI&pp=ygUXQ3lwcmVzcyBieSBUZXN0ZXJzIFRhbGs%3D
+                      - generic "Cypress Chapter01 Overview End-to-End Testing 1 minute, 53 seconds" [ref=e1268] [cursor=pointer]: Cypress Chapter01 Overview End-to-End Testing
+                  - button "Action menu" [ref=e1272] [cursor=pointer]:
+                    - generic [ref=e1275] [cursor=pointer]:
+                      - img
+                - generic [ref=e1278] [cursor=pointer]:
+                  - generic [ref=e1279] [cursor=pointer]: 1.3K views
+                  - generic [ref=e1280] [cursor=pointer]: •2 years ago
+              - generic [ref=e1281] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e1282] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e1287] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e1288] [cursor=pointer]:
+                - generic [ref=e1289] [cursor=pointer]:
+                  - generic [ref=e1290] [cursor=pointer]: Cypress
+                  - generic [ref=e1291] [cursor=pointer]: Tutorial Full Course 2023 | Learn
+                  - generic [ref=e1292] [cursor=pointer]: Cypress
+                  - generic [ref=e1293] [cursor=pointer]: "in 5 Hrs | #"
+                  - generic [ref=e1294] [cursor=pointer]: cypress
+                  - generic [ref=e1295] [cursor=pointer]: "#cypresstutorial #tutorial"
+                  - generic [ref=e1296] [cursor=pointer]: Cypress
+                  - generic [ref=e1297] [cursor=pointer]: Automation
+                  - generic [ref=e1298] [cursor=pointer]: Testing
+                  - generic [ref=e1299] [cursor=pointer]: End ...
+                - tooltip "tooltip"
+          - generic [ref=e1301] [cursor=pointer]:
+            - link [ref=e1302] [cursor=pointer]:
+              - /url: /watch?v=QKBa8lt5Wfo&list=PLUeDIlio4THGaSQ_s5WFc2Mo7Ikne2kA5&pp=0gcJCcsEOCosWNin
+              - generic [ref=e1312] [cursor=pointer]:
+                - generic [ref=e1315] [cursor=pointer]:
+                  - img
+                - generic [ref=e1316] [cursor=pointer]: 36 videos
+            - generic [ref=e1319] [cursor=pointer]:
+              - heading "API Testing by Testers Talk☑️" [level=3] [ref=e1320] [cursor=pointer]:
+                - link "API Testing by Testers Talk☑️" [ref=e1321] [cursor=pointer]:
+                  - /url: /watch?v=QKBa8lt5Wfo&list=PLUeDIlio4THGaSQ_s5WFc2Mo7Ikne2kA5&pp=0gcJCcsEOCosWNin
+                  - generic [ref=e1322] [cursor=pointer]: API Testing by Testers Talk☑️
+              - generic [ref=e1324] [cursor=pointer]:
+                - group [ref=e1325] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1328] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e1329] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1332] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1333] [cursor=pointer]
+                - group [ref=e1334] [cursor=pointer]:
+                  - link "API Testing Postman Tutorial Full Course 2024 · 2:43:38" [ref=e1336] [cursor=pointer]:
+                    - /url: /watch?v=QKBa8lt5Wfo&list=PLUeDIlio4THGaSQ_s5WFc2Mo7Ikne2kA5
+                - group [ref=e1337] [cursor=pointer]:
+                  - link "REST Assured API Testing Tutorial Crash Course 2024 · 4:06:41" [ref=e1339] [cursor=pointer]:
+                    - /url: /watch?v=o9KJhGHl49M&list=PLUeDIlio4THGaSQ_s5WFc2Mo7Ikne2kA5
+                - group [ref=e1340] [cursor=pointer]
+                - group [ref=e1341] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1344] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THGaSQ_s5WFc2Mo7Ikne2kA5
+          - generic [ref=e1346] [cursor=pointer]:
+            - link [ref=e1347] [cursor=pointer]:
+              - /url: /watch?v=7CYgItuHq5M&list=PLZMWkkQEwOPnxrxi544nL1vdC1noooXPx
+              - generic [ref=e1357] [cursor=pointer]:
+                - generic [ref=e1360] [cursor=pointer]:
+                  - img
+                - generic [ref=e1361] [cursor=pointer]: 13 videos
+            - generic [ref=e1364] [cursor=pointer]:
+              - heading "Cypress Automation Testing Tutorial For Beginners" [level=3] [ref=e1365] [cursor=pointer]:
+                - link "Cypress Automation Testing Tutorial For Beginners" [ref=e1366] [cursor=pointer]:
+                  - /url: /watch?v=7CYgItuHq5M&list=PLZMWkkQEwOPnxrxi544nL1vdC1noooXPx
+                  - generic [ref=e1367] [cursor=pointer]: Cypress Automation Testing Tutorial For Beginners
+              - generic [ref=e1369] [cursor=pointer]:
+                - group [ref=e1370] [cursor=pointer]:
+                  - link "TestMu AI (Formerly LambdaTest)" [ref=e1373] [cursor=pointer]:
+                    - /url: /@TestMuAI
+                  - generic [ref=e1374] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1377] [cursor=pointer]:
+                    - /url: /@TestMuAI
+                - group [ref=e1378] [cursor=pointer]
+                - group [ref=e1379] [cursor=pointer]:
+                  - link "Introduction to Cypress Testing | Web Automation | Cypress Tutorial | Part 1 · 14:33" [ref=e1381] [cursor=pointer]:
+                    - /url: /watch?v=7CYgItuHq5M&list=PLZMWkkQEwOPnxrxi544nL1vdC1noooXPx
+                - group [ref=e1382] [cursor=pointer]:
+                  - link "Is Cypress Easy to Learn? GET and FIND Command Hacks💻 | Cypress Tutorial | Part 2 · 20:31" [ref=e1384] [cursor=pointer]:
+                    - /url: /watch?v=asFbGBf5SNc&list=PLZMWkkQEwOPnxrxi544nL1vdC1noooXPx
+                - group [ref=e1385] [cursor=pointer]
+                - group [ref=e1386] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1389] [cursor=pointer]:
+                    - /url: /playlist?list=PLZMWkkQEwOPnxrxi544nL1vdC1noooXPx
+          - generic [ref=e1391] [cursor=pointer]:
+            - link [ref=e1392] [cursor=pointer]:
+              - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THF7brEKpOSAZk9CF_8LTmEQ
+              - generic [ref=e1402] [cursor=pointer]:
+                - generic [ref=e1405] [cursor=pointer]:
+                  - img
+                - generic [ref=e1406] [cursor=pointer]: 41 videos
+            - generic [ref=e1409] [cursor=pointer]:
+              - heading "Cypress Testing using JavaScript" [level=3] [ref=e1410] [cursor=pointer]:
+                - link "Cypress Testing using JavaScript" [ref=e1411] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THF7brEKpOSAZk9CF_8LTmEQ
+                  - generic [ref=e1412] [cursor=pointer]: Cypress Testing using JavaScript
+              - generic [ref=e1414] [cursor=pointer]:
+                - group [ref=e1415] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1418] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e1419] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1422] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1423] [cursor=pointer]
+                - group [ref=e1424] [cursor=pointer]:
+                  - link "Cypress Tutorial Full Course | Cypress Automation | Learn Cypress in 5 Hrs · 5:04:18" [ref=e1426] [cursor=pointer]:
+                    - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THF7brEKpOSAZk9CF_8LTmEQ
+                - group [ref=e1427] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e1429] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THF7brEKpOSAZk9CF_8LTmEQ
+                - group [ref=e1430] [cursor=pointer]
+                - group [ref=e1431] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1434] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THF7brEKpOSAZk9CF_8LTmEQ
+          - generic [ref=e1436] [cursor=pointer]:
+            - link [ref=e1437] [cursor=pointer]:
+              - /url: /watch?v=6eaWRdpd-RQ&list=PLUeDIlio4THEc6H3dlFSIC0JenBpAlRqz
+              - generic [ref=e1447] [cursor=pointer]:
+                - generic [ref=e1450] [cursor=pointer]:
+                  - img
+                - generic [ref=e1451] [cursor=pointer]: 38 videos
+            - generic [ref=e1454] [cursor=pointer]:
+              - heading "Cypress Beginner to Pro" [level=3] [ref=e1455] [cursor=pointer]:
+                - link "Cypress Beginner to Pro" [ref=e1456] [cursor=pointer]:
+                  - /url: /watch?v=6eaWRdpd-RQ&list=PLUeDIlio4THEc6H3dlFSIC0JenBpAlRqz
+                  - generic [ref=e1457] [cursor=pointer]: Cypress Beginner to Pro
+              - generic [ref=e1459] [cursor=pointer]:
+                - group [ref=e1460] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1463] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - generic [ref=e1464] [cursor=pointer]: •
+                  - link "Playlist" [ref=e1467] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1468] [cursor=pointer]
+                - group [ref=e1469] [cursor=pointer]:
+                  - 'link "Cypress #1 What is Cypress? Advantages & Limitations of Cypress · 6:27" [ref=e1471] [cursor=pointer]':
+                    - /url: /watch?v=6eaWRdpd-RQ&list=PLUeDIlio4THEc6H3dlFSIC0JenBpAlRqz
+                - group [ref=e1472] [cursor=pointer]:
+                  - link "Cypress GitHub Repository E2E Testing · 0:43" [ref=e1474] [cursor=pointer]:
+                    - /url: /watch?v=Eilrdx99t60&list=PLUeDIlio4THEc6H3dlFSIC0JenBpAlRqz
+                - group [ref=e1475] [cursor=pointer]
+                - group [ref=e1476] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1479] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEc6H3dlFSIC0JenBpAlRqz
+```

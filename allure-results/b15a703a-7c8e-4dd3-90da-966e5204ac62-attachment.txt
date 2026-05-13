@@ -1,0 +1,4 @@
+Tests are running in QA env.
+Skill : Playwright by Testers Talk
+Skill : Cypress by Testers Talk
+Skill : JavaScript by Testers Talk

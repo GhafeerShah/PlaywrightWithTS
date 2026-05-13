@@ -1,0 +1,25 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="1.503045000000042">
+<testsuite name="Chapter6/01PostAPI_Request_Static.spec.ts" timestamp="2026-05-13T10:48:53.112Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.007" errors="0">
+<testcase name="Create POST API static request in playwright " classname="Chapter6/01PostAPI_Request_Static.spec.ts" time="1.007">
+<system-out>
+<![CDATA[POST API Response : {
+  "bookingid": 4293,
+  "booking": {
+    "firstname": "playwright typescript by testers talk",
+    "lastname": "playwright javascript by testers talk",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-06-15",
+      "checkout": "2026-06-17"
+    },
+    "additionalneeds": "breakfast"
+  }
+}
+
+[[ATTACHMENT|test-results/Chapter6-01PostAPI_Request-b714f-atic-request-in-playwright--Google-Chrome/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

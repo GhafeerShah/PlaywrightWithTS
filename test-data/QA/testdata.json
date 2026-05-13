@@ -1,0 +1,10 @@
+{
+  "testData1": {
+    "skillSet1": "Playwright by Testers Talk",
+    "skillSet2": "Cypress automation"
+  },
+  "testData2": {
+    "skillSet1": "Cypress by Testers Talk",
+    "skillSet2": "API automation"
+  }
+}

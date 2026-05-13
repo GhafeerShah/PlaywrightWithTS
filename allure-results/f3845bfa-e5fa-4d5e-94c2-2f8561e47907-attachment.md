@@ -1,0 +1,1689 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e12] [cursor=pointer]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19] [cursor=pointer]:
+              - img
+          - generic [ref=e20]: PK
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e26] [cursor=pointer]: Skip navigation
+      - generic [ref=e30]:
+        - search [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - combobox "Search" [expanded] [ref=e35]: Playwright by testers talk
+              - button "Clear search query" [ref=e37] [cursor=pointer]:
+                - generic [ref=e40] [cursor=pointer]:
+                  - img
+            - button "Search" [ref=e44] [cursor=pointer]:
+              - generic [ref=e47] [cursor=pointer]:
+                - img
+        - generic [ref=e49]:
+          - button "Search with your voice" [ref=e51] [cursor=pointer]:
+            - generic [ref=e55] [cursor=pointer]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e60]:
+        - button "Settings" [ref=e65] [cursor=pointer]:
+          - generic [ref=e68] [cursor=pointer]:
+            - img
+        - link "Sign in" [ref=e71] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253D2poXBtifpzA%2526list%253DPLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&hl=en&ec=65620
+          - generic [ref=e75] [cursor=pointer]:
+            - img
+          - generic [ref=e77] [cursor=pointer]: Sign in
+  - generic [ref=e81]:
+    - main [ref=e82]:
+      - generic [ref=e83]:
+        - generic [ref=e85]:
+          - complementary [ref=e92]:
+            - generic "YouTube Video Player" [active] [ref=e95]:
+              - generic [ref=e97]:
+                - generic:
+                  - generic [ref=e99] [cursor=pointer]:
+                    - img [ref=e100] [cursor=pointer]
+                    - link "Visit site This link opens in new tab" [ref=e105] [cursor=pointer]:
+                      - generic [ref=e106] [cursor=pointer]: Visit site
+                  - generic [ref=e107]:
+                    - button "My Ad Center" [ref=e111] [cursor=pointer]:
+                      - generic [ref=e112] [cursor=pointer]:
+                        - img
+                    - link "parakeet-ai.com This link opens in new tab" [ref=e113]:
+                      - generic [ref=e114] [cursor=pointer]: parakeet-ai.com
+              - generic [ref=e117]:
+                - slider "Seek slider" [disabled] [ref=e119]
+                - generic [ref=e129]:
+                  - generic [ref=e130]:
+                    - button "Play (k)" [ref=e131] [cursor=pointer]:
+                      - img
+                    - button "Previous (SHIFT+p)" [ref=e132] [cursor=pointer]:
+                      - img
+                    - button "Next (SHIFT+n)" [ref=e133] [cursor=pointer]:
+                      - img
+                    - generic [ref=e134]:
+                      - button "Mute (m)" [ref=e136] [cursor=pointer]:
+                        - img
+                      - slider "Volume"
+                    - button "0 Minutes 2 Seconds of 0 Minutes 51 Seconds" [ref=e140] [cursor=pointer]:
+                      - generic [ref=e141] [cursor=pointer]: 0:02
+                      - generic [ref=e142] [cursor=pointer]: /
+                      - generic [ref=e143] [cursor=pointer]: 0:51
+                  - generic [ref=e144]:
+                    - generic [ref=e145]:
+                      - button "Subtitles/closed captions unavailable" [ref=e146] [cursor=pointer]:
+                        - generic [ref=e147] [cursor=pointer]:
+                          - img
+                      - button "Settings" [ref=e148] [cursor=pointer]:
+                        - img
+                    - generic [ref=e149]:
+                      - button "Theater mode (t)" [ref=e150] [cursor=pointer]:
+                        - img
+                      - button "Full screen (f)" [ref=e151] [cursor=pointer]:
+                        - img
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - generic [ref=e155]:
+                - heading "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial" [level=1] [ref=e157]
+                - generic [ref=e159]:
+                  - generic [ref=e160]:
+                    - generic [ref=e161]:
+                      - link [ref=e162] [cursor=pointer]:
+                        - /url: /@testerstalk
+                      - generic [ref=e164]:
+                        - link "Testers Talk" [ref=e169] [cursor=pointer]:
+                          - /url: /@testerstalk
+                        - generic "29.7 thousand subscribers" [ref=e170]: 29.7K subscribers
+                    - generic [ref=e174]:
+                      - button "Subscribe to Testers Talk." [ref=e176] [cursor=pointer]:
+                        - generic [ref=e178] [cursor=pointer]: Subscribe
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                        - generic:
+                          - img
+                  - generic [ref=e185]:
+                    - generic [ref=e186]:
+                      - generic [ref=e190]:
+                        - button "like this video along with 1,338 other people" [ref=e194] [cursor=pointer]:
+                          - generic [ref=e198] [cursor=pointer]:
+                            - img
+                          - generic [ref=e199] [cursor=pointer]: 1.3K
+                        - button "Dislike this video" [ref=e206] [cursor=pointer]:
+                          - generic [ref=e210] [cursor=pointer]:
+                            - img
+                      - button "Share" [ref=e216] [cursor=pointer]:
+                        - generic [ref=e220] [cursor=pointer]:
+                          - img
+                        - generic [ref=e221] [cursor=pointer]: Share
+                    - generic [ref=e225]:
+                      - button "Save to playlist" [ref=e228] [cursor=pointer]:
+                        - generic [ref=e232] [cursor=pointer]:
+                          - img
+                        - generic [ref=e233] [cursor=pointer]: Save
+                      - button "Remove ads" [ref=e239] [cursor=pointer]:
+                        - generic [ref=e243] [cursor=pointer]:
+                          - img
+                        - generic [ref=e244] [cursor=pointer]: Remove ads
+                    - button "More actions" [ref=e249] [cursor=pointer]:
+                      - generic [ref=e253] [cursor=pointer]:
+                        - img
+                - generic [ref=e257]:
+                  - generic [ref=e259] [cursor=pointer]:
+                    - generic [ref=e260] [cursor=pointer]:
+                      - generic [ref=e262] [cursor=pointer]:
+                        - generic [ref=e263] [cursor=pointer]: 158K views
+                        - generic [ref=e265] [cursor=pointer]: 2 years ago
+                        - link "#testing" [ref=e267] [cursor=pointer]:
+                          - /url: /hashtag/testing
+                        - link "#playwright" [ref=e269] [cursor=pointer]:
+                          - /url: /hashtag/playwright
+                        - link "#testautomation" [ref=e271] [cursor=pointer]:
+                          - /url: /hashtag/testautomation
+                      - tooltip "tooltip"
+                    - generic [ref=e272] [cursor=pointer]:
+                      - generic [ref=e273] [cursor=pointer]:
+                        - generic [ref=e277] [cursor=pointer]: Playwright enables reliable end-to-end testing for modern web apps. Playwright is an open-source automation library
+                        - generic: …
+                      - button "...more" [ref=e279] [cursor=pointer]
+                  - generic [ref=e281] [cursor=pointer]:
+                    - heading "Live chat replay" [level=2] [ref=e285] [cursor=pointer]
+                    - generic [ref=e289] [cursor=pointer]:
+                      - generic [ref=e292] [cursor=pointer]:
+                        - img
+                      - generic [ref=e293] [cursor=pointer]: See what others said about this video while it was live.
+                      - button "Open panel" [ref=e295] [cursor=pointer]:
+                        - generic [ref=e296] [cursor=pointer]: Open panel
+              - text: •
+            - heading "Comments" [level=2] [ref=e306]:
+              - generic [ref=e307]: Comments
+        - generic [ref=e380]:
+          - generic [ref=e382]:
+            - generic [ref=e384]:
+              - generic [ref=e385]:
+                - generic [ref=e386]:
+                  - heading "Playwright by Testers Talk ✅" [level=3] [ref=e387]:
+                    - link "Playwright by Testers Talk ✅" [ref=e389] [cursor=pointer]:
+                      - /url: /playlist?list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                  - generic [ref=e390]:
+                    - link "Testers Talk" [ref=e392] [cursor=pointer]:
+                      - /url: /@testerstalk
+                    - generic [ref=e393]:
+                      - text: "-"
+                      - generic [ref=e394]:
+                        - generic [ref=e395]: "1"
+                        - generic [ref=e396]: /
+                        - generic [ref=e397]: "82"
+                - button "Collapse" [ref=e399] [cursor=pointer]:
+                  - generic [ref=e402] [cursor=pointer]:
+                    - img
+              - generic [ref=e403]:
+                - generic [ref=e407]:
+                  - generic [ref=e410]:
+                    - button "Loop playlist" [ref=e412] [cursor=pointer]:
+                      - generic [ref=e416] [cursor=pointer]:
+                        - img
+                    - tooltip "tooltip"
+                  - generic [ref=e420]:
+                    - button "Shuffle playlist" [ref=e422] [cursor=pointer]:
+                      - generic [ref=e426] [cursor=pointer]:
+                        - img
+                    - tooltip "tooltip"
+                - button "Action menu" [ref=e434] [cursor=pointer]:
+                  - generic [ref=e437] [cursor=pointer]:
+                    - img
+            - generic [ref=e438]:
+              - generic [ref=e439]:
+                - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial 6 hours, 55 minutes Testers Talk" [ref=e440] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=1&pp=iAQB
+                  - generic [ref=e441] [cursor=pointer]:
+                    - generic [ref=e446] [cursor=pointer]:
+                      - img
+                    - link [ref=e449] [cursor=pointer]:
+                      - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=1&pp=iAQB
+                      - img [ref=e451] [cursor=pointer]
+                      - img [ref=e454] [cursor=pointer]:
+                        - generic [ref=e455] [cursor=pointer]: 6:55:08
+                      - generic:
+                        - generic:
+                          - img
+                    - heading "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial 6 hours, 55 minutes" [level=4] [ref=e457] [cursor=pointer]:
+                      - generic "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial 6 hours, 55 minutes" [ref=e458] [cursor=pointer]: "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial"
+                - button "Action menu" [ref=e464] [cursor=pointer]:
+                  - generic [ref=e467] [cursor=pointer]:
+                    - img
+              - generic [ref=e468]:
+                - 'link "2 #2 Playwright API Testing Tutorial Crash Course 2024 1 hour, 59 minutes Testers Talk" [ref=e469] [cursor=pointer]':
+                  - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=2&pp=iAQB
+                  - generic [ref=e470] [cursor=pointer]:
+                    - generic [ref=e472] [cursor=pointer]: "2"
+                    - link [ref=e475] [cursor=pointer]:
+                      - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=2&pp=iAQB
+                      - img [ref=e477] [cursor=pointer]
+                      - img [ref=e480] [cursor=pointer]:
+                        - generic [ref=e481] [cursor=pointer]: 1:59:55
+                      - generic:
+                        - generic:
+                          - img
+                    - heading "#2 Playwright API Testing Tutorial Crash Course 2024 1 hour, 59 minutes" [level=4] [ref=e483] [cursor=pointer]:
+                      - generic "#2 Playwright API Testing Tutorial Crash Course 2024 1 hour, 59 minutes" [ref=e484] [cursor=pointer]: "#2 Playwright API Testing Tutorial Crash Course 2024"
+                - button "Action menu" [ref=e490] [cursor=pointer]:
+                  - generic [ref=e493] [cursor=pointer]:
+                    - img
+              - generic [ref=e494]:
+                - link "3 Testing Microsoft D365 CRM App. with Playwright 13 minutes, 48 seconds Testers Talk" [ref=e495] [cursor=pointer]:
+                  - /url: /watch?v=WwovRRp0f4o&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=3&pp=iAQB
+                  - generic [ref=e496] [cursor=pointer]:
+                    - generic [ref=e498] [cursor=pointer]: "3"
+                    - link [ref=e501] [cursor=pointer]:
+                      - /url: /watch?v=WwovRRp0f4o&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=3&pp=iAQB
+                      - img [ref=e503] [cursor=pointer]
+                      - img [ref=e506] [cursor=pointer]:
+                        - generic [ref=e507] [cursor=pointer]: 13:48
+                      - generic:
+                        - generic:
+                          - img
+                    - heading "Testing Microsoft D365 CRM App. with Playwright 13 minutes, 48 seconds" [level=4] [ref=e509] [cursor=pointer]:
+                      - generic "Testing Microsoft D365 CRM App. with Playwright 13 minutes, 48 seconds" [ref=e510] [cursor=pointer]: Testing Microsoft D365 CRM App. with Playwright
+                - button "Action menu" [ref=e516] [cursor=pointer]:
+                  - generic [ref=e519] [cursor=pointer]:
+                    - img
+              - generic [ref=e520]:
+                - 'link "4 #3 Playwright with Azure DevOps Pipeline Tutorial Complete Guide 52 minutes Testers Talk" [ref=e521] [cursor=pointer]':
+                  - /url: /watch?v=Exx2M5Pz06g&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=4&pp=iAQB
+                  - generic [ref=e522] [cursor=pointer]:
+                    - generic [ref=e524] [cursor=pointer]: "4"
+                    - link [ref=e527] [cursor=pointer]:
+                      - /url: /watch?v=Exx2M5Pz06g&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=4&pp=iAQB
+                      - img [ref=e529] [cursor=pointer]
+                      - img [ref=e532] [cursor=pointer]:
+                        - generic [ref=e533] [cursor=pointer]: 52:28
+                      - generic:
+                        - generic:
+                          - img
+                    - heading "#3 Playwright with Azure DevOps Pipeline Tutorial Complete Guide 52 minutes" [level=4] [ref=e535] [cursor=pointer]:
+                      - generic "#3 Playwright with Azure DevOps Pipeline Tutorial Complete Guide 52 minutes" [ref=e536] [cursor=pointer]: "#3 Playwright with Azure DevOps Pipeline Tutorial Complete Guide"
+                - button "Action menu" [ref=e542] [cursor=pointer]:
+                  - generic [ref=e545] [cursor=pointer]:
+                    - img
+              - generic [ref=e546]:
+                - 'link "5 Playwright #1 Chapter01 Introduction 2 minutes, 40 seconds Testers Talk" [ref=e547] [cursor=pointer]':
+                  - /url: /watch?v=4G4BPFdqIEQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=5&pp=iAQB
+                  - generic [ref=e548] [cursor=pointer]:
+                    - generic [ref=e550] [cursor=pointer]: "5"
+                    - link [ref=e553] [cursor=pointer]:
+                      - /url: /watch?v=4G4BPFdqIEQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=5&pp=iAQB
+                      - img [ref=e555] [cursor=pointer]
+                      - img [ref=e558] [cursor=pointer]:
+                        - generic [ref=e559] [cursor=pointer]: 2:40
+                      - generic:
+                        - generic:
+                          - img
+                    - 'heading "Playwright #1 Chapter01 Introduction 2 minutes, 40 seconds" [level=4] [ref=e561] [cursor=pointer]':
+                      - 'generic "Playwright #1 Chapter01 Introduction 2 minutes, 40 seconds" [ref=e562] [cursor=pointer]': "Playwright #1 Chapter01 Introduction"
+                - button "Action menu" [ref=e568] [cursor=pointer]:
+                  - generic [ref=e571] [cursor=pointer]:
+                    - img
+              - generic [ref=e572]:
+                - 'link "6 Playwright #2 What is Playwright? Advantages & Limitations 6 minutes, 17 seconds Testers Talk" [ref=e573] [cursor=pointer]':
+                  - /url: /watch?v=dMiDYASMlX8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=6&pp=iAQB
+                  - generic [ref=e574] [cursor=pointer]:
+                    - generic [ref=e576] [cursor=pointer]: "6"
+                    - link [ref=e579] [cursor=pointer]:
+                      - /url: /watch?v=dMiDYASMlX8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=6&pp=iAQB
+                      - img [ref=e581] [cursor=pointer]
+                      - img [ref=e584] [cursor=pointer]:
+                        - generic [ref=e585] [cursor=pointer]: 6:17
+                      - generic:
+                        - generic:
+                          - img
+                    - 'heading "Playwright #2 What is Playwright? Advantages & Limitations 6 minutes, 17 seconds" [level=4] [ref=e587] [cursor=pointer]':
+                      - 'generic "Playwright #2 What is Playwright? Advantages & Limitations 6 minutes, 17 seconds" [ref=e588] [cursor=pointer]': "Playwright #2 What is Playwright? Advantages & Limitations"
+                - button "Action menu" [ref=e594] [cursor=pointer]:
+                  - generic [ref=e597] [cursor=pointer]:
+                    - img
+              - generic [ref=e598]:
+                - 'link "7 Playwright #3 Playwright Architecture in Detail 5 minutes, 49 seconds Testers Talk" [ref=e599] [cursor=pointer]':
+                  - /url: /watch?v=f4y1pJdkdNA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=7&pp=iAQB
+                  - generic [ref=e600] [cursor=pointer]:
+                    - generic [ref=e602] [cursor=pointer]: "7"
+                    - link [ref=e605] [cursor=pointer]:
+                      - /url: /watch?v=f4y1pJdkdNA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=7&pp=iAQB
+                    - 'heading "Playwright #3 Playwright Architecture in Detail 5 minutes, 49 seconds" [level=4] [ref=e608] [cursor=pointer]':
+                      - 'generic "Playwright #3 Playwright Architecture in Detail 5 minutes, 49 seconds" [ref=e609] [cursor=pointer]': "Playwright #3 Playwright Architecture in Detail"
+                - button "Action menu" [ref=e615] [cursor=pointer]:
+                  - generic [ref=e618] [cursor=pointer]:
+                    - img
+              - generic [ref=e619]:
+                - 'link "8 Playwright #4 Playwright Vs Cypress Automation Tools 3 minutes, 11 seconds Testers Talk" [ref=e620] [cursor=pointer]':
+                  - /url: /watch?v=nRzk4Zj_Bps&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=8&pp=iAQB
+                  - generic [ref=e621] [cursor=pointer]:
+                    - generic [ref=e623] [cursor=pointer]: "8"
+                    - link [ref=e626] [cursor=pointer]:
+                      - /url: /watch?v=nRzk4Zj_Bps&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=8&pp=iAQB
+                    - 'heading "Playwright #4 Playwright Vs Cypress Automation Tools 3 minutes, 11 seconds" [level=4] [ref=e629] [cursor=pointer]':
+                      - 'generic "Playwright #4 Playwright Vs Cypress Automation Tools 3 minutes, 11 seconds" [ref=e630] [cursor=pointer]': "Playwright #4 Playwright Vs Cypress Automation Tools"
+                - button "Action menu" [ref=e636] [cursor=pointer]:
+                  - generic [ref=e639] [cursor=pointer]:
+                    - img
+              - generic [ref=e640]:
+                - 'link "9 Playwright #5 Playwright Vs Selenium WebDriver 5 minutes, 13 seconds Testers Talk" [ref=e641] [cursor=pointer]':
+                  - /url: /watch?v=p1CIYTyKOlc&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=9&pp=iAQB
+                  - generic [ref=e642] [cursor=pointer]:
+                    - generic [ref=e644] [cursor=pointer]: "9"
+                    - link [ref=e647] [cursor=pointer]:
+                      - /url: /watch?v=p1CIYTyKOlc&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=9&pp=iAQB
+                    - 'heading "Playwright #5 Playwright Vs Selenium WebDriver 5 minutes, 13 seconds" [level=4] [ref=e650] [cursor=pointer]':
+                      - 'generic "Playwright #5 Playwright Vs Selenium WebDriver 5 minutes, 13 seconds" [ref=e651] [cursor=pointer]': "Playwright #5 Playwright Vs Selenium WebDriver"
+                - button "Action menu" [ref=e657] [cursor=pointer]:
+                  - generic [ref=e660] [cursor=pointer]:
+                    - img
+              - generic [ref=e661]:
+                - 'link "10 Playwright #6 Software Requirement 51 seconds Testers Talk" [ref=e662] [cursor=pointer]':
+                  - /url: /watch?v=Ohn9V-cr5Rw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=10&pp=iAQB
+                  - generic [ref=e663] [cursor=pointer]:
+                    - generic [ref=e665] [cursor=pointer]: "10"
+                    - link [ref=e668] [cursor=pointer]:
+                      - /url: /watch?v=Ohn9V-cr5Rw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=10&pp=iAQB
+                    - 'heading "Playwright #6 Software Requirement 51 seconds" [level=4] [ref=e671] [cursor=pointer]':
+                      - 'generic "Playwright #6 Software Requirement 51 seconds" [ref=e672] [cursor=pointer]': "Playwright #6 Software Requirement"
+                - button "Action menu" [ref=e678] [cursor=pointer]:
+                  - generic [ref=e681] [cursor=pointer]:
+                    - img
+              - generic [ref=e682]:
+                - 'link "11 Playwright #7 Install NodeJS & Visual Studio Code 4 minutes, 41 seconds Testers Talk" [ref=e683] [cursor=pointer]':
+                  - /url: /watch?v=nGL_aRZxpOo&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=11&pp=iAQB
+                  - generic [ref=e684] [cursor=pointer]:
+                    - generic [ref=e686] [cursor=pointer]: "11"
+                    - link [ref=e689] [cursor=pointer]:
+                      - /url: /watch?v=nGL_aRZxpOo&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=11&pp=iAQB
+                    - 'heading "Playwright #7 Install NodeJS & Visual Studio Code 4 minutes, 41 seconds" [level=4] [ref=e692] [cursor=pointer]':
+                      - 'generic "Playwright #7 Install NodeJS & Visual Studio Code 4 minutes, 41 seconds" [ref=e693] [cursor=pointer]': "Playwright #7 Install NodeJS & Visual Studio Code"
+                - button "Action menu" [ref=e699] [cursor=pointer]:
+                  - generic [ref=e702] [cursor=pointer]:
+                    - img
+              - generic [ref=e703]:
+                - 'link "12 Playwright #8 Install Playwright Using Visual Studio Code 4 minutes, 3 seconds Testers Talk" [ref=e704] [cursor=pointer]':
+                  - /url: /watch?v=RgS63OwJiPE&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=12&pp=iAQB
+                  - generic [ref=e705] [cursor=pointer]:
+                    - generic [ref=e707] [cursor=pointer]: "12"
+                    - link [ref=e710] [cursor=pointer]:
+                      - /url: /watch?v=RgS63OwJiPE&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=12&pp=iAQB
+                    - 'heading "Playwright #8 Install Playwright Using Visual Studio Code 4 minutes, 3 seconds" [level=4] [ref=e713] [cursor=pointer]':
+                      - 'generic "Playwright #8 Install Playwright Using Visual Studio Code 4 minutes, 3 seconds" [ref=e714] [cursor=pointer]': "Playwright #8 Install Playwright Using Visual Studio Code"
+                - button "Action menu" [ref=e720] [cursor=pointer]:
+                  - generic [ref=e723] [cursor=pointer]:
+                    - img
+              - generic [ref=e724]:
+                - 'link "13 Playwright #9 Playwright Folder Structure 3 minutes, 41 seconds Testers Talk" [ref=e725] [cursor=pointer]':
+                  - /url: /watch?v=wC_JVXy6EK0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=13&pp=iAQB
+                  - generic [ref=e726] [cursor=pointer]:
+                    - generic [ref=e728] [cursor=pointer]: "13"
+                    - link [ref=e731] [cursor=pointer]:
+                      - /url: /watch?v=wC_JVXy6EK0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=13&pp=iAQB
+                    - 'heading "Playwright #9 Playwright Folder Structure 3 minutes, 41 seconds" [level=4] [ref=e734] [cursor=pointer]':
+                      - 'generic "Playwright #9 Playwright Folder Structure 3 minutes, 41 seconds" [ref=e735] [cursor=pointer]': "Playwright #9 Playwright Folder Structure"
+                - button "Action menu" [ref=e741] [cursor=pointer]:
+                  - generic [ref=e744] [cursor=pointer]:
+                    - img
+              - generic [ref=e745]:
+                - 'link "14 Playwright #10 Run Playwright Test & Test Explorer 7 minutes, 37 seconds Testers Talk" [ref=e746] [cursor=pointer]':
+                  - /url: /watch?v=w9T50WOaHe8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=14&pp=iAQB
+                  - generic [ref=e747] [cursor=pointer]:
+                    - generic [ref=e749] [cursor=pointer]: "14"
+                    - link [ref=e752] [cursor=pointer]:
+                      - /url: /watch?v=w9T50WOaHe8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=14&pp=iAQB
+                    - 'heading "Playwright #10 Run Playwright Test & Test Explorer 7 minutes, 37 seconds" [level=4] [ref=e755] [cursor=pointer]':
+                      - 'generic "Playwright #10 Run Playwright Test & Test Explorer 7 minutes, 37 seconds" [ref=e756] [cursor=pointer]': "Playwright #10 Run Playwright Test & Test Explorer"
+                - button "Action menu" [ref=e762] [cursor=pointer]:
+                  - generic [ref=e765] [cursor=pointer]:
+                    - img
+              - generic [ref=e766]:
+                - 'link "15 Playwright #11 Run Test on Google Chrome & Microsoft Edge Browser 5 minutes, 14 seconds Testers Talk" [ref=e767] [cursor=pointer]':
+                  - /url: /watch?v=aI0KqyTGogI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=15&pp=iAQB
+                  - generic [ref=e768] [cursor=pointer]:
+                    - generic [ref=e770] [cursor=pointer]: "15"
+                    - link [ref=e773] [cursor=pointer]:
+                      - /url: /watch?v=aI0KqyTGogI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=15&pp=iAQB
+                    - 'heading "Playwright #11 Run Test on Google Chrome & Microsoft Edge Browser 5 minutes, 14 seconds" [level=4] [ref=e776] [cursor=pointer]':
+                      - 'generic "Playwright #11 Run Test on Google Chrome & Microsoft Edge Browser 5 minutes, 14 seconds" [ref=e777] [cursor=pointer]': "Playwright #11 Run Test on Google Chrome & Microsoft Edge Browser"
+                - button "Action menu" [ref=e783] [cursor=pointer]:
+                  - generic [ref=e786] [cursor=pointer]:
+                    - img
+              - generic [ref=e787]:
+                - 'link "16 Playwright #12 Record First Playwright Test & Playwright HTML Test Report 9 minutes, 43 seconds Testers Talk" [ref=e788] [cursor=pointer]':
+                  - /url: /watch?v=QqkNNyN0Sqk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=16&pp=iAQB
+                  - generic [ref=e789] [cursor=pointer]:
+                    - generic [ref=e791] [cursor=pointer]: "16"
+                    - link [ref=e794] [cursor=pointer]:
+                      - /url: /watch?v=QqkNNyN0Sqk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=16&pp=iAQB
+                    - 'heading "Playwright #12 Record First Playwright Test & Playwright HTML Test Report 9 minutes, 43 seconds" [level=4] [ref=e797] [cursor=pointer]':
+                      - 'generic "Playwright #12 Record First Playwright Test & Playwright HTML Test Report 9 minutes, 43 seconds" [ref=e798] [cursor=pointer]': "Playwright #12 Record First Playwright Test & Playwright HTML Test Report"
+                - button "Action menu" [ref=e804] [cursor=pointer]:
+                  - generic [ref=e807] [cursor=pointer]:
+                    - img
+              - generic [ref=e808]:
+                - 'link "17 Playwright #13 Record at Cursor in Playwright Test Automation 8 minutes, 3 seconds Testers Talk" [ref=e809] [cursor=pointer]':
+                  - /url: /watch?v=o5AitDULEWk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=17&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e810] [cursor=pointer]:
+                    - generic [ref=e812] [cursor=pointer]: "17"
+                    - link [ref=e815] [cursor=pointer]:
+                      - /url: /watch?v=o5AitDULEWk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=17&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #13 Record at Cursor in Playwright Test Automation 8 minutes, 3 seconds" [level=4] [ref=e818] [cursor=pointer]':
+                      - 'generic "Playwright #13 Record at Cursor in Playwright Test Automation 8 minutes, 3 seconds" [ref=e819] [cursor=pointer]': "Playwright #13 Record at Cursor in Playwright Test Automation"
+                - button "Action menu" [ref=e825] [cursor=pointer]:
+                  - generic [ref=e828] [cursor=pointer]:
+                    - img
+              - generic [ref=e829]:
+                - 'link "18 Playwright #14 Commonly Used Terminologies in Playwright Automation 3 minutes, 4 seconds Testers Talk" [ref=e830] [cursor=pointer]':
+                  - /url: /watch?v=Z6qsZsz73fU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=18&pp=iAQB
+                  - generic [ref=e831] [cursor=pointer]:
+                    - generic [ref=e833] [cursor=pointer]: "18"
+                    - link [ref=e836] [cursor=pointer]:
+                      - /url: /watch?v=Z6qsZsz73fU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=18&pp=iAQB
+                    - 'heading "Playwright #14 Commonly Used Terminologies in Playwright Automation 3 minutes, 4 seconds" [level=4] [ref=e839] [cursor=pointer]':
+                      - 'generic "Playwright #14 Commonly Used Terminologies in Playwright Automation 3 minutes, 4 seconds" [ref=e840] [cursor=pointer]': "Playwright #14 Commonly Used Terminologies in Playwright Automation"
+                - button "Action menu" [ref=e846] [cursor=pointer]:
+                  - generic [ref=e849] [cursor=pointer]:
+                    - img
+              - generic [ref=e850]:
+                - 'link "19 Playwright #15 Write First Playwright Test & Pick Locator 14 minutes, 41 seconds Testers Talk" [ref=e851] [cursor=pointer]':
+                  - /url: /watch?v=khtHycQJ5Ug&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=19&pp=iAQB
+                  - generic [ref=e852] [cursor=pointer]:
+                    - generic [ref=e854] [cursor=pointer]: "19"
+                    - link [ref=e857] [cursor=pointer]:
+                      - /url: /watch?v=khtHycQJ5Ug&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=19&pp=iAQB
+                    - 'heading "Playwright #15 Write First Playwright Test & Pick Locator 14 minutes, 41 seconds" [level=4] [ref=e860] [cursor=pointer]':
+                      - 'generic "Playwright #15 Write First Playwright Test & Pick Locator 14 minutes, 41 seconds" [ref=e861] [cursor=pointer]': "Playwright #15 Write First Playwright Test & Pick Locator"
+                - button "Action menu" [ref=e867] [cursor=pointer]:
+                  - generic [ref=e870] [cursor=pointer]:
+                    - img
+              - generic [ref=e871]:
+                - 'link "20 Playwright #16 Install Playwright Automation Tool Using CMD 3 minutes, 52 seconds Testers Talk" [ref=e872] [cursor=pointer]':
+                  - /url: /watch?v=cu6DHrLI_1c&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=20&pp=iAQB
+                  - generic [ref=e873] [cursor=pointer]:
+                    - generic [ref=e875] [cursor=pointer]: "20"
+                    - link [ref=e878] [cursor=pointer]:
+                      - /url: /watch?v=cu6DHrLI_1c&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=20&pp=iAQB
+                    - 'heading "Playwright #16 Install Playwright Automation Tool Using CMD 3 minutes, 52 seconds" [level=4] [ref=e881] [cursor=pointer]':
+                      - 'generic "Playwright #16 Install Playwright Automation Tool Using CMD 3 minutes, 52 seconds" [ref=e882] [cursor=pointer]': "Playwright #16 Install Playwright Automation Tool Using CMD"
+                - button "Action menu" [ref=e888] [cursor=pointer]:
+                  - generic [ref=e891] [cursor=pointer]:
+                    - img
+              - generic [ref=e892]:
+                - 'link "21 Playwright #17 Run Playwright Test in Headless & Test Report 6 minutes, 4 seconds Testers Talk" [ref=e893] [cursor=pointer]':
+                  - /url: /watch?v=plUOGycfsGs&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=21&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e894] [cursor=pointer]:
+                    - generic [ref=e896] [cursor=pointer]: "21"
+                    - link [ref=e899] [cursor=pointer]:
+                      - /url: /watch?v=plUOGycfsGs&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=21&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #17 Run Playwright Test in Headless & Test Report 6 minutes, 4 seconds" [level=4] [ref=e902] [cursor=pointer]':
+                      - 'generic "Playwright #17 Run Playwright Test in Headless & Test Report 6 minutes, 4 seconds" [ref=e903] [cursor=pointer]': "Playwright #17 Run Playwright Test in Headless & Test Report"
+                - button "Action menu" [ref=e909] [cursor=pointer]:
+                  - generic [ref=e912] [cursor=pointer]:
+                    - img
+              - generic [ref=e913]:
+                - 'link "22 Playwright #18 Run Playwright Test in Headed Mode 5 minutes, 16 seconds Testers Talk" [ref=e914] [cursor=pointer]':
+                  - /url: /watch?v=4NgnFqdEn_I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=22&pp=iAQB
+                  - generic [ref=e915] [cursor=pointer]:
+                    - generic [ref=e917] [cursor=pointer]: "22"
+                    - link [ref=e920] [cursor=pointer]:
+                      - /url: /watch?v=4NgnFqdEn_I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=22&pp=iAQB
+                    - 'heading "Playwright #18 Run Playwright Test in Headed Mode 5 minutes, 16 seconds" [level=4] [ref=e923] [cursor=pointer]':
+                      - 'generic "Playwright #18 Run Playwright Test in Headed Mode 5 minutes, 16 seconds" [ref=e924] [cursor=pointer]': "Playwright #18 Run Playwright Test in Headed Mode"
+                - button "Action menu" [ref=e930] [cursor=pointer]:
+                  - generic [ref=e933] [cursor=pointer]:
+                    - img
+              - generic [ref=e934]:
+                - 'link "23 Playwright #19 Run Playwright Specific Spec File 5 minutes, 45 seconds Testers Talk" [ref=e935] [cursor=pointer]':
+                  - /url: /watch?v=3YK035c80b0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=23&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e936] [cursor=pointer]:
+                    - generic [ref=e938] [cursor=pointer]: "23"
+                    - link [ref=e941] [cursor=pointer]:
+                      - /url: /watch?v=3YK035c80b0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=23&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #19 Run Playwright Specific Spec File 5 minutes, 45 seconds" [level=4] [ref=e944] [cursor=pointer]':
+                      - 'generic "Playwright #19 Run Playwright Specific Spec File 5 minutes, 45 seconds" [ref=e945] [cursor=pointer]': "Playwright #19 Run Playwright Specific Spec File"
+                - button "Action menu" [ref=e951] [cursor=pointer]:
+                  - generic [ref=e954] [cursor=pointer]:
+                    - img
+              - generic [ref=e955]:
+                - 'link "24 Playwright #20 Run Playwright Test on Different Browsers | Chromium | WebKit 3 minutes, 42 seconds Testers Talk" [ref=e956] [cursor=pointer]':
+                  - /url: /watch?v=ZvmPChmuTEc&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=24&pp=iAQB
+                  - generic [ref=e957] [cursor=pointer]:
+                    - generic [ref=e959] [cursor=pointer]: "24"
+                    - link [ref=e962] [cursor=pointer]:
+                      - /url: /watch?v=ZvmPChmuTEc&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=24&pp=iAQB
+                    - 'heading "Playwright #20 Run Playwright Test on Different Browsers | Chromium | WebKit 3 minutes, 42 seconds" [level=4] [ref=e965] [cursor=pointer]':
+                      - 'generic "Playwright #20 Run Playwright Test on Different Browsers | Chromium | WebKit 3 minutes, 42 seconds" [ref=e966] [cursor=pointer]': "Playwright #20 Run Playwright Test on Different Browsers | Chromium | WebKit"
+                - button "Action menu" [ref=e972] [cursor=pointer]:
+                  - generic [ref=e975] [cursor=pointer]:
+                    - img
+              - generic [ref=e976]:
+                - 'link "25 Playwright #21 Record Playwright Test Using Codegen 10 minutes, 14 seconds Testers Talk" [ref=e977] [cursor=pointer]':
+                  - /url: /watch?v=8LhEGsirbNM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=25&pp=iAQB
+                  - generic [ref=e978] [cursor=pointer]:
+                    - generic [ref=e980] [cursor=pointer]: "25"
+                    - link [ref=e983] [cursor=pointer]:
+                      - /url: /watch?v=8LhEGsirbNM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=25&pp=iAQB
+                    - 'heading "Playwright #21 Record Playwright Test Using Codegen 10 minutes, 14 seconds" [level=4] [ref=e986] [cursor=pointer]':
+                      - 'generic "Playwright #21 Record Playwright Test Using Codegen 10 minutes, 14 seconds" [ref=e987] [cursor=pointer]': "Playwright #21 Record Playwright Test Using Codegen"
+                - button "Action menu" [ref=e993] [cursor=pointer]:
+                  - generic [ref=e996] [cursor=pointer]:
+                    - img
+              - generic [ref=e997]:
+                - 'link "26 Playwright #22 Chapter02 Introduction 1 minute, 42 seconds Testers Talk" [ref=e998] [cursor=pointer]':
+                  - /url: /watch?v=hDku64NFeE4&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=26&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e999] [cursor=pointer]:
+                    - generic [ref=e1001] [cursor=pointer]: "26"
+                    - link [ref=e1004] [cursor=pointer]:
+                      - /url: /watch?v=hDku64NFeE4&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=26&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #22 Chapter02 Introduction 1 minute, 42 seconds" [level=4] [ref=e1007] [cursor=pointer]':
+                      - 'generic "Playwright #22 Chapter02 Introduction 1 minute, 42 seconds" [ref=e1008] [cursor=pointer]': "Playwright #22 Chapter02 Introduction"
+                - button "Action menu" [ref=e1014] [cursor=pointer]:
+                  - generic [ref=e1017] [cursor=pointer]:
+                    - img
+              - generic [ref=e1018]:
+                - 'link "27 Playwright #23 Complete Playwright Locators Tutorial 30 minutes Testers Talk" [ref=e1019] [cursor=pointer]':
+                  - /url: /watch?v=05joHjdCJ2I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=27&pp=iAQB
+                  - generic [ref=e1020] [cursor=pointer]:
+                    - generic [ref=e1022] [cursor=pointer]: "27"
+                    - link [ref=e1025] [cursor=pointer]:
+                      - /url: /watch?v=05joHjdCJ2I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=27&pp=iAQB
+                    - 'heading "Playwright #23 Complete Playwright Locators Tutorial 30 minutes" [level=4] [ref=e1028] [cursor=pointer]':
+                      - 'generic "Playwright #23 Complete Playwright Locators Tutorial 30 minutes" [ref=e1029] [cursor=pointer]': "Playwright #23 Complete Playwright Locators Tutorial"
+                - button "Action menu" [ref=e1035] [cursor=pointer]:
+                  - generic [ref=e1038] [cursor=pointer]:
+                    - img
+              - generic [ref=e1039]:
+                - 'link "28 Playwright #24 Take Screenshot in Playwright 8 minutes, 52 seconds Testers Talk" [ref=e1040] [cursor=pointer]':
+                  - /url: /watch?v=XmIkVR_tkUI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=28&pp=iAQB
+                  - generic [ref=e1041] [cursor=pointer]:
+                    - generic [ref=e1043] [cursor=pointer]: "28"
+                    - link [ref=e1046] [cursor=pointer]:
+                      - /url: /watch?v=XmIkVR_tkUI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=28&pp=iAQB
+                    - 'heading "Playwright #24 Take Screenshot in Playwright 8 minutes, 52 seconds" [level=4] [ref=e1049] [cursor=pointer]':
+                      - 'generic "Playwright #24 Take Screenshot in Playwright 8 minutes, 52 seconds" [ref=e1050] [cursor=pointer]': "Playwright #24 Take Screenshot in Playwright"
+                - button "Action menu" [ref=e1056] [cursor=pointer]:
+                  - generic [ref=e1059] [cursor=pointer]:
+                    - img
+              - generic [ref=e1060]:
+                - 'link "29 Playwright #25 Add Screenshot into Playwright Report When Test is Failed 3 minutes, 57 seconds Testers Talk" [ref=e1061] [cursor=pointer]':
+                  - /url: /watch?v=u3umvYYjkuM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=29&pp=iAQB
+                  - generic [ref=e1062] [cursor=pointer]:
+                    - generic [ref=e1064] [cursor=pointer]: "29"
+                    - link [ref=e1067] [cursor=pointer]:
+                      - /url: /watch?v=u3umvYYjkuM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=29&pp=iAQB
+                    - 'heading "Playwright #25 Add Screenshot into Playwright Report When Test is Failed 3 minutes, 57 seconds" [level=4] [ref=e1070] [cursor=pointer]':
+                      - 'generic "Playwright #25 Add Screenshot into Playwright Report When Test is Failed 3 minutes, 57 seconds" [ref=e1071] [cursor=pointer]': "Playwright #25 Add Screenshot into Playwright Report When Test is Failed"
+                - button "Action menu" [ref=e1077] [cursor=pointer]:
+                  - generic [ref=e1080] [cursor=pointer]:
+                    - img
+              - generic [ref=e1081]:
+                - 'link "30 Playwright #26 Hooks in Playwright | beforeEach beforeAll afterEach afterAll 11 minutes, 8 seconds Testers Talk" [ref=e1082] [cursor=pointer]':
+                  - /url: /watch?v=pKXvi-Ssl8k&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=30&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1083] [cursor=pointer]:
+                    - generic [ref=e1085] [cursor=pointer]: "30"
+                    - link [ref=e1088] [cursor=pointer]:
+                      - /url: /watch?v=pKXvi-Ssl8k&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=30&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #26 Hooks in Playwright | beforeEach beforeAll afterEach afterAll 11 minutes, 8 seconds" [level=4] [ref=e1091] [cursor=pointer]':
+                      - 'generic "Playwright #26 Hooks in Playwright | beforeEach beforeAll afterEach afterAll 11 minutes, 8 seconds" [ref=e1092] [cursor=pointer]': "Playwright #26 Hooks in Playwright | beforeEach beforeAll afterEach afterAll"
+                - button "Action menu" [ref=e1098] [cursor=pointer]:
+                  - generic [ref=e1101] [cursor=pointer]:
+                    - img
+              - generic [ref=e1102]:
+                - 'link "31 Playwright #27 Select Dropdown List & Verify Dropdown Value 9 minutes, 6 seconds Testers Talk" [ref=e1103] [cursor=pointer]':
+                  - /url: /watch?v=eYwVRPJAveg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=31&pp=iAQB
+                  - generic [ref=e1104] [cursor=pointer]:
+                    - generic [ref=e1106] [cursor=pointer]: "31"
+                    - link [ref=e1109] [cursor=pointer]:
+                      - /url: /watch?v=eYwVRPJAveg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=31&pp=iAQB
+                    - 'heading "Playwright #27 Select Dropdown List & Verify Dropdown Value 9 minutes, 6 seconds" [level=4] [ref=e1112] [cursor=pointer]':
+                      - 'generic "Playwright #27 Select Dropdown List & Verify Dropdown Value 9 minutes, 6 seconds" [ref=e1113] [cursor=pointer]': "Playwright #27 Select Dropdown List & Verify Dropdown Value"
+                - button "Action menu" [ref=e1119] [cursor=pointer]:
+                  - generic [ref=e1122] [cursor=pointer]:
+                    - img
+              - generic [ref=e1123]:
+                - 'link "32 Playwright #28 Handle Iframes & Drag and Drop in Playwright 7 minutes, 44 seconds Testers Talk" [ref=e1124] [cursor=pointer]':
+                  - /url: /watch?v=HSZIn1jfU08&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=32&pp=iAQB
+                  - generic [ref=e1125] [cursor=pointer]:
+                    - generic [ref=e1127] [cursor=pointer]: "32"
+                    - link [ref=e1130] [cursor=pointer]:
+                      - /url: /watch?v=HSZIn1jfU08&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=32&pp=iAQB
+                    - 'heading "Playwright #28 Handle Iframes & Drag and Drop in Playwright 7 minutes, 44 seconds" [level=4] [ref=e1133] [cursor=pointer]':
+                      - 'generic "Playwright #28 Handle Iframes & Drag and Drop in Playwright 7 minutes, 44 seconds" [ref=e1134] [cursor=pointer]': "Playwright #28 Handle Iframes & Drag and Drop in Playwright"
+                - button "Action menu" [ref=e1140] [cursor=pointer]:
+                  - generic [ref=e1143] [cursor=pointer]:
+                    - img
+              - generic [ref=e1144]:
+                - 'link "33 Playwright #29 Mouse Actions & Mouse Hover in Playwright 11 minutes, 12 seconds Testers Talk" [ref=e1145] [cursor=pointer]':
+                  - /url: /watch?v=RszZ4dxOFoc&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=33&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1146] [cursor=pointer]:
+                    - generic [ref=e1148] [cursor=pointer]: "33"
+                    - link [ref=e1151] [cursor=pointer]:
+                      - /url: /watch?v=RszZ4dxOFoc&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=33&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #29 Mouse Actions & Mouse Hover in Playwright 11 minutes, 12 seconds" [level=4] [ref=e1154] [cursor=pointer]':
+                      - 'generic "Playwright #29 Mouse Actions & Mouse Hover in Playwright 11 minutes, 12 seconds" [ref=e1155] [cursor=pointer]': "Playwright #29 Mouse Actions & Mouse Hover in Playwright"
+                - button "Action menu" [ref=e1161] [cursor=pointer]:
+                  - generic [ref=e1164] [cursor=pointer]:
+                    - img
+              - generic [ref=e1165]:
+                - 'link "34 Playwright #30 Keyboard Actions in Playwright | Press TAB ENTER DELETE CONTROL+A etc 11 minutes, 59 seconds Testers Talk" [ref=e1166] [cursor=pointer]':
+                  - /url: /watch?v=rwyk78OwZDs&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=34&pp=iAQB
+                  - generic [ref=e1167] [cursor=pointer]:
+                    - generic [ref=e1169] [cursor=pointer]: "34"
+                    - link [ref=e1172] [cursor=pointer]:
+                      - /url: /watch?v=rwyk78OwZDs&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=34&pp=iAQB
+                    - 'heading "Playwright #30 Keyboard Actions in Playwright | Press TAB ENTER DELETE CONTROL+A etc 11 minutes, 59 seconds" [level=4] [ref=e1175] [cursor=pointer]':
+                      - 'generic "Playwright #30 Keyboard Actions in Playwright | Press TAB ENTER DELETE CONTROL+A etc 11 minutes, 59 seconds" [ref=e1176] [cursor=pointer]': "Playwright #30 Keyboard Actions in Playwright | Press TAB ENTER DELETE CONTROL+A etc"
+                - button "Action menu" [ref=e1182] [cursor=pointer]:
+                  - generic [ref=e1185] [cursor=pointer]:
+                    - img
+              - generic [ref=e1186]:
+                - 'link "35 Playwright #31 Date Picker in Playwright Automation | Select Date 18 minutes Testers Talk" [ref=e1187] [cursor=pointer]':
+                  - /url: /watch?v=CgXC7mFpv-0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=35&pp=iAQB
+                  - generic [ref=e1188] [cursor=pointer]:
+                    - generic [ref=e1190] [cursor=pointer]: "35"
+                    - link [ref=e1193] [cursor=pointer]:
+                      - /url: /watch?v=CgXC7mFpv-0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=35&pp=iAQB
+                    - 'heading "Playwright #31 Date Picker in Playwright Automation | Select Date 18 minutes" [level=4] [ref=e1196] [cursor=pointer]':
+                      - 'generic "Playwright #31 Date Picker in Playwright Automation | Select Date 18 minutes" [ref=e1197] [cursor=pointer]': "Playwright #31 Date Picker in Playwright Automation | Select Date"
+                - button "Action menu" [ref=e1203] [cursor=pointer]:
+                  - generic [ref=e1206] [cursor=pointer]:
+                    - img
+              - generic [ref=e1207]:
+                - 'link "36 Playwright #32 Assertions in Playwright 19 minutes Testers Talk" [ref=e1208] [cursor=pointer]':
+                  - /url: /watch?v=VYCvMGHVHoM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=36&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1209] [cursor=pointer]:
+                    - generic [ref=e1211] [cursor=pointer]: "36"
+                    - link [ref=e1214] [cursor=pointer]:
+                      - /url: /watch?v=VYCvMGHVHoM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=36&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #32 Assertions in Playwright 19 minutes" [level=4] [ref=e1217] [cursor=pointer]':
+                      - 'generic "Playwright #32 Assertions in Playwright 19 minutes" [ref=e1218] [cursor=pointer]': "Playwright #32 Assertions in Playwright"
+                - button "Action menu" [ref=e1224] [cursor=pointer]:
+                  - generic [ref=e1227] [cursor=pointer]:
+                    - img
+              - generic [ref=e1228]:
+                - 'link "37 Playwright #33 Soft Assertion in Playwright Test Automation 3 minutes, 52 seconds Testers Talk" [ref=e1229] [cursor=pointer]':
+                  - /url: /watch?v=Sgb_m9IQ2nw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=37&pp=iAQB
+                  - generic [ref=e1230] [cursor=pointer]:
+                    - generic [ref=e1232] [cursor=pointer]: "37"
+                    - link [ref=e1235] [cursor=pointer]:
+                      - /url: /watch?v=Sgb_m9IQ2nw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=37&pp=iAQB
+                    - 'heading "Playwright #33 Soft Assertion in Playwright Test Automation 3 minutes, 52 seconds" [level=4] [ref=e1238] [cursor=pointer]':
+                      - 'generic "Playwright #33 Soft Assertion in Playwright Test Automation 3 minutes, 52 seconds" [ref=e1239] [cursor=pointer]': "Playwright #33 Soft Assertion in Playwright Test Automation"
+                - button "Action menu" [ref=e1245] [cursor=pointer]:
+                  - generic [ref=e1248] [cursor=pointer]:
+                    - img
+              - generic [ref=e1249]:
+                - 'link "38 Playwright #34 Watch Mode in Playwright & Playwright Test Runner 4 minutes, 14 seconds Testers Talk" [ref=e1250] [cursor=pointer]':
+                  - /url: /watch?v=qJYk5uCTQAI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=38&pp=iAQB
+                  - generic [ref=e1251] [cursor=pointer]:
+                    - generic [ref=e1253] [cursor=pointer]: "38"
+                    - link [ref=e1256] [cursor=pointer]:
+                      - /url: /watch?v=qJYk5uCTQAI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=38&pp=iAQB
+                    - 'heading "Playwright #34 Watch Mode in Playwright & Playwright Test Runner 4 minutes, 14 seconds" [level=4] [ref=e1259] [cursor=pointer]':
+                      - 'generic "Playwright #34 Watch Mode in Playwright & Playwright Test Runner 4 minutes, 14 seconds" [ref=e1260] [cursor=pointer]': "Playwright #34 Watch Mode in Playwright & Playwright Test Runner"
+                - button "Action menu" [ref=e1266] [cursor=pointer]:
+                  - generic [ref=e1269] [cursor=pointer]:
+                    - img
+              - generic [ref=e1270]:
+                - 'link "39 Playwright #35 Trace Viewer | Logs Console Network Source Errors & Attachments 7 minutes, 39 seconds Testers Talk" [ref=e1271] [cursor=pointer]':
+                  - /url: /watch?v=rvXzSuy3JGk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=39&pp=iAQB
+                  - generic [ref=e1272] [cursor=pointer]:
+                    - generic [ref=e1274] [cursor=pointer]: "39"
+                    - link [ref=e1277] [cursor=pointer]:
+                      - /url: /watch?v=rvXzSuy3JGk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=39&pp=iAQB
+                    - 'heading "Playwright #35 Trace Viewer | Logs Console Network Source Errors & Attachments 7 minutes, 39 seconds" [level=4] [ref=e1280] [cursor=pointer]':
+                      - 'generic "Playwright #35 Trace Viewer | Logs Console Network Source Errors & Attachments 7 minutes, 39 seconds" [ref=e1281] [cursor=pointer]': "Playwright #35 Trace Viewer | Logs Console Network Source Errors & Attachments"
+                - button "Action menu" [ref=e1287] [cursor=pointer]:
+                  - generic [ref=e1290] [cursor=pointer]:
+                    - img
+              - generic [ref=e1291]:
+                - 'link "40 Playwright #36 Chapter03 Introduction 1 minute, 29 seconds Testers Talk" [ref=e1292] [cursor=pointer]':
+                  - /url: /watch?v=7dXlekZTCQQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=40&pp=iAQB
+                  - generic [ref=e1293] [cursor=pointer]:
+                    - generic [ref=e1295] [cursor=pointer]: "40"
+                    - link [ref=e1298] [cursor=pointer]:
+                      - /url: /watch?v=7dXlekZTCQQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=40&pp=iAQB
+                    - 'heading "Playwright #36 Chapter03 Introduction 1 minute, 29 seconds" [level=4] [ref=e1301] [cursor=pointer]':
+                      - 'generic "Playwright #36 Chapter03 Introduction 1 minute, 29 seconds" [ref=e1302] [cursor=pointer]': "Playwright #36 Chapter03 Introduction"
+                - button "Action menu" [ref=e1308] [cursor=pointer]:
+                  - generic [ref=e1311] [cursor=pointer]:
+                    - img
+              - generic [ref=e1312]:
+                - 'link "41 Playwright #37 Skip Test & Run ONLY Selected Tests 5 minutes, 22 seconds Testers Talk" [ref=e1313] [cursor=pointer]':
+                  - /url: /watch?v=vtxHBcZnDAA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=41&pp=iAQB
+                  - generic [ref=e1314] [cursor=pointer]:
+                    - generic [ref=e1316] [cursor=pointer]: "41"
+                    - link [ref=e1319] [cursor=pointer]:
+                      - /url: /watch?v=vtxHBcZnDAA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=41&pp=iAQB
+                    - 'heading "Playwright #37 Skip Test & Run ONLY Selected Tests 5 minutes, 22 seconds" [level=4] [ref=e1322] [cursor=pointer]':
+                      - 'generic "Playwright #37 Skip Test & Run ONLY Selected Tests 5 minutes, 22 seconds" [ref=e1323] [cursor=pointer]': "Playwright #37 Skip Test & Run ONLY Selected Tests"
+                - button "Action menu" [ref=e1329] [cursor=pointer]:
+                  - generic [ref=e1332] [cursor=pointer]:
+                    - img
+              - generic [ref=e1333]:
+                - 'link "42 Playwright #38 Grouping Tests in Playright 5 minutes, 8 seconds Testers Talk" [ref=e1334] [cursor=pointer]':
+                  - /url: /watch?v=VRLzfS1NLLk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=42&pp=iAQB
+                  - generic [ref=e1335] [cursor=pointer]:
+                    - generic [ref=e1337] [cursor=pointer]: "42"
+                    - link [ref=e1340] [cursor=pointer]:
+                      - /url: /watch?v=VRLzfS1NLLk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=42&pp=iAQB
+                    - 'heading "Playwright #38 Grouping Tests in Playright 5 minutes, 8 seconds" [level=4] [ref=e1343] [cursor=pointer]':
+                      - 'generic "Playwright #38 Grouping Tests in Playright 5 minutes, 8 seconds" [ref=e1344] [cursor=pointer]': "Playwright #38 Grouping Tests in Playright"
+                - button "Action menu" [ref=e1350] [cursor=pointer]:
+                  - generic [ref=e1353] [cursor=pointer]:
+                    - img
+              - generic [ref=e1354]:
+                - 'link "43 Playwright #39 Tag Test in Playwright 5 minutes, 43 seconds Testers Talk" [ref=e1355] [cursor=pointer]':
+                  - /url: /watch?v=bRaRQR9PPp4&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=43&pp=iAQB
+                  - generic [ref=e1356] [cursor=pointer]:
+                    - generic [ref=e1358] [cursor=pointer]: "43"
+                    - link [ref=e1361] [cursor=pointer]:
+                      - /url: /watch?v=bRaRQR9PPp4&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=43&pp=iAQB
+                    - 'heading "Playwright #39 Tag Test in Playwright 5 minutes, 43 seconds" [level=4] [ref=e1364] [cursor=pointer]':
+                      - 'generic "Playwright #39 Tag Test in Playwright 5 minutes, 43 seconds" [ref=e1365] [cursor=pointer]': "Playwright #39 Tag Test in Playwright"
+                - button "Action menu" [ref=e1371] [cursor=pointer]:
+                  - generic [ref=e1374] [cursor=pointer]:
+                    - img
+              - generic [ref=e1375]:
+                - 'link "44 Playwright #40 Repeat Test in Playwright 3 minutes, 19 seconds Testers Talk" [ref=e1376] [cursor=pointer]':
+                  - /url: /watch?v=RgUzDgnTfCA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=44&pp=iAQB
+                  - generic [ref=e1377] [cursor=pointer]:
+                    - generic [ref=e1379] [cursor=pointer]: "44"
+                    - link [ref=e1382] [cursor=pointer]:
+                      - /url: /watch?v=RgUzDgnTfCA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=44&pp=iAQB
+                    - 'heading "Playwright #40 Repeat Test in Playwright 3 minutes, 19 seconds" [level=4] [ref=e1385] [cursor=pointer]':
+                      - 'generic "Playwright #40 Repeat Test in Playwright 3 minutes, 19 seconds" [ref=e1386] [cursor=pointer]': "Playwright #40 Repeat Test in Playwright"
+                - button "Action menu" [ref=e1392] [cursor=pointer]:
+                  - generic [ref=e1395] [cursor=pointer]:
+                    - img
+              - generic [ref=e1396]:
+                - 'link "45 Playwright #41 Auto Retry when Test Failed in Playwright 6 minutes, 34 seconds Testers Talk" [ref=e1397] [cursor=pointer]':
+                  - /url: /watch?v=r3TCpZs9Cn8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=45&pp=iAQB
+                  - generic [ref=e1398] [cursor=pointer]:
+                    - generic [ref=e1400] [cursor=pointer]: "45"
+                    - link [ref=e1403] [cursor=pointer]:
+                      - /url: /watch?v=r3TCpZs9Cn8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=45&pp=iAQB
+                    - 'heading "Playwright #41 Auto Retry when Test Failed in Playwright 6 minutes, 34 seconds" [level=4] [ref=e1406] [cursor=pointer]':
+                      - 'generic "Playwright #41 Auto Retry when Test Failed in Playwright 6 minutes, 34 seconds" [ref=e1407] [cursor=pointer]': "Playwright #41 Auto Retry when Test Failed in Playwright"
+                - button "Action menu" [ref=e1413] [cursor=pointer]:
+                  - generic [ref=e1416] [cursor=pointer]:
+                    - img
+              - generic [ref=e1417]:
+                - 'link "46 Playwright #42 Parallel Testing in Playwright 5 minutes, 4 seconds Testers Talk" [ref=e1418] [cursor=pointer]':
+                  - /url: /watch?v=3BDHAnTFa9A&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=46&pp=iAQB
+                  - generic [ref=e1419] [cursor=pointer]:
+                    - generic [ref=e1421] [cursor=pointer]: "46"
+                    - link [ref=e1424] [cursor=pointer]:
+                      - /url: /watch?v=3BDHAnTFa9A&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=46&pp=iAQB
+                    - 'heading "Playwright #42 Parallel Testing in Playwright 5 minutes, 4 seconds" [level=4] [ref=e1427] [cursor=pointer]':
+                      - 'generic "Playwright #42 Parallel Testing in Playwright 5 minutes, 4 seconds" [ref=e1428] [cursor=pointer]': "Playwright #42 Parallel Testing in Playwright"
+                - button "Action menu" [ref=e1434] [cursor=pointer]:
+                  - generic [ref=e1437] [cursor=pointer]:
+                    - img
+              - generic [ref=e1438]:
+                - 'link "47 Playwright #43 Parameterize Tests in Playwright 9 minutes, 33 seconds Testers Talk" [ref=e1439] [cursor=pointer]':
+                  - /url: /watch?v=gkx0Zq-S9vs&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=47&pp=iAQB
+                  - generic [ref=e1440] [cursor=pointer]:
+                    - generic [ref=e1442] [cursor=pointer]: "47"
+                    - link [ref=e1445] [cursor=pointer]:
+                      - /url: /watch?v=gkx0Zq-S9vs&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=47&pp=iAQB
+                    - 'heading "Playwright #43 Parameterize Tests in Playwright 9 minutes, 33 seconds" [level=4] [ref=e1448] [cursor=pointer]':
+                      - 'generic "Playwright #43 Parameterize Tests in Playwright 9 minutes, 33 seconds" [ref=e1449] [cursor=pointer]': "Playwright #43 Parameterize Tests in Playwright"
+                - button "Action menu" [ref=e1455] [cursor=pointer]:
+                  - generic [ref=e1458] [cursor=pointer]:
+                    - img
+              - generic [ref=e1459]:
+                - 'link "48 Playwright #44 Visual Comparison in Playwright | Visual Testing Images Comparison 9 minutes, 57 seconds Testers Talk" [ref=e1460] [cursor=pointer]':
+                  - /url: /watch?v=ELUyoQKAXpE&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=48&pp=iAQB
+                  - generic [ref=e1461] [cursor=pointer]:
+                    - generic [ref=e1463] [cursor=pointer]: "48"
+                    - link [ref=e1466] [cursor=pointer]:
+                      - /url: /watch?v=ELUyoQKAXpE&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=48&pp=iAQB
+                    - 'heading "Playwright #44 Visual Comparison in Playwright | Visual Testing Images Comparison 9 minutes, 57 seconds" [level=4] [ref=e1469] [cursor=pointer]':
+                      - 'generic "Playwright #44 Visual Comparison in Playwright | Visual Testing Images Comparison 9 minutes, 57 seconds" [ref=e1470] [cursor=pointer]': "Playwright #44 Visual Comparison in Playwright | Visual Testing Images Comparison"
+                - button "Action menu" [ref=e1476] [cursor=pointer]:
+                  - generic [ref=e1479] [cursor=pointer]:
+                    - img
+              - generic [ref=e1480]:
+                - 'link "49 Playwright #45 Chapter04 Introduction 1 minute, 12 seconds Testers Talk" [ref=e1481] [cursor=pointer]':
+                  - /url: /watch?v=TiwqpXYwtfg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=49&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1482] [cursor=pointer]:
+                    - generic [ref=e1484] [cursor=pointer]: "49"
+                    - link [ref=e1487] [cursor=pointer]:
+                      - /url: /watch?v=TiwqpXYwtfg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=49&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #45 Chapter04 Introduction 1 minute, 12 seconds" [level=4] [ref=e1490] [cursor=pointer]':
+                      - 'generic "Playwright #45 Chapter04 Introduction 1 minute, 12 seconds" [ref=e1491] [cursor=pointer]': "Playwright #45 Chapter04 Introduction"
+                - button "Action menu" [ref=e1497] [cursor=pointer]:
+                  - generic [ref=e1500] [cursor=pointer]:
+                    - img
+              - generic [ref=e1501]:
+                - 'link "50 Playwright #46 Env Configurations in Playwright 11 minutes, 23 seconds Testers Talk" [ref=e1502] [cursor=pointer]':
+                  - /url: /watch?v=Zq11KhZd8jU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=50&pp=iAQB
+                  - generic [ref=e1503] [cursor=pointer]:
+                    - generic [ref=e1505] [cursor=pointer]: "50"
+                    - link [ref=e1508] [cursor=pointer]:
+                      - /url: /watch?v=Zq11KhZd8jU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=50&pp=iAQB
+                    - 'heading "Playwright #46 Env Configurations in Playwright 11 minutes, 23 seconds" [level=4] [ref=e1511] [cursor=pointer]':
+                      - 'generic "Playwright #46 Env Configurations in Playwright 11 minutes, 23 seconds" [ref=e1512] [cursor=pointer]': "Playwright #46 Env Configurations in Playwright"
+                - button "Action menu" [ref=e1518] [cursor=pointer]:
+                  - generic [ref=e1521] [cursor=pointer]:
+                    - img
+              - generic [ref=e1522]:
+                - 'link "51 Playwright #47 Data Driven Testing using JSON File in Playwright 11 minutes, 27 seconds Testers Talk" [ref=e1523] [cursor=pointer]':
+                  - /url: /watch?v=pCiWGYzJfSY&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=51&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1524] [cursor=pointer]:
+                    - generic [ref=e1526] [cursor=pointer]: "51"
+                    - link [ref=e1529] [cursor=pointer]:
+                      - /url: /watch?v=pCiWGYzJfSY&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=51&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #47 Data Driven Testing using JSON File in Playwright 11 minutes, 27 seconds" [level=4] [ref=e1532] [cursor=pointer]':
+                      - 'generic "Playwright #47 Data Driven Testing using JSON File in Playwright 11 minutes, 27 seconds" [ref=e1533] [cursor=pointer]': "Playwright #47 Data Driven Testing using JSON File in Playwright"
+                - button "Action menu" [ref=e1539] [cursor=pointer]:
+                  - generic [ref=e1542] [cursor=pointer]:
+                    - img
+              - generic [ref=e1543]:
+                - 'link "52 Playwright #48 Data Driven Testing using CSV File in Playwright 13 minutes, 41 seconds Testers Talk" [ref=e1544] [cursor=pointer]':
+                  - /url: /watch?v=AHaAO7AY_Nw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=52&pp=iAQB
+                  - generic [ref=e1545] [cursor=pointer]:
+                    - generic [ref=e1547] [cursor=pointer]: "52"
+                    - link [ref=e1550] [cursor=pointer]:
+                      - /url: /watch?v=AHaAO7AY_Nw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=52&pp=iAQB
+                    - 'heading "Playwright #48 Data Driven Testing using CSV File in Playwright 13 minutes, 41 seconds" [level=4] [ref=e1553] [cursor=pointer]':
+                      - 'generic "Playwright #48 Data Driven Testing using CSV File in Playwright 13 minutes, 41 seconds" [ref=e1554] [cursor=pointer]': "Playwright #48 Data Driven Testing using CSV File in Playwright"
+                - button "Action menu" [ref=e1560] [cursor=pointer]:
+                  - generic [ref=e1563] [cursor=pointer]:
+                    - img
+              - generic [ref=e1564]:
+                - 'link "53 Playwright #49 Run Playwright Tests on Different Environments QA STAGE DEV & PROD 13 minutes, 30 seconds Testers Talk" [ref=e1565] [cursor=pointer]':
+                  - /url: /watch?v=vi0xxnaVeos&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=53&pp=iAQB
+                  - generic [ref=e1566] [cursor=pointer]:
+                    - generic [ref=e1568] [cursor=pointer]: "53"
+                    - link [ref=e1571] [cursor=pointer]:
+                      - /url: /watch?v=vi0xxnaVeos&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=53&pp=iAQB
+                    - 'heading "Playwright #49 Run Playwright Tests on Different Environments QA STAGE DEV & PROD 13 minutes, 30 seconds" [level=4] [ref=e1574] [cursor=pointer]':
+                      - 'generic "Playwright #49 Run Playwright Tests on Different Environments QA STAGE DEV & PROD 13 minutes, 30 seconds" [ref=e1575] [cursor=pointer]': "Playwright #49 Run Playwright Tests on Different Environments QA STAGE DEV & PROD"
+                - button "Action menu" [ref=e1581] [cursor=pointer]:
+                  - generic [ref=e1584] [cursor=pointer]:
+                    - img
+              - generic [ref=e1585]:
+                - 'link "54 Playwright #50 Page Object Model in Playwright 30 minutes Testers Talk" [ref=e1586] [cursor=pointer]':
+                  - /url: /watch?v=T1-BxVD34bE&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=54&pp=iAQB
+                  - generic [ref=e1587] [cursor=pointer]:
+                    - generic [ref=e1589] [cursor=pointer]: "54"
+                    - link [ref=e1592] [cursor=pointer]:
+                      - /url: /watch?v=T1-BxVD34bE&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=54&pp=iAQB
+                    - 'heading "Playwright #50 Page Object Model in Playwright 30 minutes" [level=4] [ref=e1595] [cursor=pointer]':
+                      - 'generic "Playwright #50 Page Object Model in Playwright 30 minutes" [ref=e1596] [cursor=pointer]': "Playwright #50 Page Object Model in Playwright"
+                - button "Action menu" [ref=e1602] [cursor=pointer]:
+                  - generic [ref=e1605] [cursor=pointer]:
+                    - img
+              - generic [ref=e1606]:
+                - 'link "55 Playwright #51 Video Recording in Playwright 8 minutes, 37 seconds Testers Talk" [ref=e1607] [cursor=pointer]':
+                  - /url: /watch?v=cjEabtuKQG8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=55&pp=iAQB
+                  - generic [ref=e1608] [cursor=pointer]:
+                    - generic [ref=e1610] [cursor=pointer]: "55"
+                    - link [ref=e1613] [cursor=pointer]:
+                      - /url: /watch?v=cjEabtuKQG8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=55&pp=iAQB
+                    - 'heading "Playwright #51 Video Recording in Playwright 8 minutes, 37 seconds" [level=4] [ref=e1616] [cursor=pointer]':
+                      - 'generic "Playwright #51 Video Recording in Playwright 8 minutes, 37 seconds" [ref=e1617] [cursor=pointer]': "Playwright #51 Video Recording in Playwright"
+                - button "Action menu" [ref=e1623] [cursor=pointer]:
+                  - generic [ref=e1626] [cursor=pointer]:
+                    - img
+              - generic [ref=e1627]:
+                - 'link "56 Playwright #52 Maximize Full Screen Browser in Playwright 3 minutes, 15 seconds Testers Talk" [ref=e1628] [cursor=pointer]':
+                  - /url: /watch?v=SQisY9urSMQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=56&pp=iAQB
+                  - generic [ref=e1629] [cursor=pointer]:
+                    - generic [ref=e1631] [cursor=pointer]: "56"
+                    - link [ref=e1634] [cursor=pointer]:
+                      - /url: /watch?v=SQisY9urSMQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=56&pp=iAQB
+                    - 'heading "Playwright #52 Maximize Full Screen Browser in Playwright 3 minutes, 15 seconds" [level=4] [ref=e1637] [cursor=pointer]':
+                      - 'generic "Playwright #52 Maximize Full Screen Browser in Playwright 3 minutes, 15 seconds" [ref=e1638] [cursor=pointer]': "Playwright #52 Maximize Full Screen Browser in Playwright"
+                - button "Action menu" [ref=e1644] [cursor=pointer]:
+                  - generic [ref=e1647] [cursor=pointer]:
+                    - img
+              - generic [ref=e1648]:
+                - 'link "57 Playwright API Testing #53 Chapter05 Introduction 2 minutes, 1 second Testers Talk" [ref=e1649] [cursor=pointer]':
+                  - /url: /watch?v=btTuMik9c_c&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=57&pp=iAQB
+                  - generic [ref=e1650] [cursor=pointer]:
+                    - generic [ref=e1652] [cursor=pointer]: "57"
+                    - link [ref=e1655] [cursor=pointer]:
+                      - /url: /watch?v=btTuMik9c_c&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=57&pp=iAQB
+                    - 'heading "Playwright API Testing #53 Chapter05 Introduction 2 minutes, 1 second" [level=4] [ref=e1658] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #53 Chapter05 Introduction 2 minutes, 1 second" [ref=e1659] [cursor=pointer]': "Playwright API Testing #53 Chapter05 Introduction"
+                - button "Action menu" [ref=e1665] [cursor=pointer]:
+                  - generic [ref=e1668] [cursor=pointer]:
+                    - img
+              - generic [ref=e1669]:
+                - 'link "58 Playwright API Testing #54 Setup Playwright API Testing 4 minutes, 21 seconds Testers Talk" [ref=e1670] [cursor=pointer]':
+                  - /url: /watch?v=-hBnQVtfrqk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=58&pp=iAQB
+                  - generic [ref=e1671] [cursor=pointer]:
+                    - generic [ref=e1673] [cursor=pointer]: "58"
+                    - link [ref=e1676] [cursor=pointer]:
+                      - /url: /watch?v=-hBnQVtfrqk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=58&pp=iAQB
+                    - 'heading "Playwright API Testing #54 Setup Playwright API Testing 4 minutes, 21 seconds" [level=4] [ref=e1679] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #54 Setup Playwright API Testing 4 minutes, 21 seconds" [ref=e1680] [cursor=pointer]': "Playwright API Testing #54 Setup Playwright API Testing"
+                - button "Action menu" [ref=e1686] [cursor=pointer]:
+                  - generic [ref=e1689] [cursor=pointer]:
+                    - img
+              - generic [ref=e1690]:
+                - 'link "59 Playwright API Testing #55 POST API Request using Static Request Body 9 minutes, 9 seconds Testers Talk" [ref=e1691] [cursor=pointer]':
+                  - /url: /watch?v=yfQXwALSWxQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=59&pp=iAQB
+                  - generic [ref=e1692] [cursor=pointer]:
+                    - generic [ref=e1694] [cursor=pointer]: "59"
+                    - link [ref=e1697] [cursor=pointer]:
+                      - /url: /watch?v=yfQXwALSWxQ&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=59&pp=iAQB
+                    - 'heading "Playwright API Testing #55 POST API Request using Static Request Body 9 minutes, 9 seconds" [level=4] [ref=e1700] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #55 POST API Request using Static Request Body 9 minutes, 9 seconds" [ref=e1701] [cursor=pointer]': "Playwright API Testing #55 POST API Request using Static Request Body"
+                - button "Action menu" [ref=e1707] [cursor=pointer]:
+                  - generic [ref=e1710] [cursor=pointer]:
+                    - img
+              - generic [ref=e1711]:
+                - 'link "60 Playwright API Testing #56 Assertion | Validate Status Code | JSON API Response 10 minutes, 11 seconds Testers Talk" [ref=e1712] [cursor=pointer]':
+                  - /url: /watch?v=b_z5o9Easg8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=60&pp=iAQB
+                  - generic [ref=e1713] [cursor=pointer]:
+                    - generic [ref=e1715] [cursor=pointer]: "60"
+                    - link [ref=e1718] [cursor=pointer]:
+                      - /url: /watch?v=b_z5o9Easg8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=60&pp=iAQB
+                    - 'heading "Playwright API Testing #56 Assertion | Validate Status Code | JSON API Response 10 minutes, 11 seconds" [level=4] [ref=e1721] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #56 Assertion | Validate Status Code | JSON API Response 10 minutes, 11 seconds" [ref=e1722] [cursor=pointer]': "Playwright API Testing #56 Assertion | Validate Status Code | JSON API Response"
+                - button "Action menu" [ref=e1728] [cursor=pointer]:
+                  - generic [ref=e1731] [cursor=pointer]:
+                    - img
+              - generic [ref=e1732]:
+                - 'link "61 Playwright API Testing #57 POST API Request using Static JSON File 5 minutes, 42 seconds Testers Talk" [ref=e1733] [cursor=pointer]':
+                  - /url: /watch?v=GRSTmxTrPSk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=61&pp=iAQB
+                  - generic [ref=e1734] [cursor=pointer]:
+                    - generic [ref=e1736] [cursor=pointer]: "61"
+                    - link [ref=e1739] [cursor=pointer]:
+                      - /url: /watch?v=GRSTmxTrPSk&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=61&pp=iAQB
+                    - 'heading "Playwright API Testing #57 POST API Request using Static JSON File 5 minutes, 42 seconds" [level=4] [ref=e1742] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #57 POST API Request using Static JSON File 5 minutes, 42 seconds" [ref=e1743] [cursor=pointer]': "Playwright API Testing #57 POST API Request using Static JSON File"
+                - button "Action menu" [ref=e1749] [cursor=pointer]:
+                  - generic [ref=e1752] [cursor=pointer]:
+                    - img
+              - generic [ref=e1753]:
+                - 'link "62 Playwright API Testing #58 POST API Request using Dynamic Request Body 11 minutes, 39 seconds Testers Talk" [ref=e1754] [cursor=pointer]':
+                  - /url: /watch?v=XdeuRTUrdbU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=62&pp=iAQB
+                  - generic [ref=e1755] [cursor=pointer]:
+                    - generic [ref=e1757] [cursor=pointer]: "62"
+                    - link [ref=e1760] [cursor=pointer]:
+                      - /url: /watch?v=XdeuRTUrdbU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=62&pp=iAQB
+                    - 'heading "Playwright API Testing #58 POST API Request using Dynamic Request Body 11 minutes, 39 seconds" [level=4] [ref=e1763] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #58 POST API Request using Dynamic Request Body 11 minutes, 39 seconds" [ref=e1764] [cursor=pointer]': "Playwright API Testing #58 POST API Request using Dynamic Request Body"
+                - button "Action menu" [ref=e1770] [cursor=pointer]:
+                  - generic [ref=e1773] [cursor=pointer]:
+                    - img
+              - generic [ref=e1774]:
+                - 'link "63 Playwright API Testing #59 POST API Request using Dynamic JSON File 12 minutes, 34 seconds Testers Talk" [ref=e1775] [cursor=pointer]':
+                  - /url: /watch?v=QG9Lk95a5Yw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=63&pp=iAQB
+                  - generic [ref=e1776] [cursor=pointer]:
+                    - generic [ref=e1778] [cursor=pointer]: "63"
+                    - link [ref=e1781] [cursor=pointer]:
+                      - /url: /watch?v=QG9Lk95a5Yw&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=63&pp=iAQB
+                    - 'heading "Playwright API Testing #59 POST API Request using Dynamic JSON File 12 minutes, 34 seconds" [level=4] [ref=e1784] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #59 POST API Request using Dynamic JSON File 12 minutes, 34 seconds" [ref=e1785] [cursor=pointer]': "Playwright API Testing #59 POST API Request using Dynamic JSON File"
+                - button "Action menu" [ref=e1791] [cursor=pointer]:
+                  - generic [ref=e1794] [cursor=pointer]:
+                    - img
+              - generic [ref=e1795]:
+                - 'link "64 Playwright API Testing #60 GET API Request in Playwright 8 minutes, 45 seconds Testers Talk" [ref=e1796] [cursor=pointer]':
+                  - /url: /watch?v=R1dOOKXp5x8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=64&pp=iAQB
+                  - generic [ref=e1797] [cursor=pointer]:
+                    - generic [ref=e1799] [cursor=pointer]: "64"
+                    - link [ref=e1802] [cursor=pointer]:
+                      - /url: /watch?v=R1dOOKXp5x8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=64&pp=iAQB
+                    - 'heading "Playwright API Testing #60 GET API Request in Playwright 8 minutes, 45 seconds" [level=4] [ref=e1805] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #60 GET API Request in Playwright 8 minutes, 45 seconds" [ref=e1806] [cursor=pointer]': "Playwright API Testing #60 GET API Request in Playwright"
+                - button "Action menu" [ref=e1812] [cursor=pointer]:
+                  - generic [ref=e1815] [cursor=pointer]:
+                    - img
+              - generic [ref=e1816]:
+                - 'link "65 Playwright API Testing #61 Query Parameters in Playwright 7 minutes, 28 seconds Testers Talk" [ref=e1817] [cursor=pointer]':
+                  - /url: /watch?v=cJ6pTKk0Zc8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=65&pp=iAQB
+                  - generic [ref=e1818] [cursor=pointer]:
+                    - generic [ref=e1820] [cursor=pointer]: "65"
+                    - link [ref=e1823] [cursor=pointer]:
+                      - /url: /watch?v=cJ6pTKk0Zc8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=65&pp=iAQB
+                    - 'heading "Playwright API Testing #61 Query Parameters in Playwright 7 minutes, 28 seconds" [level=4] [ref=e1826] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #61 Query Parameters in Playwright 7 minutes, 28 seconds" [ref=e1827] [cursor=pointer]': "Playwright API Testing #61 Query Parameters in Playwright"
+                - button "Action menu" [ref=e1833] [cursor=pointer]:
+                  - generic [ref=e1836] [cursor=pointer]:
+                    - img
+              - generic [ref=e1837]:
+                - 'link "66 Playwright API Testing #62 PUT API Request | API Chaining 18 minutes Testers Talk" [ref=e1838] [cursor=pointer]':
+                  - /url: /watch?v=E8XYmzgqPpU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=66&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1839] [cursor=pointer]:
+                    - generic [ref=e1841] [cursor=pointer]: "66"
+                    - link [ref=e1844] [cursor=pointer]:
+                      - /url: /watch?v=E8XYmzgqPpU&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=66&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright API Testing #62 PUT API Request | API Chaining 18 minutes" [level=4] [ref=e1847] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #62 PUT API Request | API Chaining 18 minutes" [ref=e1848] [cursor=pointer]': "Playwright API Testing #62 PUT API Request | API Chaining"
+                - button "Action menu" [ref=e1854] [cursor=pointer]:
+                  - generic [ref=e1857] [cursor=pointer]:
+                    - img
+              - generic [ref=e1858]:
+                - 'link "67 Playwright API Testing #63 PATCH API Request in Playwright 9 minutes, 12 seconds Testers Talk" [ref=e1859] [cursor=pointer]':
+                  - /url: /watch?v=3VFgU2i2_t0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=67&pp=iAQB
+                  - generic [ref=e1860] [cursor=pointer]:
+                    - generic [ref=e1862] [cursor=pointer]: "67"
+                    - link [ref=e1865] [cursor=pointer]:
+                      - /url: /watch?v=3VFgU2i2_t0&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=67&pp=iAQB
+                    - 'heading "Playwright API Testing #63 PATCH API Request in Playwright 9 minutes, 12 seconds" [level=4] [ref=e1868] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #63 PATCH API Request in Playwright 9 minutes, 12 seconds" [ref=e1869] [cursor=pointer]': "Playwright API Testing #63 PATCH API Request in Playwright"
+                - button "Action menu" [ref=e1875] [cursor=pointer]:
+                  - generic [ref=e1878] [cursor=pointer]:
+                    - img
+              - generic [ref=e1879]:
+                - 'link "68 Playwright API Testing #64 DELETE API Request in Playwright 9 minutes, 6 seconds Testers Talk" [ref=e1880] [cursor=pointer]':
+                  - /url: /watch?v=0IsHFiELmV8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=68&pp=iAQB
+                  - generic [ref=e1881] [cursor=pointer]:
+                    - generic [ref=e1883] [cursor=pointer]: "68"
+                    - link [ref=e1886] [cursor=pointer]:
+                      - /url: /watch?v=0IsHFiELmV8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=68&pp=iAQB
+                    - 'heading "Playwright API Testing #64 DELETE API Request in Playwright 9 minutes, 6 seconds" [level=4] [ref=e1889] [cursor=pointer]':
+                      - 'generic "Playwright API Testing #64 DELETE API Request in Playwright 9 minutes, 6 seconds" [ref=e1890] [cursor=pointer]': "Playwright API Testing #64 DELETE API Request in Playwright"
+                - button "Action menu" [ref=e1896] [cursor=pointer]:
+                  - generic [ref=e1899] [cursor=pointer]:
+                    - img
+              - generic [ref=e1900]:
+                - 'link "69 Playwright #65 Allure Report with Playwright | Screenshot | Videos | Traces 11 minutes, 26 seconds Testers Talk" [ref=e1901] [cursor=pointer]':
+                  - /url: /watch?v=TY1ANl0mzPg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=69&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e1902] [cursor=pointer]:
+                    - generic [ref=e1904] [cursor=pointer]: "69"
+                    - link [ref=e1907] [cursor=pointer]:
+                      - /url: /watch?v=TY1ANl0mzPg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=69&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #65 Allure Report with Playwright | Screenshot | Videos | Traces 11 minutes, 26 seconds" [level=4] [ref=e1910] [cursor=pointer]':
+                      - 'generic "Playwright #65 Allure Report with Playwright | Screenshot | Videos | Traces 11 minutes, 26 seconds" [ref=e1911] [cursor=pointer]': "Playwright #65 Allure Report with Playwright | Screenshot | Videos | Traces"
+                - button "Action menu" [ref=e1917] [cursor=pointer]:
+                  - generic [ref=e1920] [cursor=pointer]:
+                    - img
+              - generic [ref=e1921]:
+                - 'link "70 #66 Create Repository in Azure DevOps 6 minutes, 59 seconds Testers Talk" [ref=e1922] [cursor=pointer]':
+                  - /url: /watch?v=5XdGybA392I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=70&pp=iAQB
+                  - generic [ref=e1923] [cursor=pointer]:
+                    - generic [ref=e1925] [cursor=pointer]: "70"
+                    - link [ref=e1928] [cursor=pointer]:
+                      - /url: /watch?v=5XdGybA392I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=70&pp=iAQB
+                    - heading "#66 Create Repository in Azure DevOps 6 minutes, 59 seconds" [level=4] [ref=e1931] [cursor=pointer]:
+                      - generic "#66 Create Repository in Azure DevOps 6 minutes, 59 seconds" [ref=e1932] [cursor=pointer]: "#66 Create Repository in Azure DevOps"
+                - button "Action menu" [ref=e1938] [cursor=pointer]:
+                  - generic [ref=e1941] [cursor=pointer]:
+                    - img
+              - generic [ref=e1942]:
+                - 'link "71 #67 Create Pipeline in Azure DevOps 12 minutes, 10 seconds Testers Talk" [ref=e1943] [cursor=pointer]':
+                  - /url: /watch?v=CZgAvpF3_fI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=71&pp=iAQB
+                  - generic [ref=e1944] [cursor=pointer]:
+                    - generic [ref=e1946] [cursor=pointer]: "71"
+                    - link [ref=e1949] [cursor=pointer]:
+                      - /url: /watch?v=CZgAvpF3_fI&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=71&pp=iAQB
+                    - heading "#67 Create Pipeline in Azure DevOps 12 minutes, 10 seconds" [level=4] [ref=e1952] [cursor=pointer]:
+                      - generic "#67 Create Pipeline in Azure DevOps 12 minutes, 10 seconds" [ref=e1953] [cursor=pointer]: "#67 Create Pipeline in Azure DevOps"
+                - button "Action menu" [ref=e1959] [cursor=pointer]:
+                  - generic [ref=e1962] [cursor=pointer]:
+                    - img
+              - generic [ref=e1963]:
+                - 'link "72 #68 Publish Pipeline Artifacts in Azure DevOps 7 minutes, 19 seconds Testers Talk" [ref=e1964] [cursor=pointer]':
+                  - /url: /watch?v=zc5I4tbsaPo&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=72&pp=iAQB
+                  - generic [ref=e1965] [cursor=pointer]:
+                    - generic [ref=e1967] [cursor=pointer]: "72"
+                    - link [ref=e1970] [cursor=pointer]:
+                      - /url: /watch?v=zc5I4tbsaPo&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=72&pp=iAQB
+                    - heading "#68 Publish Pipeline Artifacts in Azure DevOps 7 minutes, 19 seconds" [level=4] [ref=e1973] [cursor=pointer]:
+                      - generic "#68 Publish Pipeline Artifacts in Azure DevOps 7 minutes, 19 seconds" [ref=e1974] [cursor=pointer]: "#68 Publish Pipeline Artifacts in Azure DevOps"
+                - button "Action menu" [ref=e1980] [cursor=pointer]:
+                  - generic [ref=e1983] [cursor=pointer]:
+                    - img
+              - generic [ref=e1984]:
+                - 'link "73 #69 Publish Test Results in Azure DevOps Pipeline 6 minutes, 27 seconds Testers Talk" [ref=e1985] [cursor=pointer]':
+                  - /url: /watch?v=ihmZyYDMaeA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=73&pp=iAQB
+                  - generic [ref=e1986] [cursor=pointer]:
+                    - generic [ref=e1988] [cursor=pointer]: "73"
+                    - link [ref=e1991] [cursor=pointer]:
+                      - /url: /watch?v=ihmZyYDMaeA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=73&pp=iAQB
+                    - heading "#69 Publish Test Results in Azure DevOps Pipeline 6 minutes, 27 seconds" [level=4] [ref=e1994] [cursor=pointer]:
+                      - generic "#69 Publish Test Results in Azure DevOps Pipeline 6 minutes, 27 seconds" [ref=e1995] [cursor=pointer]: "#69 Publish Test Results in Azure DevOps Pipeline"
+                - button "Action menu" [ref=e2001] [cursor=pointer]:
+                  - generic [ref=e2004] [cursor=pointer]:
+                    - img
+              - generic [ref=e2005]:
+                - 'link "74 Playwright #70 Create Azure DevOps Pipeline without YAML File 8 minutes, 11 seconds Testers Talk" [ref=e2006] [cursor=pointer]':
+                  - /url: /watch?v=A10_t3Ht0kg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=74&pp=iAQB0gcJCQQLAYcqIYzv
+                  - generic [ref=e2007] [cursor=pointer]:
+                    - generic [ref=e2009] [cursor=pointer]: "74"
+                    - link [ref=e2012] [cursor=pointer]:
+                      - /url: /watch?v=A10_t3Ht0kg&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=74&pp=iAQB0gcJCQQLAYcqIYzv
+                    - 'heading "Playwright #70 Create Azure DevOps Pipeline without YAML File 8 minutes, 11 seconds" [level=4] [ref=e2015] [cursor=pointer]':
+                      - 'generic "Playwright #70 Create Azure DevOps Pipeline without YAML File 8 minutes, 11 seconds" [ref=e2016] [cursor=pointer]': "Playwright #70 Create Azure DevOps Pipeline without YAML File"
+                - button "Action menu" [ref=e2022] [cursor=pointer]:
+                  - generic [ref=e2025] [cursor=pointer]:
+                    - img
+              - generic [ref=e2026]:
+                - 'link "75 Playwright #71 Azure DevOps Pipeline - Adding Playwright Report 4 minutes, 55 seconds Testers Talk" [ref=e2027] [cursor=pointer]':
+                  - /url: /watch?v=Rz9rSn1b73E&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=75&pp=iAQB
+                  - generic [ref=e2028] [cursor=pointer]:
+                    - generic [ref=e2030] [cursor=pointer]: "75"
+                    - link [ref=e2033] [cursor=pointer]:
+                      - /url: /watch?v=Rz9rSn1b73E&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=75&pp=iAQB
+                    - 'heading "Playwright #71 Azure DevOps Pipeline - Adding Playwright Report 4 minutes, 55 seconds" [level=4] [ref=e2036] [cursor=pointer]':
+                      - 'generic "Playwright #71 Azure DevOps Pipeline - Adding Playwright Report 4 minutes, 55 seconds" [ref=e2037] [cursor=pointer]': "Playwright #71 Azure DevOps Pipeline - Adding Playwright Report"
+                - button "Action menu" [ref=e2043] [cursor=pointer]:
+                  - generic [ref=e2046] [cursor=pointer]:
+                    - img
+              - generic [ref=e2047]:
+                - 'link "76 Playwright #72 Azure DevOps Pipeline - Publish Test Results 6 minutes, 31 seconds Testers Talk" [ref=e2048] [cursor=pointer]':
+                  - /url: /watch?v=g6yczRT_CgM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=76&pp=iAQB
+                  - generic [ref=e2049] [cursor=pointer]:
+                    - generic [ref=e2051] [cursor=pointer]: "76"
+                    - link [ref=e2054] [cursor=pointer]:
+                      - /url: /watch?v=g6yczRT_CgM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=76&pp=iAQB
+                    - 'heading "Playwright #72 Azure DevOps Pipeline - Publish Test Results 6 minutes, 31 seconds" [level=4] [ref=e2057] [cursor=pointer]':
+                      - 'generic "Playwright #72 Azure DevOps Pipeline - Publish Test Results 6 minutes, 31 seconds" [ref=e2058] [cursor=pointer]': "Playwright #72 Azure DevOps Pipeline - Publish Test Results"
+                - button "Action menu" [ref=e2064] [cursor=pointer]:
+                  - generic [ref=e2067] [cursor=pointer]:
+                    - img
+              - generic [ref=e2068]:
+                - 'link "77 Playwright #73 How to Run Only Changed Spec or Test Files in Playwright Since Last GIT Commit 10 minutes, 23 seconds Testers Talk" [ref=e2069] [cursor=pointer]':
+                  - /url: /watch?v=3w_FS4N4Ee4&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=77&pp=iAQB
+                  - generic [ref=e2070] [cursor=pointer]:
+                    - generic [ref=e2072] [cursor=pointer]: "77"
+                    - link [ref=e2075] [cursor=pointer]:
+                      - /url: /watch?v=3w_FS4N4Ee4&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=77&pp=iAQB
+                    - 'heading "Playwright #73 How to Run Only Changed Spec or Test Files in Playwright Since Last GIT Commit 10 minutes, 23 seconds" [level=4] [ref=e2078] [cursor=pointer]':
+                      - 'generic "Playwright #73 How to Run Only Changed Spec or Test Files in Playwright Since Last GIT Commit 10 minutes, 23 seconds" [ref=e2079] [cursor=pointer]': "Playwright #73 How to Run Only Changed Spec or Test Files in Playwright Since Last GIT Commit"
+                - button "Action menu" [ref=e2085] [cursor=pointer]:
+                  - generic [ref=e2088] [cursor=pointer]:
+                    - img
+              - generic [ref=e2089]:
+                - 'link "78 Playwright #74 How to Run Only Failed Tests in Playwright Automation Framework 8 minutes, 28 seconds Testers Talk" [ref=e2090] [cursor=pointer]':
+                  - /url: /watch?v=Ojgt8m5UWvM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=78&pp=iAQB
+                  - generic [ref=e2091] [cursor=pointer]:
+                    - generic [ref=e2093] [cursor=pointer]: "78"
+                    - link [ref=e2096] [cursor=pointer]:
+                      - /url: /watch?v=Ojgt8m5UWvM&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=78&pp=iAQB
+                    - 'heading "Playwright #74 How to Run Only Failed Tests in Playwright Automation Framework 8 minutes, 28 seconds" [level=4] [ref=e2099] [cursor=pointer]':
+                      - 'generic "Playwright #74 How to Run Only Failed Tests in Playwright Automation Framework 8 minutes, 28 seconds" [ref=e2100] [cursor=pointer]': "Playwright #74 How to Run Only Failed Tests in Playwright Automation Framework"
+                - button "Action menu" [ref=e2106] [cursor=pointer]:
+                  - generic [ref=e2109] [cursor=pointer]:
+                    - img
+              - generic [ref=e2110]:
+                - link "79 Playwright with JavaScript Automation Testing Part01 | Playwright Testing Tutorial 1 hour, 59 minutes Testers Talk" [ref=e2111] [cursor=pointer]:
+                  - /url: /watch?v=UtFEaHxWd7s&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=79&pp=iAQB
+                  - generic [ref=e2112] [cursor=pointer]:
+                    - generic [ref=e2114] [cursor=pointer]: "79"
+                    - link [ref=e2117] [cursor=pointer]:
+                      - /url: /watch?v=UtFEaHxWd7s&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=79&pp=iAQB
+                    - heading "Playwright with JavaScript Automation Testing Part01 | Playwright Testing Tutorial 1 hour, 59 minutes" [level=4] [ref=e2120] [cursor=pointer]:
+                      - generic "Playwright with JavaScript Automation Testing Part01 | Playwright Testing Tutorial 1 hour, 59 minutes" [ref=e2121] [cursor=pointer]: Playwright with JavaScript Automation Testing Part01 | Playwright Testing Tutorial
+                - button "Action menu" [ref=e2127] [cursor=pointer]:
+                  - generic [ref=e2130] [cursor=pointer]:
+                    - img
+              - generic [ref=e2131]:
+                - link "80 Playwright with JavaScript Automation Testing Part02 | Playwright Testing Tutorial 2 hours, 29 minutes Testers Talk" [ref=e2132] [cursor=pointer]:
+                  - /url: /watch?v=Y10Yrtt1j6I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=80&pp=iAQB
+                  - generic [ref=e2133] [cursor=pointer]:
+                    - generic [ref=e2135] [cursor=pointer]: "80"
+                    - link [ref=e2138] [cursor=pointer]:
+                      - /url: /watch?v=Y10Yrtt1j6I&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=80&pp=iAQB
+                    - heading "Playwright with JavaScript Automation Testing Part02 | Playwright Testing Tutorial 2 hours, 29 minutes" [level=4] [ref=e2141] [cursor=pointer]:
+                      - generic "Playwright with JavaScript Automation Testing Part02 | Playwright Testing Tutorial 2 hours, 29 minutes" [ref=e2142] [cursor=pointer]: Playwright with JavaScript Automation Testing Part02 | Playwright Testing Tutorial
+                - button "Action menu" [ref=e2148] [cursor=pointer]:
+                  - generic [ref=e2151] [cursor=pointer]:
+                    - img
+              - generic [ref=e2152]:
+                - link "81 Playwright with JavaScript Automation Testing Part03 | Playwright Testing Tutorial 52 minutes Testers Talk" [ref=e2153] [cursor=pointer]:
+                  - /url: /watch?v=g-NwDhipEOY&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=81&pp=iAQB
+                  - generic [ref=e2154] [cursor=pointer]:
+                    - generic [ref=e2156] [cursor=pointer]: "81"
+                    - link [ref=e2159] [cursor=pointer]:
+                      - /url: /watch?v=g-NwDhipEOY&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=81&pp=iAQB
+                    - heading "Playwright with JavaScript Automation Testing Part03 | Playwright Testing Tutorial 52 minutes" [level=4] [ref=e2162] [cursor=pointer]:
+                      - generic "Playwright with JavaScript Automation Testing Part03 | Playwright Testing Tutorial 52 minutes" [ref=e2163] [cursor=pointer]: Playwright with JavaScript Automation Testing Part03 | Playwright Testing Tutorial
+                - button "Action menu" [ref=e2169] [cursor=pointer]:
+                  - generic [ref=e2172] [cursor=pointer]:
+                    - img
+              - generic [ref=e2173]:
+                - link "82 Playwright with JavaScript Automation Testing Part04 | Playwright Testing Tutorial 1 hour, 33 minutes Testers Talk" [ref=e2174] [cursor=pointer]:
+                  - /url: /watch?v=6uiW4WHh69A&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=82&pp=iAQB
+                  - generic [ref=e2175] [cursor=pointer]:
+                    - generic [ref=e2177] [cursor=pointer]: "82"
+                    - link [ref=e2180] [cursor=pointer]:
+                      - /url: /watch?v=6uiW4WHh69A&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&index=82&pp=iAQB
+                    - heading "Playwright with JavaScript Automation Testing Part04 | Playwright Testing Tutorial 1 hour, 33 minutes" [level=4] [ref=e2183] [cursor=pointer]:
+                      - generic "Playwright with JavaScript Automation Testing Part04 | Playwright Testing Tutorial 1 hour, 33 minutes" [ref=e2184] [cursor=pointer]: Playwright with JavaScript Automation Testing Part04 | Playwright Testing Tutorial
+                - button "Action menu" [ref=e2190] [cursor=pointer]:
+                  - generic [ref=e2193] [cursor=pointer]:
+                    - img
+          - generic [ref=e2194]:
+            - generic [ref=e2203] [cursor=pointer]:
+              - generic "Sponsored - Start now parakeet-ai.com" [ref=e2205] [cursor=pointer]:
+                - button "ParakeetAI" [ref=e2209] [cursor=pointer]
+                - generic [ref=e2212] [cursor=pointer]:
+                  - generic [ref=e2213] [cursor=pointer]: Start now
+                  - generic [ref=e2214] [cursor=pointer]:
+                    - generic [ref=e2216] [cursor=pointer]:
+                      - generic [ref=e2217] [cursor=pointer]: Sponsored
+                      - text: ·
+                    - generic [ref=e2219] [cursor=pointer]: parakeet-ai.com
+              - link "Visit site" [ref=e2221] [cursor=pointer]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CJyBZn3YDaq7hHrDKt_gPgLeboAHdiZDHhQHR9tGSphOwkB8QASAAYMvctAWCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaAB3cCAnD6pAkoATTPnrLM-qAMEqgSPA0_QfDt8UP-Q5aMtOKjBPQBsQE-Mz2CZYgPL8Adt2iEDRDS7-kYlGlHCQvhTipz4wk-TIs4e1BbBqiSbxwZinvNRoZK-WAlagI36BQfjjGcaSdObPBvuZoHp90b15VEECQF1zwiEki-y8kGBlg_Ds7z0a88lkdmiQtWoUEXMrizohpYBDbSL4tb86FdSsZ9F6foukqcjLzLaUP9F5kquX-fqjWlJU31E4RAXnny9cgj_mryzWnSA9gMbZgNcIxtOVoXLuToiqyeR7hU4-iVAuKZ_GeKUteoYY2cnKacmRBROaL90hmFiSdjNTY_9PS1biUfvjj5QH8NUIkAPHugztgM6f0TAR15y0RqfliiEM0ASuJ7NK9dyhUROn5-UHTe5iCNA580lQNcj3xqLSNf74VHlHTgY_SNZ9aIZGAsA0zW6L9ITZeE9odNVGNuaE7kpWZGjL3-8SQ12iPU9KiHBlBzvLV07iDPNbuAmmmQjXCBT0Ht79r2Yb4G7Kc3jfotUy-c8GoUfYS2NfOk6dBeL-4gF_7TyqlGgBlSAB9340PsYkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsJuxAqgHrrGxAqgH5ryxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHmuGxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC0RmMzBmdU1YblhNqAgB0ggsCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY4I2txrW0lAPyCB9jYS15dC1ob3N0LXB1Yi05NjA5NTkzODcxNTAzMDI1mgkqaHR0cHM6Ly93d3cucGFyYWtlZXQtYWkuY29tL2NhbGwtYXNzaXN0YW50sQkMXq1yyIWFt8gJGMgJjwHICZABmAsBoQtgVGGQFYKWSboLSQgBEAEYFiABKAEwEEABSAFgAGgAcAKIAQCYAQGiARIKABgAIABYAWAAcAGoAgHYAgKoAQHYAQGAAgGIAgm6Awl2aWJydXphYmHQCxKiDAwqCgoIjt-xApXisQLSDAIQAdoMJQoKELCctNOg09m8NRICAQMaDRj_tPKqUSCh8Y3zgAVAAUoCEB-aDQESqg0CUEvIDQHSDYcBaHR0cHM6Ly93d3cucGFyYWtlZXQtYWkuY29tL2NhbGwtYXNzaXN0YW50P3V0bV9zb3VyY2U9c2FsZXNfcGVyZm9ybWFuY2VfbWF4X2ludGVydmlld19hc3Npc3RhbnQmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIxODMzMjI2ODc5sA7n5sunGLgT____________AYgUBrAUAcAVyYCAQNAVAdgVAZAWAZgWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXRh7ahAIXYvq6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMI7qytxrW0lAMVMOUNCR2A2wYUEAEYASAAEgLYd_D_BwE&num=1&cid=CAASqgHkaOuQ41RRzVWPDho9UCLl4LHcGz9691Xxg8s1bF89Guk4NpWKlTBFMNGrAiXLDeSnq2Nm8OrrMWRBDx_khjRXPg-kR4fBPYW1Cir91g-BzdbMgYaEcteF0kiZQMuozQ3KOCfXhM82G8FRZM0CHA_6bcki3tU4Hmg2lR8XmO2LruqrQ50Qibb8MHptqPktzpfPchNtzC-cxaNP3JIycQtsQIYyL-tf2az4cA&ad_cpn=%5BAD_CPN%5D&sig=AOD64_3Q96D51d-9z1ppDFNHvRJeTZ9UQQ&label=video_click_to_advertiser_site&ctype=110&ms=%5BCLICK_MS%5D&adclksrc=%5BCLICK_SOURCE%5D
+                - generic [ref=e2223] [cursor=pointer]: Visit site
+              - button "My Ad Center" [ref=e2229] [cursor=pointer]:
+                - generic [ref=e2233] [cursor=pointer]:
+                  - img
+            - generic [ref=e2240]:
+              - generic [ref=e2242] [cursor=pointer]:
+                - link [ref=e2243] [cursor=pointer]:
+                  - /url: /watch?v=lM-lqPun9P8
+                  - generic [ref=e2250] [cursor=pointer]: 1:59:55
+                - generic [ref=e2252] [cursor=pointer]:
+                  - generic [ref=e2253] [cursor=pointer]:
+                    - heading "#2 Playwright API Testing Tutorial Crash Course 2024 1 hour, 59 minutes" [level=3] [ref=e2254] [cursor=pointer]:
+                      - link "#2 Playwright API Testing Tutorial Crash Course 2024 1 hour, 59 minutes" [ref=e2255] [cursor=pointer]:
+                        - /url: /watch?v=lM-lqPun9P8
+                        - generic [ref=e2256] [cursor=pointer]: "#2 Playwright API Testing Tutorial Crash Course 2024"
+                    - generic [ref=e2258] [cursor=pointer]:
+                      - group [ref=e2259] [cursor=pointer]:
+                        - generic [ref=e2260] [cursor=pointer]: Testers Talk
+                      - group [ref=e2261] [cursor=pointer]:
+                        - generic [ref=e2262] [cursor=pointer]: 48K views
+                        - generic [ref=e2263] [cursor=pointer]: •
+                        - generic [ref=e2264] [cursor=pointer]: 2 years ago
+                  - button "More actions" [ref=e2267] [cursor=pointer]:
+                    - generic [ref=e2271] [cursor=pointer]:
+                      - img
+              - generic [ref=e2276] [cursor=pointer]:
+                - link [ref=e2277] [cursor=pointer]:
+                  - /url: /watch?v=xV05PkQWIj8&pp=ugUEEgJlbg%3D%3D
+                  - generic [ref=e2284] [cursor=pointer]: 1:00:03
+                - generic [ref=e2286] [cursor=pointer]:
+                  - generic [ref=e2287] [cursor=pointer]:
+                    - heading "Interview for playwright Automation Testing 2025 1 hour" [level=3] [ref=e2288] [cursor=pointer]:
+                      - link "Interview for playwright Automation Testing 2025 1 hour" [ref=e2289] [cursor=pointer]:
+                        - /url: /watch?v=xV05PkQWIj8&pp=ugUEEgJlbg%3D%3D
+                        - generic [ref=e2290] [cursor=pointer]: Interview for playwright Automation Testing 2025
+                    - generic [ref=e2292] [cursor=pointer]:
+                      - group [ref=e2293] [cursor=pointer]:
+                        - generic [ref=e2294] [cursor=pointer]: Akash Mishra
+                      - group [ref=e2295] [cursor=pointer]:
+                        - generic [ref=e2296] [cursor=pointer]: 26K views
+                        - generic [ref=e2297] [cursor=pointer]: •
+                        - generic [ref=e2298] [cursor=pointer]: 9 months ago
+                  - button "More actions" [ref=e2301] [cursor=pointer]:
+                    - generic [ref=e2305] [cursor=pointer]:
+                      - img
+              - generic [ref=e2310] [cursor=pointer]:
+                - link [ref=e2311] [cursor=pointer]:
+                  - /url: /watch?v=uYCgcEA2J_I&pp=ugUHEgVlbi1JTg%3D%3D
+                  - generic [ref=e2318] [cursor=pointer]: 26:59
+                - generic [ref=e2320] [cursor=pointer]:
+                  - generic [ref=e2321] [cursor=pointer]:
+                    - heading "Playwright Automation Interview for Testers | QA Automation Interview | Playwright Tutorial 26 minutes" [level=3] [ref=e2322] [cursor=pointer]:
+                      - link "Playwright Automation Interview for Testers | QA Automation Interview | Playwright Tutorial 26 minutes" [ref=e2323] [cursor=pointer]:
+                        - /url: /watch?v=uYCgcEA2J_I&pp=ugUHEgVlbi1JTg%3D%3D
+                        - generic [ref=e2324] [cursor=pointer]: Playwright Automation Interview for Testers | QA Automation Interview | Playwright Tutorial
+                    - generic [ref=e2326] [cursor=pointer]:
+                      - group [ref=e2327] [cursor=pointer]:
+                        - generic [ref=e2328] [cursor=pointer]: RD Automation Learning
+                      - group [ref=e2329] [cursor=pointer]:
+                        - generic [ref=e2330] [cursor=pointer]: 8.6K views
+                        - generic [ref=e2331] [cursor=pointer]: •
+                        - generic [ref=e2332] [cursor=pointer]: 1 month ago
+                  - button "More actions" [ref=e2335] [cursor=pointer]:
+                    - generic [ref=e2339] [cursor=pointer]:
+                      - img
+              - generic [ref=e2344] [cursor=pointer]:
+                - link [ref=e2345] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHmgUrd61MtuvgpKPvoQzXb
+                  - generic [ref=e2355] [cursor=pointer]:
+                    - generic [ref=e2358] [cursor=pointer]:
+                      - img
+                    - generic [ref=e2359] [cursor=pointer]: 78 videos
+                - generic [ref=e2362] [cursor=pointer]:
+                  - heading "Playwright Automation Tutorial☑️" [level=3] [ref=e2363] [cursor=pointer]:
+                    - link "Playwright Automation Tutorial☑️" [ref=e2364] [cursor=pointer]:
+                      - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHmgUrd61MtuvgpKPvoQzXb
+                      - generic [ref=e2365] [cursor=pointer]: Playwright Automation Tutorial☑️
+                  - generic [ref=e2367] [cursor=pointer]:
+                    - group [ref=e2368] [cursor=pointer]:
+                      - link "Testers Talk" [ref=e2371] [cursor=pointer]:
+                        - /url: /@testerstalk
+                      - generic [ref=e2372] [cursor=pointer]: •
+                      - link "Playlist" [ref=e2375] [cursor=pointer]:
+                        - /url: /@testerstalk
+                    - group [ref=e2376] [cursor=pointer]:
+                      - link "View full playlist" [ref=e2379] [cursor=pointer]:
+                        - /url: /playlist?list=PLUeDIlio4THHmgUrd61MtuvgpKPvoQzXb
+              - generic [ref=e2381] [cursor=pointer]:
+                - link [ref=e2382] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THHg54NFHhVDcvO7vet8v4JK
+                  - generic [ref=e2392] [cursor=pointer]:
+                    - generic [ref=e2395] [cursor=pointer]:
+                      - img
+                    - generic [ref=e2396] [cursor=pointer]: 74 videos
+                - generic [ref=e2399] [cursor=pointer]:
+                  - heading "Playwright Automation using TypeScript" [level=3] [ref=e2400] [cursor=pointer]:
+                    - link "Playwright Automation using TypeScript" [ref=e2401] [cursor=pointer]:
+                      - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THHg54NFHhVDcvO7vet8v4JK
+                      - generic [ref=e2402] [cursor=pointer]: Playwright Automation using TypeScript
+                  - generic [ref=e2404] [cursor=pointer]:
+                    - group [ref=e2405] [cursor=pointer]:
+                      - link "Testers Talk" [ref=e2408] [cursor=pointer]:
+                        - /url: /@testerstalk
+                      - generic [ref=e2409] [cursor=pointer]: •
+                      - link "Playlist" [ref=e2412] [cursor=pointer]:
+                        - /url: /@testerstalk
+                    - group [ref=e2413] [cursor=pointer]:
+                      - link "View full playlist" [ref=e2416] [cursor=pointer]:
+                        - /url: /playlist?list=PLUeDIlio4THHg54NFHhVDcvO7vet8v4JK
+              - generic [ref=e2418] [cursor=pointer]:
+                - link [ref=e2419] [cursor=pointer]:
+                  - /url: /watch?v=X3b6AhkKEeY
+                  - generic [ref=e2426] [cursor=pointer]: 1:28:24
+                - generic [ref=e2428] [cursor=pointer]:
+                  - generic [ref=e2429] [cursor=pointer]:
+                    - heading "Complete Introduction to Cypress for Automation Testing | Setup & Demo | HIndi / Urdu 1 hour, 28 minutes" [level=3] [ref=e2430] [cursor=pointer]:
+                      - link "Complete Introduction to Cypress for Automation Testing | Setup & Demo | HIndi / Urdu 1 hour, 28 minutes" [ref=e2431] [cursor=pointer]:
+                        - /url: /watch?v=X3b6AhkKEeY
+                        - generic [ref=e2432] [cursor=pointer]: Complete Introduction to Cypress for Automation Testing | Setup & Demo | HIndi / Urdu
+                    - generic [ref=e2434] [cursor=pointer]:
+                      - group [ref=e2435] [cursor=pointer]:
+                        - generic [ref=e2436] [cursor=pointer]: SQA Trainings
+                      - group [ref=e2437] [cursor=pointer]:
+                        - generic [ref=e2438] [cursor=pointer]: 340 views
+                        - generic [ref=e2439] [cursor=pointer]: •
+                        - generic [ref=e2440] [cursor=pointer]: 1 year ago
+                  - button "More actions" [ref=e2443] [cursor=pointer]:
+                    - generic [ref=e2447] [cursor=pointer]:
+                      - img
+              - generic [ref=e2452] [cursor=pointer]:
+                - link [ref=e2453] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+                  - generic [ref=e2463] [cursor=pointer]:
+                    - generic [ref=e2466] [cursor=pointer]:
+                      - img
+                    - generic [ref=e2467] [cursor=pointer]: 62 videos
+                - generic [ref=e2470] [cursor=pointer]:
+                  - heading "Playwright with JavaScript☑️" [level=3] [ref=e2471] [cursor=pointer]:
+                    - link "Playwright with JavaScript☑️" [ref=e2472] [cursor=pointer]:
+                      - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+                      - generic [ref=e2473] [cursor=pointer]: Playwright with JavaScript☑️
+                  - generic [ref=e2475] [cursor=pointer]:
+                    - group [ref=e2476] [cursor=pointer]:
+                      - link "Testers Talk" [ref=e2479] [cursor=pointer]:
+                        - /url: /@testerstalk
+                      - generic [ref=e2480] [cursor=pointer]: •
+                      - link "Playlist" [ref=e2483] [cursor=pointer]:
+                        - /url: /@testerstalk
+                    - group [ref=e2484] [cursor=pointer]:
+                      - link "View full playlist" [ref=e2487] [cursor=pointer]:
+                        - /url: /playlist?list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+              - generic [ref=e2489] [cursor=pointer]:
+                - link [ref=e2490] [cursor=pointer]:
+                  - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFKlYLY_XPyr-hKzg582QA2
+                  - generic [ref=e2500] [cursor=pointer]:
+                    - generic [ref=e2503] [cursor=pointer]:
+                      - img
+                    - generic [ref=e2504] [cursor=pointer]: 15 videos
+                - generic [ref=e2507] [cursor=pointer]:
+                  - heading "Software Testing Tools" [level=3] [ref=e2508] [cursor=pointer]:
+                    - link "Software Testing Tools" [ref=e2509] [cursor=pointer]:
+                      - /url: /watch?v=oJV5whmzfZI&list=PLUeDIlio4THFKlYLY_XPyr-hKzg582QA2
+                      - generic [ref=e2510] [cursor=pointer]: Software Testing Tools
+                  - generic [ref=e2512] [cursor=pointer]:
+                    - group [ref=e2513] [cursor=pointer]:
+                      - link "Testers Talk" [ref=e2516] [cursor=pointer]:
+                        - /url: /@testerstalk
+                      - generic [ref=e2517] [cursor=pointer]: •
+                      - link "Playlist" [ref=e2520] [cursor=pointer]:
+                        - /url: /@testerstalk
+                    - group [ref=e2521] [cursor=pointer]:
+                      - link "View full playlist" [ref=e2524] [cursor=pointer]:
+                        - /url: /playlist?list=PLUeDIlio4THFKlYLY_XPyr-hKzg582QA2
+              - generic [ref=e2526] [cursor=pointer]:
+                - link [ref=e2527] [cursor=pointer]:
+                  - /url: /watch?v=h8ytGHq9RnU&list=PL_HlKez9XCSMzJYchEG_ut9NxLTxyc9V_&pp=0gcJCcsEOCosWNin
+                  - generic [ref=e2538] [cursor=pointer]:
+                    - generic [ref=e2541] [cursor=pointer]:
+                      - img
+                    - generic [ref=e2542] [cursor=pointer]: 33 episodes
+                - generic [ref=e2545] [cursor=pointer]:
+                  - heading "Season 4 - Best Life Changing Podcast ft. IT Professionals - Best Of Technical Suneja हिंदी" [level=3] [ref=e2546] [cursor=pointer]:
+                    - link "Season 4 - Best Life Changing Podcast ft. IT Professionals - Best Of Technical Suneja हिंदी" [ref=e2547] [cursor=pointer]:
+                      - /url: /watch?v=h8ytGHq9RnU&list=PL_HlKez9XCSMzJYchEG_ut9NxLTxyc9V_&pp=0gcJCcsEOCosWNin
+                      - generic [ref=e2548] [cursor=pointer]: Season 4 - Best Life Changing Podcast ft. IT Professionals - Best Of Technical Suneja हिंदी
+                  - generic [ref=e2550] [cursor=pointer]:
+                    - group [ref=e2551] [cursor=pointer]:
+                      - link "Technical Suneja" [ref=e2554] [cursor=pointer]:
+                        - /url: /@TechnicalSuneja
+                        - text: Technical Suneja
+                        - img [ref=e2557] [cursor=pointer]:
+                          - generic [ref=e2559] [cursor=pointer]:
+                            - img
+                      - generic [ref=e2560] [cursor=pointer]: •
+                      - link "Podcast" [ref=e2563] [cursor=pointer]:
+                        - /url: /@TechnicalSuneja
+                    - group [ref=e2564] [cursor=pointer]:
+                      - link "View full podcast" [ref=e2567] [cursor=pointer]:
+                        - /url: /playlist?list=PL_HlKez9XCSMzJYchEG_ut9NxLTxyc9V_
+              - generic [ref=e2569] [cursor=pointer]:
+                - link [ref=e2570] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY
+                  - generic [ref=e2577] [cursor=pointer]: 8:55:10
+                - generic [ref=e2579] [cursor=pointer]:
+                  - generic [ref=e2580] [cursor=pointer]:
+                    - heading "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial 8 hours, 55 minutes" [level=3] [ref=e2581] [cursor=pointer]:
+                      - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial 8 hours, 55 minutes" [ref=e2582] [cursor=pointer]:
+                        - /url: /watch?v=788GvvcfwTY
+                        - generic [ref=e2583] [cursor=pointer]: "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial"
+                    - generic [ref=e2585] [cursor=pointer]:
+                      - group [ref=e2586] [cursor=pointer]:
+                        - generic [ref=e2587] [cursor=pointer]: Testers Talk
+                      - group [ref=e2588] [cursor=pointer]:
+                        - generic [ref=e2589] [cursor=pointer]: 165K views
+                        - generic [ref=e2590] [cursor=pointer]: •
+                        - generic [ref=e2591] [cursor=pointer]: 1 year ago
+                  - button "More actions" [ref=e2594] [cursor=pointer]:
+                    - generic [ref=e2598] [cursor=pointer]:
+                      - img
+              - generic [ref=e2603] [cursor=pointer]:
+                - link [ref=e2604] [cursor=pointer]:
+                  - /url: /watch?v=XL8jKNKbzss&pp=0gcJCQQLAYcqIYzv
+                  - generic [ref=e2611] [cursor=pointer]: 13:49
+                - generic [ref=e2613] [cursor=pointer]:
+                  - generic [ref=e2614] [cursor=pointer]:
+                    - heading "Hantavirus is Coming.. | Reality of GHOST Cruise Ship | Dhruv Rathee 13 minutes, 49 seconds" [level=3] [ref=e2615] [cursor=pointer]:
+                      - link "Hantavirus is Coming.. | Reality of GHOST Cruise Ship | Dhruv Rathee 13 minutes, 49 seconds" [ref=e2616] [cursor=pointer]:
+                        - /url: /watch?v=XL8jKNKbzss&pp=0gcJCQQLAYcqIYzv
+                        - generic [ref=e2617] [cursor=pointer]: Hantavirus is Coming.. | Reality of GHOST Cruise Ship | Dhruv Rathee
+                    - generic [ref=e2619] [cursor=pointer]:
+                      - group [ref=e2620] [cursor=pointer]:
+                        - generic [ref=e2621] [cursor=pointer]:
+                          - text: Dhruv Rathee
+                          - img [ref=e2624] [cursor=pointer]:
+                            - generic [ref=e2626] [cursor=pointer]:
+                              - img
+                      - group [ref=e2627] [cursor=pointer]:
+                        - generic [ref=e2628] [cursor=pointer]: 5.2M views
+                        - generic [ref=e2629] [cursor=pointer]: •
+                        - generic [ref=e2630] [cursor=pointer]: 1 day ago
+                      - group [ref=e2631] [cursor=pointer]:
+                        - generic [ref=e2635] [cursor=pointer]: New
+                  - button "More actions" [ref=e2638] [cursor=pointer]:
+                    - generic [ref=e2642] [cursor=pointer]:
+                      - img
+              - generic [ref=e2647] [cursor=pointer]:
+                - link [ref=e2648] [cursor=pointer]:
+                  - /url: /watch?v=wawbt1cATsk
+                  - generic [ref=e2655] [cursor=pointer]: 5:41:27
+                - generic [ref=e2657] [cursor=pointer]:
+                  - generic [ref=e2658] [cursor=pointer]:
+                    - 'heading "Playwright with TypeScript : Learn Playwright Automation Tutorial from Scratch [6 Hours] 5 hours, 41 minutes" [level=3] [ref=e2659] [cursor=pointer]':
+                      - 'link "Playwright with TypeScript : Learn Playwright Automation Tutorial from Scratch [6 Hours] 5 hours, 41 minutes" [ref=e2660] [cursor=pointer]':
+                        - /url: /watch?v=wawbt1cATsk
+                        - generic [ref=e2661] [cursor=pointer]: "Playwright with TypeScript : Learn Playwright Automation Tutorial from Scratch [6 Hours]"
+                    - generic [ref=e2663] [cursor=pointer]:
+                      - group [ref=e2664] [cursor=pointer]:
+                        - generic [ref=e2665] [cursor=pointer]: TestMu AI (Formerly LambdaTest)
+                      - group [ref=e2666] [cursor=pointer]:
+                        - generic [ref=e2667] [cursor=pointer]: 308K views
+                        - generic [ref=e2668] [cursor=pointer]: •
+                        - generic [ref=e2669] [cursor=pointer]: 3 years ago
+                  - button "More actions" [ref=e2672] [cursor=pointer]:
+                    - generic [ref=e2676] [cursor=pointer]:
+                      - img
+              - generic [ref=e2681] [cursor=pointer]:
+                - link [ref=e2682] [cursor=pointer]:
+                  - /url: /watch?v=4_m3HsaNwOE&pp=ugUEEgJlbg%3D%3D
+                  - generic [ref=e2689] [cursor=pointer]: 13:05
+                - generic [ref=e2691] [cursor=pointer]:
+                  - generic [ref=e2692] [cursor=pointer]:
+                    - heading "Playwright Beginner Tutorial 1 | What is Playwright 13 minutes, 5 seconds" [level=3] [ref=e2693] [cursor=pointer]:
+                      - link "Playwright Beginner Tutorial 1 | What is Playwright 13 minutes, 5 seconds" [ref=e2694] [cursor=pointer]:
+                        - /url: /watch?v=4_m3HsaNwOE&pp=ugUEEgJlbg%3D%3D
+                        - generic [ref=e2695] [cursor=pointer]: Playwright Beginner Tutorial 1 | What is Playwright
+                    - generic [ref=e2697] [cursor=pointer]:
+                      - group [ref=e2698] [cursor=pointer]:
+                        - generic [ref=e2699] [cursor=pointer]:
+                          - text: Automation Step by Step
+                          - img [ref=e2702] [cursor=pointer]:
+                            - generic [ref=e2704] [cursor=pointer]:
+                              - img
+                      - group [ref=e2705] [cursor=pointer]:
+                        - generic [ref=e2706] [cursor=pointer]: 717K views
+                        - generic [ref=e2707] [cursor=pointer]: •
+                        - generic [ref=e2708] [cursor=pointer]: 3 years ago
+                  - button "More actions" [ref=e2711] [cursor=pointer]:
+                    - generic [ref=e2715] [cursor=pointer]:
+                      - img
+              - generic [ref=e2720] [cursor=pointer]:
+                - link [ref=e2721] [cursor=pointer]:
+                  - /url: /watch?v=paSwmp-z9wc
+                  - generic [ref=e2728] [cursor=pointer]: 1:25:16
+                - generic [ref=e2730] [cursor=pointer]:
+                  - generic [ref=e2731] [cursor=pointer]:
+                    - heading "AI-Powered Test Automation with Playwright MCP, GitHub Copilot & VSCode (Playwright + TypeScript) 1 hour, 25 minutes" [level=3] [ref=e2732] [cursor=pointer]:
+                      - link "AI-Powered Test Automation with Playwright MCP, GitHub Copilot & VSCode (Playwright + TypeScript) 1 hour, 25 minutes" [ref=e2733] [cursor=pointer]:
+                        - /url: /watch?v=paSwmp-z9wc
+                        - generic [ref=e2734] [cursor=pointer]: AI-Powered Test Automation with Playwright MCP, GitHub Copilot & VSCode (Playwright + TypeScript)
+                    - generic [ref=e2736] [cursor=pointer]:
+                      - group [ref=e2737] [cursor=pointer]:
+                        - generic [ref=e2738] [cursor=pointer]:
+                          - text: SDET- QA
+                          - img [ref=e2741] [cursor=pointer]:
+                            - generic [ref=e2743] [cursor=pointer]:
+                              - img
+                      - group [ref=e2744] [cursor=pointer]:
+                        - generic [ref=e2745] [cursor=pointer]: 206K views
+                        - generic [ref=e2746] [cursor=pointer]: •
+                        - generic [ref=e2747] [cursor=pointer]: 11 months ago
+                  - button "More actions" [ref=e2750] [cursor=pointer]:
+                    - generic [ref=e2754] [cursor=pointer]:
+                      - img
+              - generic [ref=e2759] [cursor=pointer]:
+                - link [ref=e2760] [cursor=pointer]:
+                  - /url: /watch?v=o_COPMFEa6Q
+                  - generic [ref=e2767] [cursor=pointer]: 1:03:13
+                - generic [ref=e2769] [cursor=pointer]:
+                  - generic [ref=e2770] [cursor=pointer]:
+                    - heading "Playwright Java | Part 1 | Getting Started 1 hour, 3 minutes" [level=3] [ref=e2771] [cursor=pointer]:
+                      - link "Playwright Java | Part 1 | Getting Started 1 hour, 3 minutes" [ref=e2772] [cursor=pointer]:
+                        - /url: /watch?v=o_COPMFEa6Q
+                        - generic [ref=e2773] [cursor=pointer]: Playwright Java | Part 1 | Getting Started
+                    - generic [ref=e2775] [cursor=pointer]:
+                      - group [ref=e2776] [cursor=pointer]:
+                        - generic [ref=e2777] [cursor=pointer]:
+                          - text: Automation Step by Step
+                          - img [ref=e2780] [cursor=pointer]:
+                            - generic [ref=e2782] [cursor=pointer]:
+                              - img
+                      - group [ref=e2783] [cursor=pointer]:
+                        - generic [ref=e2784] [cursor=pointer]: 42K views
+                        - generic [ref=e2785] [cursor=pointer]: •
+                        - generic [ref=e2786] [cursor=pointer]: 10 months ago
+                  - button "More actions" [ref=e2789] [cursor=pointer]:
+                    - generic [ref=e2793] [cursor=pointer]:
+                      - img
+              - generic [ref=e2798] [cursor=pointer]:
+                - link [ref=e2799] [cursor=pointer]:
+                  - /url: /watch?v=5pzY2Wc9Cmo&pp=ugUEEgJlbg%3D%3D
+                  - generic [ref=e2806] [cursor=pointer]: 40:55
+                - generic [ref=e2808] [cursor=pointer]:
+                  - generic [ref=e2809] [cursor=pointer]:
+                    - heading "Playwright Typescript Interview Questions & Answers - Part 1 | Naveen Automation Labs 40 minutes" [level=3] [ref=e2810] [cursor=pointer]:
+                      - link "Playwright Typescript Interview Questions & Answers - Part 1 | Naveen Automation Labs 40 minutes" [ref=e2811] [cursor=pointer]:
+                        - /url: /watch?v=5pzY2Wc9Cmo&pp=ugUEEgJlbg%3D%3D
+                        - generic [ref=e2812] [cursor=pointer]: Playwright Typescript Interview Questions & Answers - Part 1 | Naveen Automation Labs
+                    - generic [ref=e2814] [cursor=pointer]:
+                      - group [ref=e2815] [cursor=pointer]:
+                        - generic [ref=e2816] [cursor=pointer]:
+                          - text: Naveen AutomationLabs
+                          - img [ref=e2819] [cursor=pointer]:
+                            - generic [ref=e2821] [cursor=pointer]:
+                              - img
+                      - group [ref=e2822] [cursor=pointer]:
+                        - generic [ref=e2823] [cursor=pointer]: 27K views
+                        - generic [ref=e2824] [cursor=pointer]: •
+                        - generic [ref=e2825] [cursor=pointer]: 4 months ago
+                  - button "More actions" [ref=e2828] [cursor=pointer]:
+                    - generic [ref=e2832] [cursor=pointer]:
+                      - img
+              - generic [ref=e2837] [cursor=pointer]:
+                - link [ref=e2838] [cursor=pointer]:
+                  - /url: /watch?v=MOuzZJJ6cLI
+                  - generic [ref=e2845] [cursor=pointer]: 5:02:43
+                - generic [ref=e2847] [cursor=pointer]:
+                  - generic [ref=e2848] [cursor=pointer]:
+                    - 'heading "Playwright Java Tutorial: Learn To Use Playwright With Java (In 5 Hours)! 5 hours, 2 minutes" [level=3] [ref=e2849] [cursor=pointer]':
+                      - 'link "Playwright Java Tutorial: Learn To Use Playwright With Java (In 5 Hours)! 5 hours, 2 minutes" [ref=e2850] [cursor=pointer]':
+                        - /url: /watch?v=MOuzZJJ6cLI
+                        - generic [ref=e2851] [cursor=pointer]: "Playwright Java Tutorial: Learn To Use Playwright With Java (In 5 Hours)!"
+                    - generic [ref=e2853] [cursor=pointer]:
+                      - group [ref=e2854] [cursor=pointer]:
+                        - generic [ref=e2855] [cursor=pointer]: TestMu AI (Formerly LambdaTest)
+                      - group [ref=e2856] [cursor=pointer]:
+                        - generic [ref=e2857] [cursor=pointer]: 49K views
+                        - generic [ref=e2858] [cursor=pointer]: •
+                        - generic [ref=e2859] [cursor=pointer]: 2 years ago
+                  - button "More actions" [ref=e2862] [cursor=pointer]:
+                    - generic [ref=e2866] [cursor=pointer]:
+                      - img
+              - generic [ref=e2871] [cursor=pointer]:
+                - link [ref=e2872] [cursor=pointer]:
+                  - /url: /watch?v=E6Tomhi8wyM
+                  - generic [ref=e2879] [cursor=pointer]: 7:53:36
+                - generic [ref=e2881] [cursor=pointer]:
+                  - generic [ref=e2882] [cursor=pointer]:
+                    - heading "Playwright Framework (Part 1) | TypeScript / JavaScript | Playwright Tutorials 7 hours, 53 minutes" [level=3] [ref=e2883] [cursor=pointer]:
+                      - link "Playwright Framework (Part 1) | TypeScript / JavaScript | Playwright Tutorials 7 hours, 53 minutes" [ref=e2884] [cursor=pointer]:
+                        - /url: /watch?v=E6Tomhi8wyM
+                        - generic [ref=e2885] [cursor=pointer]: Playwright Framework (Part 1) | TypeScript / JavaScript | Playwright Tutorials
+                    - generic [ref=e2887] [cursor=pointer]:
+                      - group [ref=e2888] [cursor=pointer]:
+                        - generic [ref=e2889] [cursor=pointer]: WishInfinite
+                      - group [ref=e2890] [cursor=pointer]:
+                        - generic [ref=e2891] [cursor=pointer]: 22K views
+                        - generic [ref=e2892] [cursor=pointer]: •
+                        - generic [ref=e2893] [cursor=pointer]: 1 year ago
+                  - button "More actions" [ref=e2896] [cursor=pointer]:
+                    - generic [ref=e2900] [cursor=pointer]:
+                      - img
+              - generic [ref=e2905] [cursor=pointer]:
+                - link [ref=e2906] [cursor=pointer]:
+                  - /url: /watch?v=5wSztvWhx14&pp=ugUEEgJlbg%3D%3D
+                  - generic [ref=e2913] [cursor=pointer]: 40:00
+                - generic [ref=e2915] [cursor=pointer]:
+                  - generic [ref=e2916] [cursor=pointer]:
+                    - 'heading "Playwright MiniProject: End-to-End Automation with the To-do App (Best Practices) 🔥 40 minutes" [level=3] [ref=e2917] [cursor=pointer]':
+                      - 'link "Playwright MiniProject: End-to-End Automation with the To-do App (Best Practices) 🔥 40 minutes" [ref=e2918] [cursor=pointer]':
+                        - /url: /watch?v=5wSztvWhx14&pp=ugUEEgJlbg%3D%3D
+                        - generic [ref=e2919] [cursor=pointer]: "Playwright MiniProject: End-to-End Automation with the To-do App (Best Practices) 🔥"
+                    - generic [ref=e2921] [cursor=pointer]:
+                      - group [ref=e2922] [cursor=pointer]:
+                        - generic [ref=e2923] [cursor=pointer]:
+                          - text: Automation Step by Step
+                          - img [ref=e2926] [cursor=pointer]:
+                            - generic [ref=e2928] [cursor=pointer]:
+                              - img
+                      - group [ref=e2929] [cursor=pointer]:
+                        - generic [ref=e2930] [cursor=pointer]: 59K views
+                        - generic [ref=e2931] [cursor=pointer]: •
+                        - generic [ref=e2932] [cursor=pointer]: 6 months ago
+                  - button "More actions" [ref=e2935] [cursor=pointer]:
+                    - generic [ref=e2939] [cursor=pointer]:
+                      - img
+              - generic [ref=e2944] [cursor=pointer]:
+                - link [ref=e2945] [cursor=pointer]:
+                  - /url: /watch?v=wEOLZq-7DYs
+                  - generic [ref=e2952] [cursor=pointer]: 1:35:56
+                - generic [ref=e2954] [cursor=pointer]:
+                  - generic [ref=e2955] [cursor=pointer]:
+                    - heading "Learn Postman for API Testing (Step-by-Step Tutorial) 1 hour, 35 minutes" [level=3] [ref=e2956] [cursor=pointer]:
+                      - link "Learn Postman for API Testing (Step-by-Step Tutorial) 1 hour, 35 minutes" [ref=e2957] [cursor=pointer]:
+                        - /url: /watch?v=wEOLZq-7DYs
+                        - generic [ref=e2958] [cursor=pointer]: Learn Postman for API Testing (Step-by-Step Tutorial)
+                    - generic [ref=e2960] [cursor=pointer]:
+                      - group [ref=e2961] [cursor=pointer]:
+                        - generic [ref=e2962] [cursor=pointer]:
+                          - text: Automation Step by Step
+                          - img [ref=e2965] [cursor=pointer]:
+                            - generic [ref=e2967] [cursor=pointer]:
+                              - img
+                      - group [ref=e2968] [cursor=pointer]:
+                        - generic [ref=e2969] [cursor=pointer]: 385K views
+                        - generic [ref=e2970] [cursor=pointer]: •
+                        - generic [ref=e2971] [cursor=pointer]: 1 year ago
+                  - button "More actions" [ref=e2974] [cursor=pointer]:
+                    - generic [ref=e2978] [cursor=pointer]:
+                      - img
+    - text: · • • • · • · • • • •
+```

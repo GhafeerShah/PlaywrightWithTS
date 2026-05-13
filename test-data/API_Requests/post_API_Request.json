@@ -1,0 +1,11 @@
+{
+  "firstname": "playwright typescript by testers talk",
+  "lastname": "playwright javascript by testers talk",
+  "totalprice": 1000,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-06-15",
+    "checkout": "2026-06-17"
+  },
+  "additionalneeds": "breakfast"
+}

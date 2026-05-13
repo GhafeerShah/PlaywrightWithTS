@@ -1,0 +1,884 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]:
+          - generic [ref=e12] [cursor=pointer]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19] [cursor=pointer]:
+              - img
+          - generic [ref=e20]: PK
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e26] [cursor=pointer]: Skip navigation
+      - generic [ref=e30]:
+        - search [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - combobox "Search" [expanded] [ref=e35]: Playwright by Testers Talk
+              - button "Clear search query" [ref=e37] [cursor=pointer]:
+                - generic [ref=e40] [cursor=pointer]:
+                  - img
+            - button "Search" [ref=e44] [cursor=pointer]:
+              - generic [ref=e47] [cursor=pointer]:
+                - img
+        - generic [ref=e49]:
+          - button "Search with your voice" [ref=e51] [cursor=pointer]:
+            - generic [ref=e55] [cursor=pointer]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e60]:
+        - button "Settings" [ref=e65] [cursor=pointer]:
+          - generic [ref=e68] [cursor=pointer]:
+            - img
+        - link "Sign in" [ref=e71] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DPlaywright%252Bby%252BTesters%252BTalk&hl=en&ec=65620
+          - generic [ref=e75] [cursor=pointer]:
+            - img
+          - generic [ref=e77] [cursor=pointer]: Sign in
+  - navigation [ref=e81]:
+    - generic [ref=e82]:
+      - link "Home" [ref=e84] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e87] [cursor=pointer]:
+          - img
+        - generic [ref=e88] [cursor=pointer]: Home
+      - link "Shorts" [ref=e90] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e93] [cursor=pointer]:
+          - img
+        - generic [ref=e94] [cursor=pointer]: Shorts
+      - link "Subscriptions" [ref=e96] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e99] [cursor=pointer]:
+          - img
+        - generic [ref=e100] [cursor=pointer]: Subscriptions
+      - link "You" [ref=e102] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e105] [cursor=pointer]:
+          - img
+        - generic [ref=e106] [cursor=pointer]: You
+  - generic [ref=e107]:
+    - text: •
+    - main [ref=e108]:
+      - generic [ref=e109]:
+        - generic [ref=e111]:
+          - tablist [ref=e116]:
+            - tab "All" [selected] [ref=e120] [cursor=pointer]:
+              - generic [ref=e122] [cursor=pointer]: All
+            - tab "Shorts" [ref=e129] [cursor=pointer]:
+              - generic [ref=e131] [cursor=pointer]: Shorts
+            - tab "Unwatched" [ref=e138] [cursor=pointer]:
+              - generic [ref=e140] [cursor=pointer]: Unwatched
+            - tab "Watched" [ref=e147] [cursor=pointer]:
+              - generic [ref=e149] [cursor=pointer]: Watched
+            - tab "Videos" [ref=e156] [cursor=pointer]:
+              - generic [ref=e158] [cursor=pointer]: Videos
+            - tab "Recently uploaded" [ref=e165] [cursor=pointer]:
+              - generic [ref=e167] [cursor=pointer]: Recently uploaded
+            - tab "Live" [ref=e174] [cursor=pointer]:
+              - generic [ref=e176] [cursor=pointer]: Live
+          - generic [ref=e181]:
+            - button "Search filters" [ref=e183] [cursor=pointer]:
+              - generic [ref=e185] [cursor=pointer]: Filters
+              - generic [ref=e189] [cursor=pointer]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e198]:
+          - generic [ref=e200] [cursor=pointer]:
+            - link [ref=e201] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+              - generic [ref=e211] [cursor=pointer]:
+                - generic [ref=e214] [cursor=pointer]:
+                  - img
+                - generic [ref=e215] [cursor=pointer]: 82 videos
+            - generic [ref=e218] [cursor=pointer]:
+              - heading "Playwright by Testers Talk ✅" [level=3] [ref=e219] [cursor=pointer]:
+                - link "Playwright by Testers Talk ✅" [ref=e220] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                  - generic [ref=e221] [cursor=pointer]: Playwright by Testers Talk ✅
+              - generic [ref=e223] [cursor=pointer]:
+                - group [ref=e224] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e227] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e230] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e231] [cursor=pointer]
+                - group [ref=e232] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e234] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM&pp=0gcJCRoBOCosWNin
+                - group [ref=e235] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e237] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                - group [ref=e238] [cursor=pointer]
+                - group [ref=e239] [cursor=pointer]:
+                  - link "View full playlist" [ref=e242] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+          - generic [ref=e244]:
+            - link [ref=e246] [cursor=pointer]:
+              - /url: /@testerstalk
+            - generic [ref=e249]:
+              - link "Testers Talk @testerstalk•29.7K subscribers Hi Friends Welcome to Testers Talk channel, Myself Bakkappa N. I have been working as QA SDET Automation Test Lead over a ..." [ref=e250] [cursor=pointer]:
+                - /url: /@testerstalk
+                - generic [ref=e251] [cursor=pointer]:
+                  - generic [ref=e255] [cursor=pointer]: Testers Talk
+                  - generic [ref=e256] [cursor=pointer]:
+                    - generic [ref=e257] [cursor=pointer]: "@testerstalk"
+                    - generic [ref=e258] [cursor=pointer]: •
+                    - generic [ref=e259] [cursor=pointer]: 29.7K subscribers
+                  - generic [ref=e260] [cursor=pointer]:
+                    - generic [ref=e261] [cursor=pointer]: Hi Friends Welcome to
+                    - generic [ref=e262] [cursor=pointer]: Testers Talk
+                    - generic [ref=e263] [cursor=pointer]: channel, Myself Bakkappa N. I have been working as QA SDET Automation Test Lead over a ...
+              - link "Subscribe" [ref=e268] [cursor=pointer]:
+                - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DPlaywright%252Bby%252BTesters%252BTalk%26continue_action%3DQUFFLUhqa09ESk1BNHFsTDgzQnQ0SHF2UzgwUE1mdDhFUXxBQ3Jtc0tuWHhFQ2M5QlRZXzk2OWVxcllLd2Y2NkFQalM4QUx3TFc5c0hZR1Z4aW9nbkMyOFlGM2xEVmhLQWZYV05KWEJsX1IzV0ZOYWozSjJtZVpTWmVjbGhDdzdIMXZ0eTJPSG1GSzI3SW9TUWxUdzlXelN2MEw4UzFJUmVtellRUjNuX3hnUFRxaWw1U2lPaVl6ODNtVmR6b0NwTExGZ2dnNk5lcnNLVkJxa2FyejJPeTFUZ1ZTS19zLWRtV1RyREs1RzBvaEFmWnQ&hl=en
+                - generic [ref=e270] [cursor=pointer]: Subscribe
+          - generic [ref=e275] [cursor=pointer]:
+            - link [ref=e276] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEXmQxNvKmdDxAVloGTHXMr
+              - generic [ref=e286] [cursor=pointer]:
+                - generic [ref=e289] [cursor=pointer]:
+                  - img
+                - generic [ref=e290] [cursor=pointer]: 111 videos
+            - generic [ref=e293] [cursor=pointer]:
+              - heading "Playwright TypeScript by Testers Talk ✅" [level=3] [ref=e294] [cursor=pointer]:
+                - link "Playwright TypeScript by Testers Talk ✅" [ref=e295] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEXmQxNvKmdDxAVloGTHXMr
+                  - generic [ref=e296] [cursor=pointer]: Playwright TypeScript by Testers Talk ✅
+              - generic [ref=e298] [cursor=pointer]:
+                - group [ref=e299] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e302] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e305] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e306] [cursor=pointer]
+                - group [ref=e307] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e309] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEXmQxNvKmdDxAVloGTHXMr&pp=0gcJCRoBOCosWNin
+                - group [ref=e310] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e312] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THEXmQxNvKmdDxAVloGTHXMr
+                - group [ref=e313] [cursor=pointer]
+                - group [ref=e314] [cursor=pointer]:
+                  - link "View full playlist" [ref=e317] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEXmQxNvKmdDxAVloGTHXMr
+          - generic [ref=e319]:
+            - link [ref=e321] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e323] [cursor=pointer]:
+              - generic [ref=e324] [cursor=pointer]:
+                - generic [ref=e325] [cursor=pointer]:
+                  - heading "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial 8 hours, 55 minutes" [level=3] [ref=e326] [cursor=pointer]:
+                    - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial 8 hours, 55 minutes" [ref=e327] [cursor=pointer]:
+                      - /url: /watch?v=788GvvcfwTY&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+                      - generic "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial 8 hours, 55 minutes" [ref=e328] [cursor=pointer]: "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial"
+                  - button "Action menu" [ref=e332] [cursor=pointer]:
+                    - generic [ref=e335] [cursor=pointer]:
+                      - img
+                - generic [ref=e338] [cursor=pointer]:
+                  - generic [ref=e339] [cursor=pointer]: 165K
+                  - generic [ref=e340] [cursor=pointer]: •1y ago
+              - generic [ref=e341] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e342] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e348] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e349] [cursor=pointer]:
+                - generic [ref=e350] [cursor=pointer]:
+                  - generic [ref=e351] [cursor=pointer]: Playwright
+                  - generic [ref=e352] [cursor=pointer]: Automation Using TypeScript Full Course |
+                  - generic [ref=e353] [cursor=pointer]: Playwright
+                  - generic [ref=e354] [cursor=pointer]: "TypeScript Beginner Tutorials:"
+                  - generic [ref=e355] [cursor=pointer]: Playwright
+                  - generic [ref=e356] [cursor=pointer]: enables reliable ...
+                - tooltip "tooltip"
+              - img "4K" [ref=e361] [cursor=pointer]:
+                - generic [ref=e362] [cursor=pointer]: 4K
+              - generic [ref=e365] [cursor=pointer]:
+                - generic [ref=e366] [cursor=pointer]:
+                  - generic [ref=e370] [cursor=pointer]:
+                    - generic [ref=e371] [cursor=pointer]: "58"
+                    - generic [ref=e372] [cursor=pointer]: chapters
+                  - button [ref=e373] [cursor=pointer]:
+                    - generic [ref=e374] [cursor=pointer]: Playwright with TypeScript Tutorial Full Course | Playwright TypeScript GitHub Repository | Playwright with TypeScript Chapter01 | What is Playwright? | Playwright Architecture | Playwright vs Cypress vs Selenium WebDriver | Softwares required playwright testing | Download & Install NodeJS | Download & Install VS Code | Setup Playwright TypeScript using VS Code | Run, Debug & Filter Playwright Tests | Install Playwright TypeScript using Command/Terminal | Record Playwright Test using VS Code | Run Playwright tests on Chrome, Edge & Firefox browsers | Generate readable playwright html test report | Commonly used playwright terminologies | Write first playwright typescript test & pick locator | Record at Cursor in playwright | Execute specific spec in playwright typescript | Run playwright typescript test on headless mode | Run playwright typescript test on headed mode | Run playwright test on chrome, edge, firefox using cmd | Record playwright test using Codegen | Playwright with TypeScript Chapter02 | Capture screenshots in playwright typescript | Attach screenshot into playwright test report | Locators in playwright typescript | Hooks in playwright typescript | Selecting & validating dropdown options in playwright typescript | Handling iframe playwright & drag and drop in playwright | Mouse actions in playwright typescript | Keyboard actions in playwright typescript | Selecting date field value in playwright typescript | playwright typescript assertions - hard & soft | Watch mode in playwright | Playwright UI Mode | Trace Viewer in playwright typescript | Playwright with TypeScript Chapter03 | Playwright annotations - skip & only | Group & execute tests in playwright typescript | Tags in Playwright TypeScript | Repeat playwright test execution | Automatically retry/rerun failed test in playwright | Parameterize tests in playwright typescript | Visual Testing or Visual comparison in playwright typescript | Timeouts in playwright | Playwright with TypeScript Chapter04 | tsconfig.json file in playwright typescript | Browser context in playwright | Execute only last failed tests in playwright | Handling alerts/popups in playwright | Playwright test reports - html report, json report, junit report etc. | Recording video of test execution in playwright | Parallel/parallelism test execution in playwright typescript | Integrating allure report with playwright | textContent(), innerText(), getAttribute() in playwright | Iterating matching elements in playwright | Handling checkbox & radion buttons in playwright
+                - button "More" [ref=e379] [cursor=pointer]:
+                  - generic [ref=e383] [cursor=pointer]:
+                    - img
+          - generic [ref=e388] [cursor=pointer]:
+            - link [ref=e389] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEn2jQpsVpTuABKmUzFC53J
+              - generic [ref=e399] [cursor=pointer]:
+                - generic [ref=e402] [cursor=pointer]:
+                  - img
+                - generic [ref=e403] [cursor=pointer]: 101 videos
+            - generic [ref=e406] [cursor=pointer]:
+              - heading "Playwright with TypeScript by Testers Talk" [level=3] [ref=e407] [cursor=pointer]:
+                - link "Playwright with TypeScript by Testers Talk" [ref=e408] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEn2jQpsVpTuABKmUzFC53J
+                  - generic [ref=e409] [cursor=pointer]: Playwright with TypeScript by Testers Talk
+              - generic [ref=e411] [cursor=pointer]:
+                - group [ref=e412] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e415] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e418] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e419] [cursor=pointer]
+                - group [ref=e420] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e422] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEn2jQpsVpTuABKmUzFC53J
+                - group [ref=e423] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e425] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THEn2jQpsVpTuABKmUzFC53J
+                - group [ref=e426] [cursor=pointer]
+                - group [ref=e427] [cursor=pointer]:
+                  - link "View full playlist" [ref=e430] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEn2jQpsVpTuABKmUzFC53J
+          - generic [ref=e432] [cursor=pointer]:
+            - link [ref=e433] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+              - generic [ref=e443] [cursor=pointer]:
+                - generic [ref=e446] [cursor=pointer]:
+                  - img
+                - generic [ref=e447] [cursor=pointer]: 82 videos
+            - generic [ref=e450] [cursor=pointer]:
+              - heading "Playwright with JavaScript by Testers Talk ✅" [level=3] [ref=e451] [cursor=pointer]:
+                - link "Playwright with JavaScript by Testers Talk ✅" [ref=e452] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+                  - generic [ref=e453] [cursor=pointer]: Playwright with JavaScript by Testers Talk ✅
+              - generic [ref=e455] [cursor=pointer]:
+                - group [ref=e456] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e459] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e462] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e463] [cursor=pointer]
+                - group [ref=e464] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e466] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+                - group [ref=e467] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e469] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+                - group [ref=e470] [cursor=pointer]
+                - group [ref=e471] [cursor=pointer]:
+                  - link "View full playlist" [ref=e474] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THHdUG8ygn-qzvc2XQpI3qzi
+          - generic [ref=e476] [cursor=pointer]:
+            - link [ref=e477] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THFSOUcVo_Cfam8I_IO483mV
+              - generic [ref=e487] [cursor=pointer]:
+                - generic [ref=e490] [cursor=pointer]:
+                  - img
+                - generic [ref=e491] [cursor=pointer]: 82 videos
+            - generic [ref=e494] [cursor=pointer]:
+              - heading "Playwright JavaScript by Testers Talk☑️" [level=3] [ref=e495] [cursor=pointer]:
+                - link "Playwright JavaScript by Testers Talk☑️" [ref=e496] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THFSOUcVo_Cfam8I_IO483mV
+                  - generic [ref=e497] [cursor=pointer]: Playwright JavaScript by Testers Talk☑️
+              - generic [ref=e499] [cursor=pointer]:
+                - group [ref=e500] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e503] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e506] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e507] [cursor=pointer]
+                - group [ref=e508] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e510] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THFSOUcVo_Cfam8I_IO483mV
+                - group [ref=e511] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e513] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THFSOUcVo_Cfam8I_IO483mV
+                - group [ref=e514] [cursor=pointer]
+                - group [ref=e515] [cursor=pointer]:
+                  - link "View full playlist" [ref=e518] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THFSOUcVo_Cfam8I_IO483mV
+          - generic [ref=e520]:
+            - link [ref=e522] [cursor=pointer]:
+              - /url: /watch?v=d4oPAKS7rOQ&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e524] [cursor=pointer]:
+              - generic [ref=e525] [cursor=pointer]:
+                - generic [ref=e526] [cursor=pointer]:
+                  - 'heading "#6 Playwright File Upload & Download: Excel, PDF, XML & Word Validation Guide 1 hour, 20 minutes" [level=3] [ref=e527] [cursor=pointer]':
+                    - 'link "#6 Playwright File Upload & Download: Excel, PDF, XML & Word Validation Guide 1 hour, 20 minutes" [ref=e528] [cursor=pointer]':
+                      - /url: /watch?v=d4oPAKS7rOQ&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+                      - 'generic "#6 Playwright File Upload & Download: Excel, PDF, XML & Word Validation Guide 1 hour, 20 minutes" [ref=e529] [cursor=pointer]': "#6 Playwright File Upload & Download: Excel, PDF, XML & Word Validation Guide"
+                  - button "Action menu" [ref=e533] [cursor=pointer]:
+                    - generic [ref=e536] [cursor=pointer]:
+                      - img
+                - generic [ref=e539] [cursor=pointer]:
+                  - generic [ref=e540] [cursor=pointer]: 1K
+                  - generic [ref=e541] [cursor=pointer]: •2mo ago
+              - generic [ref=e542] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e543] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e548] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e549] [cursor=pointer]:
+                - generic [ref=e550] [cursor=pointer]:
+                  - generic [ref=e551] [cursor=pointer]: Master file handling in
+                  - generic [ref=e552] [cursor=pointer]: Playwright
+                  - generic [ref=e553] [cursor=pointer]: "! In this comprehensive tutorial, learn how to automate file uploading, downloading, and content ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e558] [cursor=pointer]:
+                - generic [ref=e559] [cursor=pointer]: 4K
+              - generic [ref=e562] [cursor=pointer]:
+                - generic [ref=e563] [cursor=pointer]:
+                  - generic [ref=e567] [cursor=pointer]:
+                    - generic [ref=e568] [cursor=pointer]: "8"
+                    - generic [ref=e569] [cursor=pointer]: moments
+                  - button "Playwright file uploading & downloading intro | How to upload file in playwright | How to download a file in playwright | How to validate file name in playwright | How to validate Excel file content in playwright | How to validate XML file content in playwright | How to validate Word document file content in playwright | How to validate PDF file content in playwright" [ref=e570] [cursor=pointer]:
+                    - generic [ref=e571] [cursor=pointer]: Playwright file uploading & downloading intro | How to upload file in playwright | How to download a file in playwright | How to validate file name in playwright | How to validate Excel file content in playwright | How to validate XML file content in playwright | How to validate Word document file content in playwright | How to validate PDF file content in playwright
+                - button "More" [ref=e576] [cursor=pointer]:
+                  - generic [ref=e580] [cursor=pointer]:
+                    - img
+          - generic [ref=e584]:
+            - generic [ref=e587]:
+              - img [ref=e589]:
+                - generic [ref=e591]:
+                  - img
+              - heading "Shorts" [level=2] [ref=e594]:
+                - generic [ref=e595]: Shorts
+            - generic [ref=e597]:
+              - generic [ref=e600]:
+                - link [ref=e601] [cursor=pointer]:
+                  - /url: /shorts/s-5A2fNi9BA
+                - generic [ref=e605] [cursor=pointer]:
+                  - 'link "#11 Async & Await in Playwright #playwright #automation #testing #testerstalk" [ref=e606] [cursor=pointer]':
+                    - /url: /shorts/s-5A2fNi9BA
+                    - generic [ref=e607] [cursor=pointer]: "#11 Async & Await in Playwright #playwright #automation #testing #testerstalk"
+                  - generic [ref=e609] [cursor=pointer]: 2.5K views
+                - button "More actions" [ref=e611] [cursor=pointer]:
+                  - generic [ref=e615] [cursor=pointer]:
+                    - img
+              - generic [ref=e621]:
+                - link [ref=e622] [cursor=pointer]:
+                  - /url: /shorts/ktzCWrO44wY
+                - generic [ref=e626] [cursor=pointer]:
+                  - 'link "Selenium Vs Playwright : Which Tool Is Better" [ref=e627] [cursor=pointer]':
+                    - /url: /shorts/ktzCWrO44wY
+                    - generic [ref=e628] [cursor=pointer]: "Selenium Vs Playwright : Which Tool Is Better"
+                  - generic [ref=e630] [cursor=pointer]: 177K views
+                - button "More actions" [ref=e632] [cursor=pointer]:
+                  - generic [ref=e636] [cursor=pointer]:
+                    - img
+              - generic [ref=e642]:
+                - link [ref=e643] [cursor=pointer]:
+                  - /url: /shorts/q7Jzpbf_4U4
+                - generic [ref=e647] [cursor=pointer]:
+                  - 'link "#1 What is Playwright? Playwright Tutorial #playwright #testautomation #qa #automationtesting" [ref=e648] [cursor=pointer]':
+                    - /url: /shorts/q7Jzpbf_4U4
+                    - generic [ref=e649] [cursor=pointer]: "#1 What is Playwright? Playwright Tutorial #playwright #testautomation #qa #automationtesting"
+                  - generic [ref=e651] [cursor=pointer]: 3.2K views
+                - button "More actions" [ref=e653] [cursor=pointer]:
+                  - generic [ref=e657] [cursor=pointer]:
+                    - img
+              - generic [ref=e663]:
+                - link [ref=e664] [cursor=pointer]:
+                  - /url: /shorts/bk89WYhBV44
+                - generic [ref=e668] [cursor=pointer]:
+                  - 'link "#15 Best Practices for Playwright Test Automation #playwright #automation #testing #testerstalk" [ref=e669] [cursor=pointer]':
+                    - /url: /shorts/bk89WYhBV44
+                    - generic [ref=e670] [cursor=pointer]: "#15 Best Practices for Playwright Test Automation #playwright #automation #testing #testerstalk"
+                  - generic [ref=e672] [cursor=pointer]: 1.6K views
+                - button "More actions" [ref=e674] [cursor=pointer]:
+                  - generic [ref=e678] [cursor=pointer]:
+                    - img
+              - generic [ref=e684]:
+                - link [ref=e685] [cursor=pointer]:
+                  - /url: /shorts/T34vwJx2rHI
+                - generic [ref=e689] [cursor=pointer]:
+                  - 'link "#19 Does Playwright supports API Testing? #playwright #testing #automation #tutorial" [ref=e690] [cursor=pointer]':
+                    - /url: /shorts/T34vwJx2rHI
+                    - generic [ref=e691] [cursor=pointer]: "#19 Does Playwright supports API Testing? #playwright #testing #automation #tutorial"
+                  - generic [ref=e693] [cursor=pointer]: 8.8K views
+                - button "More actions" [ref=e695] [cursor=pointer]:
+                  - generic [ref=e699] [cursor=pointer]:
+                    - img
+          - generic [ref=e704]:
+            - link [ref=e706] [cursor=pointer]:
+              - /url: /watch?v=3Vk2mlX1XYM&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e708] [cursor=pointer]:
+              - generic [ref=e709] [cursor=pointer]:
+                - generic [ref=e710] [cursor=pointer]:
+                  - heading "#5 Playwright MCP with Banking Project | Build Playwright Framework & Tests using AI GitHub Copilot 1 hour, 13 minutes" [level=3] [ref=e711] [cursor=pointer]:
+                    - link "#5 Playwright MCP with Banking Project | Build Playwright Framework & Tests using AI GitHub Copilot 1 hour, 13 minutes" [ref=e712] [cursor=pointer]:
+                      - /url: /watch?v=3Vk2mlX1XYM&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+                      - generic "#5 Playwright MCP with Banking Project | Build Playwright Framework & Tests using AI GitHub Copilot 1 hour, 13 minutes" [ref=e713] [cursor=pointer]: "#5 Playwright MCP with Banking Project | Build Playwright Framework & Tests using AI GitHub Copilot"
+                  - button "Action menu" [ref=e717] [cursor=pointer]:
+                    - generic [ref=e720] [cursor=pointer]:
+                      - img
+                - generic [ref=e723] [cursor=pointer]:
+                  - generic [ref=e724] [cursor=pointer]: 18K
+                  - generic [ref=e725] [cursor=pointer]: •8mo ago
+              - generic [ref=e726] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e727] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e732] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e733] [cursor=pointer]:
+                - generic [ref=e734] [cursor=pointer]:
+                  - generic [ref=e735] [cursor=pointer]: Mastering
+                  - generic [ref=e736] [cursor=pointer]: Playwright
+                  - generic [ref=e737] [cursor=pointer]: "MCP Server with AI: Build, Refactor & Fix End-to-End Tests Using GitHub Copilot + AI Agents Unlock the ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e742] [cursor=pointer]:
+                - generic [ref=e743] [cursor=pointer]: 4K
+          - generic [ref=e745] [cursor=pointer]:
+            - link [ref=e746] [cursor=pointer]:
+              - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz&pp=0gcJCcsEOCosWNin
+              - generic [ref=e756] [cursor=pointer]:
+                - generic [ref=e759] [cursor=pointer]:
+                  - img
+                - generic [ref=e760] [cursor=pointer]: 24 videos
+            - generic [ref=e763] [cursor=pointer]:
+              - heading "Playwright API Testing by Testers Talk☑️" [level=3] [ref=e764] [cursor=pointer]:
+                - link "Playwright API Testing by Testers Talk☑️" [ref=e765] [cursor=pointer]:
+                  - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz&pp=0gcJCcsEOCosWNin
+                  - generic [ref=e766] [cursor=pointer]: Playwright API Testing by Testers Talk☑️
+              - generic [ref=e768] [cursor=pointer]:
+                - group [ref=e769] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e772] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e775] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e776] [cursor=pointer]
+                - group [ref=e777] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e779] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+                - group [ref=e780] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e782] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+                - group [ref=e783] [cursor=pointer]
+                - group [ref=e784] [cursor=pointer]:
+                  - link "View full playlist" [ref=e787] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THF3rnYZ63qkbHwMTXiG67vz
+          - generic [ref=e789] [cursor=pointer]:
+            - link [ref=e790] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THE9S6U7CUHObba0vtKXIwKP
+              - generic [ref=e800] [cursor=pointer]:
+                - generic [ref=e803] [cursor=pointer]:
+                  - img
+                - generic [ref=e804] [cursor=pointer]: 76 videos
+            - generic [ref=e807] [cursor=pointer]:
+              - heading "Playwright with TypeScript Full Course 2026" [level=3] [ref=e808] [cursor=pointer]:
+                - link "Playwright with TypeScript Full Course 2026" [ref=e809] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THE9S6U7CUHObba0vtKXIwKP
+                  - generic [ref=e810] [cursor=pointer]: Playwright with TypeScript Full Course 2026
+              - generic [ref=e812] [cursor=pointer]:
+                - group [ref=e813] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e816] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e819] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e820] [cursor=pointer]
+                - group [ref=e821] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e823] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THE9S6U7CUHObba0vtKXIwKP
+                - group [ref=e824] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e826] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THE9S6U7CUHObba0vtKXIwKP&pp=0gcJCRoBOCosWNin
+                - group [ref=e827] [cursor=pointer]
+                - group [ref=e828] [cursor=pointer]:
+                  - link "View full playlist" [ref=e831] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THE9S6U7CUHObba0vtKXIwKP
+          - generic [ref=e832]:
+            - generic [ref=e835]:
+              - img [ref=e837]:
+                - generic [ref=e839]:
+                  - img
+              - heading "Shorts" [level=2] [ref=e842]:
+                - generic [ref=e843]: Shorts
+            - generic [ref=e844]:
+              - generic [ref=e845]:
+                - generic [ref=e848]:
+                  - link [ref=e849] [cursor=pointer]:
+                    - /url: /shorts/WjGv3HqoEkw
+                  - generic [ref=e853] [cursor=pointer]:
+                    - 'link "#10 What is Expect in Playwright? | Playwright Automation Tutorial #playwright #testing #testerstalk" [ref=e854] [cursor=pointer]':
+                      - /url: /shorts/WjGv3HqoEkw
+                      - generic [ref=e855] [cursor=pointer]: "#10 What is Expect in Playwright? | Playwright Automation Tutorial #playwright #testing #testerstalk"
+                    - generic [ref=e857] [cursor=pointer]: 1.5K views
+                  - button "More actions" [ref=e859] [cursor=pointer]:
+                    - generic [ref=e863] [cursor=pointer]:
+                      - img
+                - generic [ref=e869]:
+                  - link [ref=e870] [cursor=pointer]:
+                    - /url: /shorts/eBT4hQscYog
+                  - generic [ref=e874] [cursor=pointer]:
+                    - link "10X Faster Testing?! Playwright vs Selenium" [ref=e875] [cursor=pointer]:
+                      - /url: /shorts/eBT4hQscYog
+                      - generic [ref=e876] [cursor=pointer]: 10X Faster Testing?! Playwright vs Selenium
+                    - generic [ref=e878] [cursor=pointer]: 107K views
+                  - button "More actions" [ref=e880] [cursor=pointer]:
+                    - generic [ref=e884] [cursor=pointer]:
+                      - img
+                - generic [ref=e890]:
+                  - link [ref=e891] [cursor=pointer]:
+                    - /url: /shorts/sz9ySYpZyj0
+                  - generic [ref=e895] [cursor=pointer]:
+                    - link "Selenium vs Playwright — Which Should Testers Pick in 2025?" [ref=e896] [cursor=pointer]:
+                      - /url: /shorts/sz9ySYpZyj0
+                      - generic [ref=e897] [cursor=pointer]: Selenium vs Playwright — Which Should Testers Pick in 2025?
+                    - generic [ref=e899] [cursor=pointer]: 6.2K views
+                  - button "More actions" [ref=e901] [cursor=pointer]:
+                    - generic [ref=e905] [cursor=pointer]:
+                      - img
+                - generic [ref=e911]:
+                  - link [ref=e912] [cursor=pointer]:
+                    - /url: /shorts/E_bWHVGymQE
+                  - generic [ref=e916] [cursor=pointer]:
+                    - 'link "What is Playwright? #playwright" [ref=e917] [cursor=pointer]':
+                      - /url: /shorts/E_bWHVGymQE
+                      - generic [ref=e918] [cursor=pointer]: "What is Playwright? #playwright"
+                    - generic [ref=e920] [cursor=pointer]: 57K views
+                  - button "More actions" [ref=e922] [cursor=pointer]:
+                    - generic [ref=e926] [cursor=pointer]:
+                      - img
+                - generic [ref=e932]:
+                  - link [ref=e933] [cursor=pointer]:
+                    - /url: /shorts/xxByXbObSIw
+                  - generic [ref=e937] [cursor=pointer]:
+                    - 'link "#18 Assertions - Hard Assertion & Soft Assertion in Playwright Testing #playwright #automation #qa" [ref=e938] [cursor=pointer]':
+                      - /url: /shorts/xxByXbObSIw
+                      - generic [ref=e939] [cursor=pointer]: "#18 Assertions - Hard Assertion & Soft Assertion in Playwright Testing #playwright #automation #qa"
+                    - generic [ref=e941] [cursor=pointer]: 2.6K views
+                  - button "More actions" [ref=e943] [cursor=pointer]:
+                    - generic [ref=e947] [cursor=pointer]:
+                      - img
+              - generic [ref=e951]:
+                - generic [ref=e954]:
+                  - link [ref=e955] [cursor=pointer]:
+                    - /url: /shorts/ZVH6jgI2n8k
+                  - generic [ref=e959] [cursor=pointer]:
+                    - 'link "#16 Key Components in Playwright Testing? #playwright #tutorial #automation #testerstalk #testing" [ref=e960] [cursor=pointer]':
+                      - /url: /shorts/ZVH6jgI2n8k
+                      - generic [ref=e961] [cursor=pointer]: "#16 Key Components in Playwright Testing? #playwright #tutorial #automation #testerstalk #testing"
+                    - generic [ref=e963] [cursor=pointer]: 1.7K views
+                  - button "More actions" [ref=e965] [cursor=pointer]:
+                    - generic [ref=e969] [cursor=pointer]:
+                      - img
+                - generic [ref=e975]:
+                  - link [ref=e976] [cursor=pointer]:
+                    - /url: /shorts/tWAUq9AxipY
+                  - generic [ref=e980] [cursor=pointer]:
+                    - 'link "#playwright #automationtesting #automation #testing #test" [ref=e981] [cursor=pointer]':
+                      - /url: /shorts/tWAUq9AxipY
+                      - generic [ref=e982] [cursor=pointer]: "#playwright #automationtesting #automation #testing #test"
+                    - generic [ref=e984] [cursor=pointer]: 67K views
+                  - button "More actions" [ref=e986] [cursor=pointer]:
+                    - generic [ref=e990] [cursor=pointer]:
+                      - img
+                - generic [ref=e996]:
+                  - link [ref=e997] [cursor=pointer]:
+                    - /url: /shorts/sR6yqAxTGdY
+                  - generic [ref=e1001] [cursor=pointer]:
+                    - 'link "Here for you - Playwright Beginner tutorials | #AskRaghav" [ref=e1002] [cursor=pointer]':
+                      - /url: /shorts/sR6yqAxTGdY
+                      - generic [ref=e1003] [cursor=pointer]: "Here for you - Playwright Beginner tutorials | #AskRaghav"
+                    - generic [ref=e1005] [cursor=pointer]: 117K views
+                  - button "More actions" [ref=e1007] [cursor=pointer]:
+                    - generic [ref=e1011] [cursor=pointer]:
+                      - img
+                - generic [ref=e1017]:
+                  - link [ref=e1018] [cursor=pointer]:
+                    - /url: /shorts/_Wvl5yKLZHs
+                  - generic [ref=e1022] [cursor=pointer]:
+                    - 'link "Playwright vs Selenium: Which Testing Framework Should You Use in 2025? 🚀" [ref=e1023] [cursor=pointer]':
+                      - /url: /shorts/_Wvl5yKLZHs
+                      - generic [ref=e1024] [cursor=pointer]: "Playwright vs Selenium: Which Testing Framework Should You Use in 2025? 🚀"
+                    - generic [ref=e1026] [cursor=pointer]: 41K views
+                  - button "More actions" [ref=e1028] [cursor=pointer]:
+                    - generic [ref=e1032] [cursor=pointer]:
+                      - img
+                - generic [ref=e1038]:
+                  - link [ref=e1039] [cursor=pointer]:
+                    - /url: /shorts/Fiurp5-Wo64
+                  - generic [ref=e1043] [cursor=pointer]:
+                    - 'link "Roadmap to learn Playwright #playwright #testautomation #shorts #shortsfeed #ytshorts #test #" [ref=e1044] [cursor=pointer]':
+                      - /url: /shorts/Fiurp5-Wo64
+                      - generic [ref=e1045] [cursor=pointer]: "Roadmap to learn Playwright #playwright #testautomation #shorts #shortsfeed #ytshorts #test #"
+                    - generic [ref=e1047] [cursor=pointer]: 6.3K views
+                  - button "More actions" [ref=e1049] [cursor=pointer]:
+                    - generic [ref=e1053] [cursor=pointer]:
+                      - img
+            - button "Show more" [ref=e1060] [cursor=pointer]:
+              - generic [ref=e1061] [cursor=pointer]: Show more
+              - generic [ref=e1065] [cursor=pointer]:
+                - img
+          - generic [ref=e1070] [cursor=pointer]:
+            - link [ref=e1071] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEr0uVFPaxVDRZr7ku3PSeI
+              - generic [ref=e1081] [cursor=pointer]:
+                - generic [ref=e1084] [cursor=pointer]:
+                  - img
+                - generic [ref=e1085] [cursor=pointer]: 74 videos
+            - generic [ref=e1088] [cursor=pointer]:
+              - heading "Playwright TypeScript Fixtures" [level=3] [ref=e1089] [cursor=pointer]:
+                - link "Playwright TypeScript Fixtures" [ref=e1090] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEr0uVFPaxVDRZr7ku3PSeI
+                  - generic [ref=e1091] [cursor=pointer]: Playwright TypeScript Fixtures
+              - generic [ref=e1093] [cursor=pointer]:
+                - group [ref=e1094] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1097] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1100] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1101] [cursor=pointer]
+                - group [ref=e1102] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e1104] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THEr0uVFPaxVDRZr7ku3PSeI
+                - group [ref=e1105] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e1107] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THEr0uVFPaxVDRZr7ku3PSeI&pp=0gcJCRoBOCosWNin
+                - group [ref=e1108] [cursor=pointer]
+                - group [ref=e1109] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1112] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEr0uVFPaxVDRZr7ku3PSeI
+          - generic [ref=e1114] [cursor=pointer]:
+            - link [ref=e1115] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THG0MM5BQDpAbcPm5VfT_hph
+              - generic [ref=e1125] [cursor=pointer]:
+                - generic [ref=e1128] [cursor=pointer]:
+                  - img
+                - generic [ref=e1129] [cursor=pointer]: 74 videos
+            - generic [ref=e1132] [cursor=pointer]:
+              - heading "Playwright with TypeScript Automation Step by Step" [level=3] [ref=e1133] [cursor=pointer]:
+                - link "Playwright with TypeScript Automation Step by Step" [ref=e1134] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THG0MM5BQDpAbcPm5VfT_hph
+                  - generic [ref=e1135] [cursor=pointer]: Playwright with TypeScript Automation Step by Step
+              - generic [ref=e1137] [cursor=pointer]:
+                - group [ref=e1138] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1141] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1144] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1145] [cursor=pointer]
+                - group [ref=e1146] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e1148] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THG0MM5BQDpAbcPm5VfT_hph
+                - group [ref=e1149] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e1151] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THG0MM5BQDpAbcPm5VfT_hph
+                - group [ref=e1152] [cursor=pointer]
+                - group [ref=e1153] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1156] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THG0MM5BQDpAbcPm5VfT_hph
+          - generic [ref=e1158] [cursor=pointer]:
+            - link [ref=e1159] [cursor=pointer]:
+              - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEvZ6mygfkOwSFncrVtd8Hk
+              - generic [ref=e1169] [cursor=pointer]:
+                - generic [ref=e1172] [cursor=pointer]:
+                  - img
+                - generic [ref=e1173] [cursor=pointer]: 16 videos
+            - generic [ref=e1176] [cursor=pointer]:
+              - heading "Playwright API Testing Tutorial" [level=3] [ref=e1177] [cursor=pointer]:
+                - link "Playwright API Testing Tutorial" [ref=e1178] [cursor=pointer]:
+                  - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEvZ6mygfkOwSFncrVtd8Hk
+                  - generic [ref=e1179] [cursor=pointer]: Playwright API Testing Tutorial
+              - generic [ref=e1181] [cursor=pointer]:
+                - group [ref=e1182] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1185] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1188] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1189] [cursor=pointer]
+                - group [ref=e1190] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e1192] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEvZ6mygfkOwSFncrVtd8Hk
+                - group [ref=e1193] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e1195] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEvZ6mygfkOwSFncrVtd8Hk
+                - group [ref=e1196] [cursor=pointer]
+                - group [ref=e1197] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1200] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEvZ6mygfkOwSFncrVtd8Hk
+          - generic [ref=e1202] [cursor=pointer]:
+            - link [ref=e1203] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THGAbHThPbRmPXqSQGPL1Gyy
+              - generic [ref=e1213] [cursor=pointer]:
+                - generic [ref=e1216] [cursor=pointer]:
+                  - img
+                - generic [ref=e1217] [cursor=pointer]: 76 videos
+            - generic [ref=e1220] [cursor=pointer]:
+              - heading "Learn Playwright with TypeScript✅" [level=3] [ref=e1221] [cursor=pointer]:
+                - link "Learn Playwright with TypeScript✅" [ref=e1222] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THGAbHThPbRmPXqSQGPL1Gyy
+                  - generic [ref=e1223] [cursor=pointer]: Learn Playwright with TypeScript✅
+              - generic [ref=e1225] [cursor=pointer]:
+                - group [ref=e1226] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1229] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1232] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1233] [cursor=pointer]
+                - group [ref=e1234] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e1236] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THGAbHThPbRmPXqSQGPL1Gyy
+                - group [ref=e1237] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e1239] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THGAbHThPbRmPXqSQGPL1Gyy
+                - group [ref=e1240] [cursor=pointer]
+                - group [ref=e1241] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1244] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THGAbHThPbRmPXqSQGPL1Gyy
+          - generic [ref=e1246] [cursor=pointer]:
+            - link [ref=e1247] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THHm0M13lxr5FJCdPVeYgdjq
+              - generic [ref=e1257] [cursor=pointer]:
+                - generic [ref=e1260] [cursor=pointer]:
+                  - img
+                - generic [ref=e1261] [cursor=pointer]: 15 videos
+            - generic [ref=e1264] [cursor=pointer]:
+              - heading "Full Courses by Testers Talk" [level=3] [ref=e1265] [cursor=pointer]:
+                - link "Full Courses by Testers Talk" [ref=e1266] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THHm0M13lxr5FJCdPVeYgdjq
+                  - generic [ref=e1267] [cursor=pointer]: Full Courses by Testers Talk
+              - generic [ref=e1269] [cursor=pointer]:
+                - group [ref=e1270] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1273] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1276] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1277] [cursor=pointer]
+                - group [ref=e1278] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e1280] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THHm0M13lxr5FJCdPVeYgdjq
+                - group [ref=e1281] [cursor=pointer]:
+                  - link "#4 Step-by-Step Guide To Integrate Playwright with CICD Tools(Jenkins,Azure DevOps & GitHub Actions) · 1:55:15" [ref=e1283] [cursor=pointer]:
+                    - /url: /watch?v=D44k45N6S58&list=PLUeDIlio4THHm0M13lxr5FJCdPVeYgdjq
+                - group [ref=e1284] [cursor=pointer]
+                - group [ref=e1285] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1288] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THHm0M13lxr5FJCdPVeYgdjq
+          - generic [ref=e1290] [cursor=pointer]:
+            - link [ref=e1291] [cursor=pointer]:
+              - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THGGXbOOc4Rt04gXWAuovKYZ&pp=0gcJCcsEOCosWNin
+              - generic [ref=e1301] [cursor=pointer]:
+                - generic [ref=e1304] [cursor=pointer]:
+                  - img
+                - generic [ref=e1305] [cursor=pointer]: 8 videos
+            - generic [ref=e1308] [cursor=pointer]:
+              - heading "Playwright JS/TS Automation Testing from Scratch" [level=3] [ref=e1309] [cursor=pointer]:
+                - link "Playwright JS/TS Automation Testing from Scratch" [ref=e1310] [cursor=pointer]:
+                  - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THGGXbOOc4Rt04gXWAuovKYZ&pp=0gcJCcsEOCosWNin
+                  - generic [ref=e1311] [cursor=pointer]: Playwright JS/TS Automation Testing from Scratch
+              - generic [ref=e1313] [cursor=pointer]:
+                - group [ref=e1314] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1317] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1320] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1321] [cursor=pointer]
+                - group [ref=e1322] [cursor=pointer]:
+                  - link "#1 Playwright Automation Using TypeScript Full Course 2026 | Playwright TypeScript Beginner Tutorial · 8:55:10" [ref=e1324] [cursor=pointer]:
+                    - /url: /watch?v=788GvvcfwTY&list=PLUeDIlio4THGGXbOOc4Rt04gXWAuovKYZ
+                - group [ref=e1325] [cursor=pointer]:
+                  - link "#2 Advanced Playwright TypeScript Tutorial Full Course 2025 | Playwright Automation Tutorial · 2:22:14" [ref=e1327] [cursor=pointer]:
+                    - /url: /watch?v=YfRazDhi9Fw&list=PLUeDIlio4THGGXbOOc4Rt04gXWAuovKYZ&pp=0gcJCRoBOCosWNin
+                - group [ref=e1328] [cursor=pointer]
+                - group [ref=e1329] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1332] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THGGXbOOc4Rt04gXWAuovKYZ
+          - generic [ref=e1334] [cursor=pointer]:
+            - link [ref=e1335] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+              - generic [ref=e1345] [cursor=pointer]:
+                - generic [ref=e1348] [cursor=pointer]:
+                  - img
+                - generic [ref=e1349] [cursor=pointer]: 62 videos
+            - generic [ref=e1352] [cursor=pointer]:
+              - heading "Playwright with JavaScript☑️" [level=3] [ref=e1353] [cursor=pointer]:
+                - link "Playwright with JavaScript☑️" [ref=e1354] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+                  - generic [ref=e1355] [cursor=pointer]: Playwright with JavaScript☑️
+              - generic [ref=e1357] [cursor=pointer]:
+                - group [ref=e1358] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1361] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1364] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1365] [cursor=pointer]
+                - group [ref=e1366] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e1368] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+                - group [ref=e1369] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e1371] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+                - group [ref=e1372] [cursor=pointer]
+                - group [ref=e1373] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1376] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THGS-7JbBnnWvs_MLZdBKRgB
+          - generic [ref=e1378] [cursor=pointer]:
+            - link [ref=e1379] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEc7eZ9twT1_w_jiPMFC-QD
+              - generic [ref=e1389] [cursor=pointer]:
+                - generic [ref=e1392] [cursor=pointer]:
+                  - img
+                - generic [ref=e1393] [cursor=pointer]: 62 videos
+            - generic [ref=e1396] [cursor=pointer]:
+              - heading "Playwright with JavaScript Tutorials☑️" [level=3] [ref=e1397] [cursor=pointer]:
+                - link "Playwright with JavaScript Tutorials☑️" [ref=e1398] [cursor=pointer]:
+                  - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEc7eZ9twT1_w_jiPMFC-QD
+                  - generic [ref=e1399] [cursor=pointer]: Playwright with JavaScript Tutorials☑️
+              - generic [ref=e1401] [cursor=pointer]:
+                - group [ref=e1402] [cursor=pointer]:
+                  - link "Testers Talk" [ref=e1405] [cursor=pointer]:
+                    - /url: /@testerstalk
+                  - link "Playlist" [ref=e1408] [cursor=pointer]:
+                    - /url: /@testerstalk
+                - group [ref=e1409] [cursor=pointer]
+                - group [ref=e1410] [cursor=pointer]:
+                  - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial · 6:55:08" [ref=e1412] [cursor=pointer]:
+                    - /url: /watch?v=2poXBtifpzA&list=PLUeDIlio4THEc7eZ9twT1_w_jiPMFC-QD&pp=0gcJCRoBOCosWNin
+                - group [ref=e1413] [cursor=pointer]:
+                  - link "#2 Playwright API Testing Tutorial Crash Course 2024 · 1:59:55" [ref=e1415] [cursor=pointer]:
+                    - /url: /watch?v=lM-lqPun9P8&list=PLUeDIlio4THEc7eZ9twT1_w_jiPMFC-QD
+                - group [ref=e1416] [cursor=pointer]
+                - group [ref=e1417] [cursor=pointer]:
+                  - link "View full playlist" [ref=e1420] [cursor=pointer]:
+                    - /url: /playlist?list=PLUeDIlio4THEc7eZ9twT1_w_jiPMFC-QD
+          - generic [ref=e1422]:
+            - link [ref=e1424] [cursor=pointer]:
+              - /url: /watch?v=2poXBtifpzA&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+            - generic [ref=e1426] [cursor=pointer]:
+              - generic [ref=e1427] [cursor=pointer]:
+                - generic [ref=e1428] [cursor=pointer]:
+                  - heading "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial 6 hours, 55 minutes" [level=3] [ref=e1429] [cursor=pointer]:
+                    - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial 6 hours, 55 minutes" [ref=e1430] [cursor=pointer]:
+                      - /url: /watch?v=2poXBtifpzA&pp=ygUaUGxheXdyaWdodCBieSBUZXN0ZXJzIFRhbGs%3D
+                      - generic "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial 6 hours, 55 minutes" [ref=e1431] [cursor=pointer]: "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial"
+                  - button "Action menu" [ref=e1435] [cursor=pointer]:
+                    - generic [ref=e1438] [cursor=pointer]:
+                      - img
+                - generic [ref=e1441] [cursor=pointer]:
+                  - generic [ref=e1442] [cursor=pointer]: 158K
+                  - generic [ref=e1443] [cursor=pointer]: •2y ago
+              - generic [ref=e1444] [cursor=pointer]:
+                - link "Go to channel Testers Talk" [ref=e1445] [cursor=pointer]:
+                  - /url: /@testerstalk
+                - link "Testers Talk" [ref=e1450] [cursor=pointer]:
+                  - /url: /@testerstalk
+              - generic [ref=e1451] [cursor=pointer]:
+                - generic [ref=e1452] [cursor=pointer]:
+                  - generic [ref=e1453] [cursor=pointer]: Playwright
+                  - generic [ref=e1454] [cursor=pointer]: enables reliable end-to-end
+                  - generic [ref=e1455] [cursor=pointer]: testing
+                  - generic [ref=e1456] [cursor=pointer]: for modern web apps.
+                  - generic [ref=e1457] [cursor=pointer]: Playwright
+                  - generic [ref=e1458] [cursor=pointer]: is an open-source automation library for browser ...
+                - tooltip "tooltip"
+              - generic [ref=e1461] [cursor=pointer]:
+                - generic [ref=e1462] [cursor=pointer]:
+                  - generic [ref=e1466] [cursor=pointer]:
+                    - generic [ref=e1467] [cursor=pointer]: "55"
+                    - generic [ref=e1468] [cursor=pointer]: chapters
+                  - button [ref=e1469] [cursor=pointer]:
+                    - generic [ref=e1470] [cursor=pointer]: Playwright Tutorial Full Course | What is playwright? advantages limitations | Playwright architecture | Playwright vs Cypress | Playwright vs Selenium webdriver | Install nodejs & install visual studio code | Install playwright in vs code | Playwright folder structure | Run playwright test & test explorer | Run test on chrome & edge browser in playwright | Record test in playwright | Playwright test report | Record at cursor in playwright | Commonly used keywords in playwright | Write playwright first test | Pick locator in playwright | Install playwright using command prompt | Run playwright test in headless mode | Run playwright test in headed mode | Run specific spec file in playwright | Run playwright test using command line | Record playwright test using codegen | Playwright locators tutorial | Screenshots in playwright | Add screenshot into playwright report when test failed | Hooks in playwright | Handle dropdown list in playwright | Iframes in playwright | Drag and drop in playwright | Mouse actions in playwright | Playwright Mouse hover | Playwright keyboard actions | DatePicker in playwright | Create spec file | Assertions in playwright | Playwright hard assertion | Soft assertion in playwright | Playwright watch mode | Playwright Trace Viewer | Create playwright test | Skip test in playwright | Group tests in playwright | Tag test in playwright | Repeat test in playwright | Retry test in playwright | Parallel Testing in playwright | Parameterize tests in playwright | Visual comparison in playwright | Env File in playwright | Data driven testing using JSON in playwright | Data driven testing using CSV in playwright | Run playwright test on different environments | Page object model in playwright | Playwright video recording | Maximize full screen browser in playwright
+                - button "More" [ref=e1475] [cursor=pointer]:
+                  - generic [ref=e1479] [cursor=pointer]:
+                    - img
+```
